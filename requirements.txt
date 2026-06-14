@@ -1,0 +1,10 @@
+# Standalone School ERP AI Chatbot - Dependencies
+langchain==0.2.5
+langchain-community==0.2.5
+langchain-google-genai==1.0.6
+chromadb==0.5.3
+sentence-transformers==3.0.1
+pandas==2.2.2
+pydantic==2.7.4
+python-dotenv==1.0.1
+faker==25.2.0

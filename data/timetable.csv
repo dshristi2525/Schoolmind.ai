@@ -1,0 +1,481 @@
+class,section,day,period,subject,teacher_name,start_time,end_time
+6,A,Monday,1,Hindi,Dhruv Dass,08:00 AM,08:45 AM
+6,A,Monday,2,Computer Science,Samaira De,08:45 AM,09:30 AM
+6,A,Monday,3,Social Science,Rohan Kulkarni,09:30 AM,10:15 AM
+6,A,Monday,4,Mathematics,Samaira De,10:30 AM,11:15 AM
+6,A,Monday,5,General Knowledge,Faiyaz Bajwa,11:15 AM,12:00 PM
+6,A,Monday,6,English,Drishya Sachdeva,12:00 PM,12:45 PM
+6,A,Monday,7,Drawing,Kartik Bala,01:30 PM,02:15 PM
+6,A,Monday,8,Sanskrit,Sahil Bobal,02:15 PM,03:00 PM
+6,A,Tuesday,1,Computer Science,Samaira De,08:00 AM,08:45 AM
+6,A,Tuesday,2,English,Drishya Sachdeva,08:45 AM,09:30 AM
+6,A,Tuesday,3,Drawing,Kartik Bala,09:30 AM,10:15 AM
+6,A,Tuesday,4,Physical Education,Onkar Balay,10:30 AM,11:15 AM
+6,A,Tuesday,5,Social Science,Rohan Kulkarni,11:15 AM,12:00 PM
+6,A,Tuesday,6,Science,Sahil Bobal,12:00 PM,12:45 PM
+6,A,Tuesday,7,Hindi,Dhruv Dass,01:30 PM,02:15 PM
+6,A,Tuesday,8,General Knowledge,Faiyaz Bajwa,02:15 PM,03:00 PM
+6,A,Wednesday,1,Mathematics,Samaira De,08:00 AM,08:45 AM
+6,A,Wednesday,2,Hindi,Dhruv Dass,08:45 AM,09:30 AM
+6,A,Wednesday,3,English,Drishya Sachdeva,09:30 AM,10:15 AM
+6,A,Wednesday,4,Drawing,Kartik Bala,10:30 AM,11:15 AM
+6,A,Wednesday,5,General Knowledge,Faiyaz Bajwa,11:15 AM,12:00 PM
+6,A,Wednesday,6,Sanskrit,Sahil Bobal,12:00 PM,12:45 PM
+6,A,Wednesday,7,Computer Science,Samaira De,01:30 PM,02:15 PM
+6,A,Wednesday,8,Social Science,Rohan Kulkarni,02:15 PM,03:00 PM
+6,A,Thursday,1,Science,Sahil Bobal,08:00 AM,08:45 AM
+6,A,Thursday,2,General Knowledge,Faiyaz Bajwa,08:45 AM,09:30 AM
+6,A,Thursday,3,Hindi,Dhruv Dass,09:30 AM,10:15 AM
+6,A,Thursday,4,Sanskrit,Sahil Bobal,10:30 AM,11:15 AM
+6,A,Thursday,5,Mathematics,Samaira De,11:15 AM,12:00 PM
+6,A,Thursday,6,Social Science,Rohan Kulkarni,12:00 PM,12:45 PM
+6,A,Thursday,7,Computer Science,Samaira De,01:30 PM,02:15 PM
+6,A,Thursday,8,English,Drishya Sachdeva,02:15 PM,03:00 PM
+6,A,Friday,1,Hindi,Dhruv Dass,08:00 AM,08:45 AM
+6,A,Friday,2,Sanskrit,Sahil Bobal,08:45 AM,09:30 AM
+6,A,Friday,3,Drawing,Kartik Bala,09:30 AM,10:15 AM
+6,A,Friday,4,Social Science,Rohan Kulkarni,10:30 AM,11:15 AM
+6,A,Friday,5,English,Drishya Sachdeva,11:15 AM,12:00 PM
+6,A,Friday,6,Science,Sahil Bobal,12:00 PM,12:45 PM
+6,A,Friday,7,General Knowledge,Faiyaz Bajwa,01:30 PM,02:15 PM
+6,A,Friday,8,Mathematics,Samaira De,02:15 PM,03:00 PM
+6,A,Saturday,1,Hindi,Dhruv Dass,08:00 AM,08:45 AM
+6,A,Saturday,2,Computer Science,Samaira De,08:45 AM,09:30 AM
+6,A,Saturday,3,Social Science,Rohan Kulkarni,09:30 AM,10:15 AM
+6,A,Saturday,4,Science,Sahil Bobal,10:30 AM,11:15 AM
+6,A,Saturday,5,General Knowledge,Faiyaz Bajwa,11:15 AM,12:00 PM
+6,A,Saturday,6,Mathematics,Samaira De,12:00 PM,12:45 PM
+6,A,Saturday,7,Drawing,Kartik Bala,01:30 PM,02:15 PM
+6,A,Saturday,8,English,Drishya Sachdeva,02:15 PM,03:00 PM
+6,B,Monday,1,Mathematics,Samaira De,08:00 AM,08:45 AM
+6,B,Monday,2,Sanskrit,Sahil Bobal,08:45 AM,09:30 AM
+6,B,Monday,3,English,Drishya Sachdeva,09:30 AM,10:15 AM
+6,B,Monday,4,Computer Science,Samaira De,10:30 AM,11:15 AM
+6,B,Monday,5,Social Science,Rohan Kulkarni,11:15 AM,12:00 PM
+6,B,Monday,6,Science,Sahil Bobal,12:00 PM,12:45 PM
+6,B,Monday,7,Hindi,Dhruv Dass,01:30 PM,02:15 PM
+6,B,Monday,8,Drawing,Kartik Bala,02:15 PM,03:00 PM
+6,B,Tuesday,1,Mathematics,Samaira De,08:00 AM,08:45 AM
+6,B,Tuesday,2,English,Drishya Sachdeva,08:45 AM,09:30 AM
+6,B,Tuesday,3,Social Science,Rohan Kulkarni,09:30 AM,10:15 AM
+6,B,Tuesday,4,Physical Education,Onkar Balay,10:30 AM,11:15 AM
+6,B,Tuesday,5,Drawing,Kartik Bala,11:15 AM,12:00 PM
+6,B,Tuesday,6,Hindi,Dhruv Dass,12:00 PM,12:45 PM
+6,B,Tuesday,7,Science,Sahil Bobal,01:30 PM,02:15 PM
+6,B,Tuesday,8,Sanskrit,Sahil Bobal,02:15 PM,03:00 PM
+6,B,Wednesday,1,Science,Sahil Bobal,08:00 AM,08:45 AM
+6,B,Wednesday,2,Hindi,Dhruv Dass,08:45 AM,09:30 AM
+6,B,Wednesday,3,Mathematics,Samaira De,09:30 AM,10:15 AM
+6,B,Wednesday,4,General Knowledge,Faiyaz Bajwa,10:30 AM,11:15 AM
+6,B,Wednesday,5,Sanskrit,Sahil Bobal,11:15 AM,12:00 PM
+6,B,Wednesday,6,Physical Education,Onkar Balay,12:00 PM,12:45 PM
+6,B,Wednesday,7,Drawing,Kartik Bala,01:30 PM,02:15 PM
+6,B,Wednesday,8,Social Science,Rohan Kulkarni,02:15 PM,03:00 PM
+6,B,Thursday,1,English,Drishya Sachdeva,08:00 AM,08:45 AM
+6,B,Thursday,2,Mathematics,Samaira De,08:45 AM,09:30 AM
+6,B,Thursday,3,Computer Science,Samaira De,09:30 AM,10:15 AM
+6,B,Thursday,4,Physical Education,Onkar Balay,10:30 AM,11:15 AM
+6,B,Thursday,5,Sanskrit,Sahil Bobal,11:15 AM,12:00 PM
+6,B,Thursday,6,Drawing,Kartik Bala,12:00 PM,12:45 PM
+6,B,Thursday,7,General Knowledge,Faiyaz Bajwa,01:30 PM,02:15 PM
+6,B,Thursday,8,Hindi,Dhruv Dass,02:15 PM,03:00 PM
+6,B,Friday,1,English,Drishya Sachdeva,08:00 AM,08:45 AM
+6,B,Friday,2,Sanskrit,Sahil Bobal,08:45 AM,09:30 AM
+6,B,Friday,3,Social Science,Rohan Kulkarni,09:30 AM,10:15 AM
+6,B,Friday,4,Drawing,Kartik Bala,10:30 AM,11:15 AM
+6,B,Friday,5,Hindi,Dhruv Dass,11:15 AM,12:00 PM
+6,B,Friday,6,General Knowledge,Faiyaz Bajwa,12:00 PM,12:45 PM
+6,B,Friday,7,Mathematics,Samaira De,01:30 PM,02:15 PM
+6,B,Friday,8,Computer Science,Samaira De,02:15 PM,03:00 PM
+6,B,Saturday,1,General Knowledge,Faiyaz Bajwa,08:00 AM,08:45 AM
+6,B,Saturday,2,Sanskrit,Sahil Bobal,08:45 AM,09:30 AM
+6,B,Saturday,3,English,Drishya Sachdeva,09:30 AM,10:15 AM
+6,B,Saturday,4,Physical Education,Onkar Balay,10:30 AM,11:15 AM
+6,B,Saturday,5,Science,Sahil Bobal,11:15 AM,12:00 PM
+6,B,Saturday,6,Social Science,Rohan Kulkarni,12:00 PM,12:45 PM
+6,B,Saturday,7,Mathematics,Samaira De,01:30 PM,02:15 PM
+6,B,Saturday,8,Computer Science,Samaira De,02:15 PM,03:00 PM
+7,A,Monday,1,General Knowledge,Faiyaz Bajwa,08:00 AM,08:45 AM
+7,A,Monday,2,Computer Science,Samaira De,08:45 AM,09:30 AM
+7,A,Monday,3,Hindi,Dhruv Dass,09:30 AM,10:15 AM
+7,A,Monday,4,Social Science,Rohan Kulkarni,10:30 AM,11:15 AM
+7,A,Monday,5,Physical Education,Onkar Balay,11:15 AM,12:00 PM
+7,A,Monday,6,Drawing,Kartik Bala,12:00 PM,12:45 PM
+7,A,Monday,7,Mathematics,Samaira De,01:30 PM,02:15 PM
+7,A,Monday,8,English,Drishya Sachdeva,02:15 PM,03:00 PM
+7,A,Tuesday,1,Mathematics,Samaira De,08:00 AM,08:45 AM
+7,A,Tuesday,2,Sanskrit,Sahil Bobal,08:45 AM,09:30 AM
+7,A,Tuesday,3,Social Science,Rohan Kulkarni,09:30 AM,10:15 AM
+7,A,Tuesday,4,Computer Science,Samaira De,10:30 AM,11:15 AM
+7,A,Tuesday,5,English,Drishya Sachdeva,11:15 AM,12:00 PM
+7,A,Tuesday,6,Hindi,Dhruv Dass,12:00 PM,12:45 PM
+7,A,Tuesday,7,Science,Sahil Bobal,01:30 PM,02:15 PM
+7,A,Tuesday,8,General Knowledge,Faiyaz Bajwa,02:15 PM,03:00 PM
+7,A,Wednesday,1,Science,Sahil Bobal,08:00 AM,08:45 AM
+7,A,Wednesday,2,Physical Education,Onkar Balay,08:45 AM,09:30 AM
+7,A,Wednesday,3,Hindi,Dhruv Dass,09:30 AM,10:15 AM
+7,A,Wednesday,4,English,Drishya Sachdeva,10:30 AM,11:15 AM
+7,A,Wednesday,5,Drawing,Kartik Bala,11:15 AM,12:00 PM
+7,A,Wednesday,6,Mathematics,Samaira De,12:00 PM,12:45 PM
+7,A,Wednesday,7,Sanskrit,Sahil Bobal,01:30 PM,02:15 PM
+7,A,Wednesday,8,Social Science,Rohan Kulkarni,02:15 PM,03:00 PM
+7,A,Thursday,1,Computer Science,Samaira De,08:00 AM,08:45 AM
+7,A,Thursday,2,Social Science,Rohan Kulkarni,08:45 AM,09:30 AM
+7,A,Thursday,3,English,Drishya Sachdeva,09:30 AM,10:15 AM
+7,A,Thursday,4,Mathematics,Samaira De,10:30 AM,11:15 AM
+7,A,Thursday,5,Physical Education,Onkar Balay,11:15 AM,12:00 PM
+7,A,Thursday,6,Sanskrit,Sahil Bobal,12:00 PM,12:45 PM
+7,A,Thursday,7,Drawing,Kartik Bala,01:30 PM,02:15 PM
+7,A,Thursday,8,Science,Sahil Bobal,02:15 PM,03:00 PM
+7,A,Friday,1,Social Science,Rohan Kulkarni,08:00 AM,08:45 AM
+7,A,Friday,2,Mathematics,Samaira De,08:45 AM,09:30 AM
+7,A,Friday,3,Physical Education,Onkar Balay,09:30 AM,10:15 AM
+7,A,Friday,4,General Knowledge,Faiyaz Bajwa,10:30 AM,11:15 AM
+7,A,Friday,5,Computer Science,Samaira De,11:15 AM,12:00 PM
+7,A,Friday,6,Sanskrit,Sahil Bobal,12:00 PM,12:45 PM
+7,A,Friday,7,Science,Sahil Bobal,01:30 PM,02:15 PM
+7,A,Friday,8,Drawing,Kartik Bala,02:15 PM,03:00 PM
+7,A,Saturday,1,Computer Science,Samaira De,08:00 AM,08:45 AM
+7,A,Saturday,2,General Knowledge,Faiyaz Bajwa,08:45 AM,09:30 AM
+7,A,Saturday,3,Mathematics,Samaira De,09:30 AM,10:15 AM
+7,A,Saturday,4,Social Science,Rohan Kulkarni,10:30 AM,11:15 AM
+7,A,Saturday,5,Drawing,Kartik Bala,11:15 AM,12:00 PM
+7,A,Saturday,6,Science,Sahil Bobal,12:00 PM,12:45 PM
+7,A,Saturday,7,Physical Education,Onkar Balay,01:30 PM,02:15 PM
+7,A,Saturday,8,English,Drishya Sachdeva,02:15 PM,03:00 PM
+7,B,Monday,1,English,Drishya Sachdeva,08:00 AM,08:45 AM
+7,B,Monday,2,Computer Science,Samaira De,08:45 AM,09:30 AM
+7,B,Monday,3,Sanskrit,Sahil Bobal,09:30 AM,10:15 AM
+7,B,Monday,4,Mathematics,Samaira De,10:30 AM,11:15 AM
+7,B,Monday,5,General Knowledge,Faiyaz Bajwa,11:15 AM,12:00 PM
+7,B,Monday,6,Drawing,Kartik Bala,12:00 PM,12:45 PM
+7,B,Monday,7,Science,Sahil Bobal,01:30 PM,02:15 PM
+7,B,Monday,8,Hindi,Dhruv Dass,02:15 PM,03:00 PM
+7,B,Tuesday,1,Physical Education,Onkar Balay,08:00 AM,08:45 AM
+7,B,Tuesday,2,Sanskrit,Sahil Bobal,08:45 AM,09:30 AM
+7,B,Tuesday,3,Computer Science,Samaira De,09:30 AM,10:15 AM
+7,B,Tuesday,4,General Knowledge,Faiyaz Bajwa,10:30 AM,11:15 AM
+7,B,Tuesday,5,Mathematics,Samaira De,11:15 AM,12:00 PM
+7,B,Tuesday,6,Social Science,Rohan Kulkarni,12:00 PM,12:45 PM
+7,B,Tuesday,7,Drawing,Kartik Bala,01:30 PM,02:15 PM
+7,B,Tuesday,8,English,Drishya Sachdeva,02:15 PM,03:00 PM
+7,B,Wednesday,1,English,Drishya Sachdeva,08:00 AM,08:45 AM
+7,B,Wednesday,2,Science,Sahil Bobal,08:45 AM,09:30 AM
+7,B,Wednesday,3,Physical Education,Onkar Balay,09:30 AM,10:15 AM
+7,B,Wednesday,4,Mathematics,Samaira De,10:30 AM,11:15 AM
+7,B,Wednesday,5,Hindi,Dhruv Dass,11:15 AM,12:00 PM
+7,B,Wednesday,6,General Knowledge,Faiyaz Bajwa,12:00 PM,12:45 PM
+7,B,Wednesday,7,Computer Science,Samaira De,01:30 PM,02:15 PM
+7,B,Wednesday,8,Drawing,Kartik Bala,02:15 PM,03:00 PM
+7,B,Thursday,1,Physical Education,Onkar Balay,08:00 AM,08:45 AM
+7,B,Thursday,2,General Knowledge,Faiyaz Bajwa,08:45 AM,09:30 AM
+7,B,Thursday,3,Mathematics,Samaira De,09:30 AM,10:15 AM
+7,B,Thursday,4,Science,Sahil Bobal,10:30 AM,11:15 AM
+7,B,Thursday,5,Computer Science,Samaira De,11:15 AM,12:00 PM
+7,B,Thursday,6,Sanskrit,Sahil Bobal,12:00 PM,12:45 PM
+7,B,Thursday,7,English,Drishya Sachdeva,01:30 PM,02:15 PM
+7,B,Thursday,8,Social Science,Rohan Kulkarni,02:15 PM,03:00 PM
+7,B,Friday,1,English,Drishya Sachdeva,08:00 AM,08:45 AM
+7,B,Friday,2,General Knowledge,Faiyaz Bajwa,08:45 AM,09:30 AM
+7,B,Friday,3,Physical Education,Onkar Balay,09:30 AM,10:15 AM
+7,B,Friday,4,Computer Science,Samaira De,10:30 AM,11:15 AM
+7,B,Friday,5,Mathematics,Samaira De,11:15 AM,12:00 PM
+7,B,Friday,6,Drawing,Kartik Bala,12:00 PM,12:45 PM
+7,B,Friday,7,Social Science,Rohan Kulkarni,01:30 PM,02:15 PM
+7,B,Friday,8,Hindi,Dhruv Dass,02:15 PM,03:00 PM
+7,B,Saturday,1,English,Drishya Sachdeva,08:00 AM,08:45 AM
+7,B,Saturday,2,Hindi,Dhruv Dass,08:45 AM,09:30 AM
+7,B,Saturday,3,Drawing,Kartik Bala,09:30 AM,10:15 AM
+7,B,Saturday,4,Sanskrit,Sahil Bobal,10:30 AM,11:15 AM
+7,B,Saturday,5,Science,Sahil Bobal,11:15 AM,12:00 PM
+7,B,Saturday,6,Computer Science,Samaira De,12:00 PM,12:45 PM
+7,B,Saturday,7,General Knowledge,Faiyaz Bajwa,01:30 PM,02:15 PM
+7,B,Saturday,8,Social Science,Rohan Kulkarni,02:15 PM,03:00 PM
+8,A,Monday,1,Science,Sahil Bobal,08:00 AM,08:45 AM
+8,A,Monday,2,Hindi,Dhruv Dass,08:45 AM,09:30 AM
+8,A,Monday,3,Computer Science,Samaira De,09:30 AM,10:15 AM
+8,A,Monday,4,Sanskrit,Sahil Bobal,10:30 AM,11:15 AM
+8,A,Monday,5,English,Drishya Sachdeva,11:15 AM,12:00 PM
+8,A,Monday,6,Physical Education,Onkar Balay,12:00 PM,12:45 PM
+8,A,Monday,7,Mathematics,Samaira De,01:30 PM,02:15 PM
+8,A,Monday,8,Social Science,Rohan Kulkarni,02:15 PM,03:00 PM
+8,A,Tuesday,1,Hindi,Dhruv Dass,08:00 AM,08:45 AM
+8,A,Tuesday,2,Computer Science,Samaira De,08:45 AM,09:30 AM
+8,A,Tuesday,3,English,Drishya Sachdeva,09:30 AM,10:15 AM
+8,A,Tuesday,4,Physical Education,Onkar Balay,10:30 AM,11:15 AM
+8,A,Tuesday,5,Science,Sahil Bobal,11:15 AM,12:00 PM
+8,A,Tuesday,6,Mathematics,Samaira De,12:00 PM,12:45 PM
+8,A,Tuesday,7,Drawing,Kartik Bala,01:30 PM,02:15 PM
+8,A,Tuesday,8,General Knowledge,Faiyaz Bajwa,02:15 PM,03:00 PM
+8,A,Wednesday,1,Sanskrit,Sahil Bobal,08:00 AM,08:45 AM
+8,A,Wednesday,2,General Knowledge,Faiyaz Bajwa,08:45 AM,09:30 AM
+8,A,Wednesday,3,Science,Sahil Bobal,09:30 AM,10:15 AM
+8,A,Wednesday,4,Social Science,Rohan Kulkarni,10:30 AM,11:15 AM
+8,A,Wednesday,5,Mathematics,Samaira De,11:15 AM,12:00 PM
+8,A,Wednesday,6,English,Drishya Sachdeva,12:00 PM,12:45 PM
+8,A,Wednesday,7,Physical Education,Onkar Balay,01:30 PM,02:15 PM
+8,A,Wednesday,8,Computer Science,Samaira De,02:15 PM,03:00 PM
+8,A,Thursday,1,Hindi,Dhruv Dass,08:00 AM,08:45 AM
+8,A,Thursday,2,General Knowledge,Faiyaz Bajwa,08:45 AM,09:30 AM
+8,A,Thursday,3,Computer Science,Samaira De,09:30 AM,10:15 AM
+8,A,Thursday,4,Physical Education,Onkar Balay,10:30 AM,11:15 AM
+8,A,Thursday,5,Sanskrit,Sahil Bobal,11:15 AM,12:00 PM
+8,A,Thursday,6,Drawing,Kartik Bala,12:00 PM,12:45 PM
+8,A,Thursday,7,Mathematics,Samaira De,01:30 PM,02:15 PM
+8,A,Thursday,8,English,Drishya Sachdeva,02:15 PM,03:00 PM
+8,A,Friday,1,Social Science,Rohan Kulkarni,08:00 AM,08:45 AM
+8,A,Friday,2,Drawing,Kartik Bala,08:45 AM,09:30 AM
+8,A,Friday,3,Physical Education,Onkar Balay,09:30 AM,10:15 AM
+8,A,Friday,4,English,Drishya Sachdeva,10:30 AM,11:15 AM
+8,A,Friday,5,Hindi,Dhruv Dass,11:15 AM,12:00 PM
+8,A,Friday,6,Science,Sahil Bobal,12:00 PM,12:45 PM
+8,A,Friday,7,Sanskrit,Sahil Bobal,01:30 PM,02:15 PM
+8,A,Friday,8,Computer Science,Samaira De,02:15 PM,03:00 PM
+8,A,Saturday,1,General Knowledge,Faiyaz Bajwa,08:00 AM,08:45 AM
+8,A,Saturday,2,Hindi,Dhruv Dass,08:45 AM,09:30 AM
+8,A,Saturday,3,Computer Science,Samaira De,09:30 AM,10:15 AM
+8,A,Saturday,4,Drawing,Kartik Bala,10:30 AM,11:15 AM
+8,A,Saturday,5,Sanskrit,Sahil Bobal,11:15 AM,12:00 PM
+8,A,Saturday,6,Science,Sahil Bobal,12:00 PM,12:45 PM
+8,A,Saturday,7,Mathematics,Samaira De,01:30 PM,02:15 PM
+8,A,Saturday,8,English,Drishya Sachdeva,02:15 PM,03:00 PM
+8,B,Monday,1,Physical Education,Onkar Balay,08:00 AM,08:45 AM
+8,B,Monday,2,Social Science,Rohan Kulkarni,08:45 AM,09:30 AM
+8,B,Monday,3,Sanskrit,Sahil Bobal,09:30 AM,10:15 AM
+8,B,Monday,4,General Knowledge,Faiyaz Bajwa,10:30 AM,11:15 AM
+8,B,Monday,5,Drawing,Kartik Bala,11:15 AM,12:00 PM
+8,B,Monday,6,English,Drishya Sachdeva,12:00 PM,12:45 PM
+8,B,Monday,7,Mathematics,Samaira De,01:30 PM,02:15 PM
+8,B,Monday,8,Computer Science,Samaira De,02:15 PM,03:00 PM
+8,B,Tuesday,1,Social Science,Rohan Kulkarni,08:00 AM,08:45 AM
+8,B,Tuesday,2,English,Drishya Sachdeva,08:45 AM,09:30 AM
+8,B,Tuesday,3,Sanskrit,Sahil Bobal,09:30 AM,10:15 AM
+8,B,Tuesday,4,Hindi,Dhruv Dass,10:30 AM,11:15 AM
+8,B,Tuesday,5,Computer Science,Samaira De,11:15 AM,12:00 PM
+8,B,Tuesday,6,Mathematics,Samaira De,12:00 PM,12:45 PM
+8,B,Tuesday,7,General Knowledge,Faiyaz Bajwa,01:30 PM,02:15 PM
+8,B,Tuesday,8,Drawing,Kartik Bala,02:15 PM,03:00 PM
+8,B,Wednesday,1,Science,Sahil Bobal,08:00 AM,08:45 AM
+8,B,Wednesday,2,Physical Education,Onkar Balay,08:45 AM,09:30 AM
+8,B,Wednesday,3,Sanskrit,Sahil Bobal,09:30 AM,10:15 AM
+8,B,Wednesday,4,Drawing,Kartik Bala,10:30 AM,11:15 AM
+8,B,Wednesday,5,Hindi,Dhruv Dass,11:15 AM,12:00 PM
+8,B,Wednesday,6,Computer Science,Samaira De,12:00 PM,12:45 PM
+8,B,Wednesday,7,General Knowledge,Faiyaz Bajwa,01:30 PM,02:15 PM
+8,B,Wednesday,8,Mathematics,Samaira De,02:15 PM,03:00 PM
+8,B,Thursday,1,Physical Education,Onkar Balay,08:00 AM,08:45 AM
+8,B,Thursday,2,Mathematics,Samaira De,08:45 AM,09:30 AM
+8,B,Thursday,3,Hindi,Dhruv Dass,09:30 AM,10:15 AM
+8,B,Thursday,4,Computer Science,Samaira De,10:30 AM,11:15 AM
+8,B,Thursday,5,English,Drishya Sachdeva,11:15 AM,12:00 PM
+8,B,Thursday,6,Social Science,Rohan Kulkarni,12:00 PM,12:45 PM
+8,B,Thursday,7,Sanskrit,Sahil Bobal,01:30 PM,02:15 PM
+8,B,Thursday,8,Science,Sahil Bobal,02:15 PM,03:00 PM
+8,B,Friday,1,Social Science,Rohan Kulkarni,08:00 AM,08:45 AM
+8,B,Friday,2,Science,Sahil Bobal,08:45 AM,09:30 AM
+8,B,Friday,3,Mathematics,Samaira De,09:30 AM,10:15 AM
+8,B,Friday,4,Physical Education,Onkar Balay,10:30 AM,11:15 AM
+8,B,Friday,5,Computer Science,Samaira De,11:15 AM,12:00 PM
+8,B,Friday,6,General Knowledge,Faiyaz Bajwa,12:00 PM,12:45 PM
+8,B,Friday,7,Sanskrit,Sahil Bobal,01:30 PM,02:15 PM
+8,B,Friday,8,English,Drishya Sachdeva,02:15 PM,03:00 PM
+8,B,Saturday,1,Hindi,Dhruv Dass,08:00 AM,08:45 AM
+8,B,Saturday,2,English,Drishya Sachdeva,08:45 AM,09:30 AM
+8,B,Saturday,3,General Knowledge,Faiyaz Bajwa,09:30 AM,10:15 AM
+8,B,Saturday,4,Science,Sahil Bobal,10:30 AM,11:15 AM
+8,B,Saturday,5,Drawing,Kartik Bala,11:15 AM,12:00 PM
+8,B,Saturday,6,Social Science,Rohan Kulkarni,12:00 PM,12:45 PM
+8,B,Saturday,7,Mathematics,Samaira De,01:30 PM,02:15 PM
+8,B,Saturday,8,Sanskrit,Sahil Bobal,02:15 PM,03:00 PM
+9,A,Monday,1,Sanskrit,Sahil Bobal,08:00 AM,08:45 AM
+9,A,Monday,2,Computer Science,Samaira De,08:45 AM,09:30 AM
+9,A,Monday,3,Physical Education,Onkar Balay,09:30 AM,10:15 AM
+9,A,Monday,4,English,Drishya Sachdeva,10:30 AM,11:15 AM
+9,A,Monday,5,General Knowledge,Faiyaz Bajwa,11:15 AM,12:00 PM
+9,A,Monday,6,Mathematics,Samaira De,12:00 PM,12:45 PM
+9,A,Monday,7,Hindi,Dhruv Dass,01:30 PM,02:15 PM
+9,A,Monday,8,Social Science,Rohan Kulkarni,02:15 PM,03:00 PM
+9,A,Tuesday,1,Drawing,Kartik Bala,08:00 AM,08:45 AM
+9,A,Tuesday,2,Physical Education,Onkar Balay,08:45 AM,09:30 AM
+9,A,Tuesday,3,Hindi,Dhruv Dass,09:30 AM,10:15 AM
+9,A,Tuesday,4,Social Science,Rohan Kulkarni,10:30 AM,11:15 AM
+9,A,Tuesday,5,English,Drishya Sachdeva,11:15 AM,12:00 PM
+9,A,Tuesday,6,Computer Science,Samaira De,12:00 PM,12:45 PM
+9,A,Tuesday,7,Mathematics,Samaira De,01:30 PM,02:15 PM
+9,A,Tuesday,8,Science,Sahil Bobal,02:15 PM,03:00 PM
+9,A,Wednesday,1,General Knowledge,Faiyaz Bajwa,08:00 AM,08:45 AM
+9,A,Wednesday,2,Physical Education,Onkar Balay,08:45 AM,09:30 AM
+9,A,Wednesday,3,Hindi,Dhruv Dass,09:30 AM,10:15 AM
+9,A,Wednesday,4,Computer Science,Samaira De,10:30 AM,11:15 AM
+9,A,Wednesday,5,Science,Sahil Bobal,11:15 AM,12:00 PM
+9,A,Wednesday,6,Social Science,Rohan Kulkarni,12:00 PM,12:45 PM
+9,A,Wednesday,7,English,Drishya Sachdeva,01:30 PM,02:15 PM
+9,A,Wednesday,8,Drawing,Kartik Bala,02:15 PM,03:00 PM
+9,A,Thursday,1,Drawing,Kartik Bala,08:00 AM,08:45 AM
+9,A,Thursday,2,Physical Education,Onkar Balay,08:45 AM,09:30 AM
+9,A,Thursday,3,English,Drishya Sachdeva,09:30 AM,10:15 AM
+9,A,Thursday,4,Hindi,Dhruv Dass,10:30 AM,11:15 AM
+9,A,Thursday,5,Social Science,Rohan Kulkarni,11:15 AM,12:00 PM
+9,A,Thursday,6,Sanskrit,Sahil Bobal,12:00 PM,12:45 PM
+9,A,Thursday,7,Computer Science,Samaira De,01:30 PM,02:15 PM
+9,A,Thursday,8,General Knowledge,Faiyaz Bajwa,02:15 PM,03:00 PM
+9,A,Friday,1,Hindi,Dhruv Dass,08:00 AM,08:45 AM
+9,A,Friday,2,English,Drishya Sachdeva,08:45 AM,09:30 AM
+9,A,Friday,3,Social Science,Rohan Kulkarni,09:30 AM,10:15 AM
+9,A,Friday,4,Sanskrit,Sahil Bobal,10:30 AM,11:15 AM
+9,A,Friday,5,Physical Education,Onkar Balay,11:15 AM,12:00 PM
+9,A,Friday,6,Science,Sahil Bobal,12:00 PM,12:45 PM
+9,A,Friday,7,Drawing,Kartik Bala,01:30 PM,02:15 PM
+9,A,Friday,8,General Knowledge,Faiyaz Bajwa,02:15 PM,03:00 PM
+9,A,Saturday,1,General Knowledge,Faiyaz Bajwa,08:00 AM,08:45 AM
+9,A,Saturday,2,Sanskrit,Sahil Bobal,08:45 AM,09:30 AM
+9,A,Saturday,3,Mathematics,Samaira De,09:30 AM,10:15 AM
+9,A,Saturday,4,Social Science,Rohan Kulkarni,10:30 AM,11:15 AM
+9,A,Saturday,5,Science,Sahil Bobal,11:15 AM,12:00 PM
+9,A,Saturday,6,English,Drishya Sachdeva,12:00 PM,12:45 PM
+9,A,Saturday,7,Physical Education,Onkar Balay,01:30 PM,02:15 PM
+9,A,Saturday,8,Hindi,Dhruv Dass,02:15 PM,03:00 PM
+9,B,Monday,1,Mathematics,Samaira De,08:00 AM,08:45 AM
+9,B,Monday,2,Sanskrit,Sahil Bobal,08:45 AM,09:30 AM
+9,B,Monday,3,General Knowledge,Faiyaz Bajwa,09:30 AM,10:15 AM
+9,B,Monday,4,Drawing,Kartik Bala,10:30 AM,11:15 AM
+9,B,Monday,5,Social Science,Rohan Kulkarni,11:15 AM,12:00 PM
+9,B,Monday,6,Computer Science,Samaira De,12:00 PM,12:45 PM
+9,B,Monday,7,Science,Sahil Bobal,01:30 PM,02:15 PM
+9,B,Monday,8,English,Drishya Sachdeva,02:15 PM,03:00 PM
+9,B,Tuesday,1,Hindi,Dhruv Dass,08:00 AM,08:45 AM
+9,B,Tuesday,2,General Knowledge,Faiyaz Bajwa,08:45 AM,09:30 AM
+9,B,Tuesday,3,Computer Science,Samaira De,09:30 AM,10:15 AM
+9,B,Tuesday,4,English,Drishya Sachdeva,10:30 AM,11:15 AM
+9,B,Tuesday,5,Physical Education,Onkar Balay,11:15 AM,12:00 PM
+9,B,Tuesday,6,Mathematics,Samaira De,12:00 PM,12:45 PM
+9,B,Tuesday,7,Sanskrit,Sahil Bobal,01:30 PM,02:15 PM
+9,B,Tuesday,8,Social Science,Rohan Kulkarni,02:15 PM,03:00 PM
+9,B,Wednesday,1,Mathematics,Samaira De,08:00 AM,08:45 AM
+9,B,Wednesday,2,Computer Science,Samaira De,08:45 AM,09:30 AM
+9,B,Wednesday,3,Hindi,Dhruv Dass,09:30 AM,10:15 AM
+9,B,Wednesday,4,Science,Sahil Bobal,10:30 AM,11:15 AM
+9,B,Wednesday,5,English,Drishya Sachdeva,11:15 AM,12:00 PM
+9,B,Wednesday,6,Physical Education,Onkar Balay,12:00 PM,12:45 PM
+9,B,Wednesday,7,Drawing,Kartik Bala,01:30 PM,02:15 PM
+9,B,Wednesday,8,Sanskrit,Sahil Bobal,02:15 PM,03:00 PM
+9,B,Thursday,1,Hindi,Dhruv Dass,08:00 AM,08:45 AM
+9,B,Thursday,2,Physical Education,Onkar Balay,08:45 AM,09:30 AM
+9,B,Thursday,3,Sanskrit,Sahil Bobal,09:30 AM,10:15 AM
+9,B,Thursday,4,General Knowledge,Faiyaz Bajwa,10:30 AM,11:15 AM
+9,B,Thursday,5,Social Science,Rohan Kulkarni,11:15 AM,12:00 PM
+9,B,Thursday,6,Computer Science,Samaira De,12:00 PM,12:45 PM
+9,B,Thursday,7,Science,Sahil Bobal,01:30 PM,02:15 PM
+9,B,Thursday,8,Drawing,Kartik Bala,02:15 PM,03:00 PM
+9,B,Friday,1,Mathematics,Samaira De,08:00 AM,08:45 AM
+9,B,Friday,2,Computer Science,Samaira De,08:45 AM,09:30 AM
+9,B,Friday,3,Sanskrit,Sahil Bobal,09:30 AM,10:15 AM
+9,B,Friday,4,English,Drishya Sachdeva,10:30 AM,11:15 AM
+9,B,Friday,5,Physical Education,Onkar Balay,11:15 AM,12:00 PM
+9,B,Friday,6,Drawing,Kartik Bala,12:00 PM,12:45 PM
+9,B,Friday,7,Science,Sahil Bobal,01:30 PM,02:15 PM
+9,B,Friday,8,General Knowledge,Faiyaz Bajwa,02:15 PM,03:00 PM
+9,B,Saturday,1,Hindi,Dhruv Dass,08:00 AM,08:45 AM
+9,B,Saturday,2,Physical Education,Onkar Balay,08:45 AM,09:30 AM
+9,B,Saturday,3,Mathematics,Samaira De,09:30 AM,10:15 AM
+9,B,Saturday,4,Computer Science,Samaira De,10:30 AM,11:15 AM
+9,B,Saturday,5,Science,Sahil Bobal,11:15 AM,12:00 PM
+9,B,Saturday,6,Sanskrit,Sahil Bobal,12:00 PM,12:45 PM
+9,B,Saturday,7,General Knowledge,Faiyaz Bajwa,01:30 PM,02:15 PM
+9,B,Saturday,8,English,Drishya Sachdeva,02:15 PM,03:00 PM
+10,A,Monday,1,Physical Education,Onkar Balay,08:00 AM,08:45 AM
+10,A,Monday,2,Social Science,Rohan Kulkarni,08:45 AM,09:30 AM
+10,A,Monday,3,General Knowledge,Faiyaz Bajwa,09:30 AM,10:15 AM
+10,A,Monday,4,Sanskrit,Sahil Bobal,10:30 AM,11:15 AM
+10,A,Monday,5,English,Drishya Sachdeva,11:15 AM,12:00 PM
+10,A,Monday,6,Computer Science,Samaira De,12:00 PM,12:45 PM
+10,A,Monday,7,Hindi,Dhruv Dass,01:30 PM,02:15 PM
+10,A,Monday,8,Mathematics,Samaira De,02:15 PM,03:00 PM
+10,A,Tuesday,1,English,Drishya Sachdeva,08:00 AM,08:45 AM
+10,A,Tuesday,2,General Knowledge,Faiyaz Bajwa,08:45 AM,09:30 AM
+10,A,Tuesday,3,Social Science,Rohan Kulkarni,09:30 AM,10:15 AM
+10,A,Tuesday,4,Science,Sahil Bobal,10:30 AM,11:15 AM
+10,A,Tuesday,5,Mathematics,Samaira De,11:15 AM,12:00 PM
+10,A,Tuesday,6,Computer Science,Samaira De,12:00 PM,12:45 PM
+10,A,Tuesday,7,Physical Education,Onkar Balay,01:30 PM,02:15 PM
+10,A,Tuesday,8,Drawing,Kartik Bala,02:15 PM,03:00 PM
+10,A,Wednesday,1,Hindi,Dhruv Dass,08:00 AM,08:45 AM
+10,A,Wednesday,2,Physical Education,Onkar Balay,08:45 AM,09:30 AM
+10,A,Wednesday,3,Social Science,Rohan Kulkarni,09:30 AM,10:15 AM
+10,A,Wednesday,4,Science,Sahil Bobal,10:30 AM,11:15 AM
+10,A,Wednesday,5,Mathematics,Samaira De,11:15 AM,12:00 PM
+10,A,Wednesday,6,English,Drishya Sachdeva,12:00 PM,12:45 PM
+10,A,Wednesday,7,General Knowledge,Faiyaz Bajwa,01:30 PM,02:15 PM
+10,A,Wednesday,8,Drawing,Kartik Bala,02:15 PM,03:00 PM
+10,A,Thursday,1,Computer Science,Samaira De,08:00 AM,08:45 AM
+10,A,Thursday,2,General Knowledge,Faiyaz Bajwa,08:45 AM,09:30 AM
+10,A,Thursday,3,Science,Sahil Bobal,09:30 AM,10:15 AM
+10,A,Thursday,4,Social Science,Rohan Kulkarni,10:30 AM,11:15 AM
+10,A,Thursday,5,English,Drishya Sachdeva,11:15 AM,12:00 PM
+10,A,Thursday,6,Sanskrit,Sahil Bobal,12:00 PM,12:45 PM
+10,A,Thursday,7,Hindi,Dhruv Dass,01:30 PM,02:15 PM
+10,A,Thursday,8,Mathematics,Samaira De,02:15 PM,03:00 PM
+10,A,Friday,1,Social Science,Rohan Kulkarni,08:00 AM,08:45 AM
+10,A,Friday,2,Computer Science,Samaira De,08:45 AM,09:30 AM
+10,A,Friday,3,English,Drishya Sachdeva,09:30 AM,10:15 AM
+10,A,Friday,4,Hindi,Dhruv Dass,10:30 AM,11:15 AM
+10,A,Friday,5,Science,Sahil Bobal,11:15 AM,12:00 PM
+10,A,Friday,6,Sanskrit,Sahil Bobal,12:00 PM,12:45 PM
+10,A,Friday,7,Mathematics,Samaira De,01:30 PM,02:15 PM
+10,A,Friday,8,General Knowledge,Faiyaz Bajwa,02:15 PM,03:00 PM
+10,A,Saturday,1,General Knowledge,Faiyaz Bajwa,08:00 AM,08:45 AM
+10,A,Saturday,2,Hindi,Dhruv Dass,08:45 AM,09:30 AM
+10,A,Saturday,3,Science,Sahil Bobal,09:30 AM,10:15 AM
+10,A,Saturday,4,Sanskrit,Sahil Bobal,10:30 AM,11:15 AM
+10,A,Saturday,5,Mathematics,Samaira De,11:15 AM,12:00 PM
+10,A,Saturday,6,English,Drishya Sachdeva,12:00 PM,12:45 PM
+10,A,Saturday,7,Social Science,Rohan Kulkarni,01:30 PM,02:15 PM
+10,A,Saturday,8,Drawing,Kartik Bala,02:15 PM,03:00 PM
+10,B,Monday,1,Sanskrit,Sahil Bobal,08:00 AM,08:45 AM
+10,B,Monday,2,Drawing,Kartik Bala,08:45 AM,09:30 AM
+10,B,Monday,3,General Knowledge,Faiyaz Bajwa,09:30 AM,10:15 AM
+10,B,Monday,4,Physical Education,Onkar Balay,10:30 AM,11:15 AM
+10,B,Monday,5,Science,Sahil Bobal,11:15 AM,12:00 PM
+10,B,Monday,6,Hindi,Dhruv Dass,12:00 PM,12:45 PM
+10,B,Monday,7,English,Drishya Sachdeva,01:30 PM,02:15 PM
+10,B,Monday,8,Social Science,Rohan Kulkarni,02:15 PM,03:00 PM
+10,B,Tuesday,1,Social Science,Rohan Kulkarni,08:00 AM,08:45 AM
+10,B,Tuesday,2,Drawing,Kartik Bala,08:45 AM,09:30 AM
+10,B,Tuesday,3,General Knowledge,Faiyaz Bajwa,09:30 AM,10:15 AM
+10,B,Tuesday,4,Sanskrit,Sahil Bobal,10:30 AM,11:15 AM
+10,B,Tuesday,5,Physical Education,Onkar Balay,11:15 AM,12:00 PM
+10,B,Tuesday,6,Hindi,Dhruv Dass,12:00 PM,12:45 PM
+10,B,Tuesday,7,English,Drishya Sachdeva,01:30 PM,02:15 PM
+10,B,Tuesday,8,Science,Sahil Bobal,02:15 PM,03:00 PM
+10,B,Wednesday,1,Computer Science,Samaira De,08:00 AM,08:45 AM
+10,B,Wednesday,2,General Knowledge,Faiyaz Bajwa,08:45 AM,09:30 AM
+10,B,Wednesday,3,Drawing,Kartik Bala,09:30 AM,10:15 AM
+10,B,Wednesday,4,Science,Sahil Bobal,10:30 AM,11:15 AM
+10,B,Wednesday,5,Physical Education,Onkar Balay,11:15 AM,12:00 PM
+10,B,Wednesday,6,Hindi,Dhruv Dass,12:00 PM,12:45 PM
+10,B,Wednesday,7,Social Science,Rohan Kulkarni,01:30 PM,02:15 PM
+10,B,Wednesday,8,English,Drishya Sachdeva,02:15 PM,03:00 PM
+10,B,Thursday,1,Physical Education,Onkar Balay,08:00 AM,08:45 AM
+10,B,Thursday,2,Mathematics,Samaira De,08:45 AM,09:30 AM
+10,B,Thursday,3,Sanskrit,Sahil Bobal,09:30 AM,10:15 AM
+10,B,Thursday,4,General Knowledge,Faiyaz Bajwa,10:30 AM,11:15 AM
+10,B,Thursday,5,English,Drishya Sachdeva,11:15 AM,12:00 PM
+10,B,Thursday,6,Science,Sahil Bobal,12:00 PM,12:45 PM
+10,B,Thursday,7,Social Science,Rohan Kulkarni,01:30 PM,02:15 PM
+10,B,Thursday,8,Computer Science,Samaira De,02:15 PM,03:00 PM
+10,B,Friday,1,Drawing,Kartik Bala,08:00 AM,08:45 AM
+10,B,Friday,2,Social Science,Rohan Kulkarni,08:45 AM,09:30 AM
+10,B,Friday,3,Physical Education,Onkar Balay,09:30 AM,10:15 AM
+10,B,Friday,4,Science,Sahil Bobal,10:30 AM,11:15 AM
+10,B,Friday,5,Hindi,Dhruv Dass,11:15 AM,12:00 PM
+10,B,Friday,6,Sanskrit,Sahil Bobal,12:00 PM,12:45 PM
+10,B,Friday,7,Mathematics,Samaira De,01:30 PM,02:15 PM
+10,B,Friday,8,General Knowledge,Faiyaz Bajwa,02:15 PM,03:00 PM
+10,B,Saturday,1,Mathematics,Samaira De,08:00 AM,08:45 AM
+10,B,Saturday,2,Hindi,Dhruv Dass,08:45 AM,09:30 AM
+10,B,Saturday,3,Physical Education,Onkar Balay,09:30 AM,10:15 AM
+10,B,Saturday,4,Science,Sahil Bobal,10:30 AM,11:15 AM
+10,B,Saturday,5,Drawing,Kartik Bala,11:15 AM,12:00 PM
+10,B,Saturday,6,Social Science,Rohan Kulkarni,12:00 PM,12:45 PM
+10,B,Saturday,7,Sanskrit,Sahil Bobal,01:30 PM,02:15 PM
+10,B,Saturday,8,General Knowledge,Faiyaz Bajwa,02:15 PM,03:00 PM

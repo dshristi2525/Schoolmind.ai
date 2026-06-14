@@ -1,0 +1,2501 @@
+test_id,student_id,subject,test_type,max_marks,obtained_marks,test_date
+1,1,Mathematics,Class Test,20,17.3,2025-02-15
+2,1,Mathematics,Unit Test 1,50,44.5,2025-03-20
+3,1,Mathematics,Unit Test 2,50,50,2025-07-25
+4,1,Mathematics,Mid-Term Exam,80,68.8,2025-09-10
+5,1,Mathematics,Final Exam,100,88.0,2025-12-05
+6,1,Science,Class Test,20,16.9,2025-02-15
+7,1,Science,Unit Test 1,50,41.1,2025-03-20
+8,1,Science,Unit Test 2,50,43.3,2025-07-25
+9,1,Science,Mid-Term Exam,80,63.6,2025-09-10
+10,1,Science,Final Exam,100,84.1,2025-12-05
+11,1,English,Class Test,20,14.6,2025-02-15
+12,1,English,Unit Test 1,50,38.3,2025-03-20
+13,1,English,Unit Test 2,50,37.1,2025-07-25
+14,1,English,Mid-Term Exam,80,58.0,2025-09-10
+15,1,English,Final Exam,100,70.8,2025-12-05
+16,1,Hindi,Class Test,20,20,2025-02-15
+17,1,Hindi,Unit Test 1,50,50,2025-03-20
+18,1,Hindi,Unit Test 2,50,45.8,2025-07-25
+19,1,Hindi,Mid-Term Exam,80,80,2025-09-10
+20,1,Hindi,Final Exam,100,100,2025-12-05
+21,1,Social Science,Class Test,20,16.3,2025-02-15
+22,1,Social Science,Unit Test 1,50,46.6,2025-03-20
+23,1,Social Science,Unit Test 2,50,50.0,2025-07-25
+24,1,Social Science,Mid-Term Exam,80,79.1,2025-09-10
+25,1,Social Science,Final Exam,100,94.5,2025-12-05
+26,1,Computer Science,Class Test,20,17.3,2025-02-15
+27,1,Computer Science,Unit Test 1,50,49.7,2025-03-20
+28,1,Computer Science,Unit Test 2,50,46.1,2025-07-25
+29,1,Computer Science,Mid-Term Exam,80,69.5,2025-09-10
+30,1,Computer Science,Final Exam,100,87.0,2025-12-05
+31,1,General Knowledge,Class Test,20,17.8,2025-02-15
+32,1,General Knowledge,Unit Test 1,50,44.3,2025-03-20
+33,1,General Knowledge,Unit Test 2,50,45.6,2025-07-25
+34,1,General Knowledge,Mid-Term Exam,80,79.7,2025-09-10
+35,1,General Knowledge,Final Exam,100,100,2025-12-05
+36,1,Drawing,Class Test,20,20,2025-02-15
+37,1,Drawing,Unit Test 1,50,50,2025-03-20
+38,1,Drawing,Unit Test 2,50,50,2025-07-25
+39,1,Drawing,Mid-Term Exam,80,80,2025-09-10
+40,1,Drawing,Final Exam,100,88.4,2025-12-05
+41,1,Sanskrit,Class Test,20,14.6,2025-02-15
+42,1,Sanskrit,Unit Test 1,50,37.9,2025-03-20
+43,1,Sanskrit,Unit Test 2,50,41.0,2025-07-25
+44,1,Sanskrit,Mid-Term Exam,80,67.1,2025-09-10
+45,1,Sanskrit,Final Exam,100,84.5,2025-12-05
+46,1,Physical Education,Class Test,20,17.3,2025-02-15
+47,1,Physical Education,Unit Test 1,50,43.5,2025-03-20
+48,1,Physical Education,Unit Test 2,50,43.0,2025-07-25
+49,1,Physical Education,Mid-Term Exam,80,75.5,2025-09-10
+50,1,Physical Education,Final Exam,100,94.8,2025-12-05
+51,2,Mathematics,Class Test,20,12.7,2025-02-15
+52,2,Mathematics,Unit Test 1,50,26.8,2025-03-20
+53,2,Mathematics,Unit Test 2,50,26.3,2025-07-25
+54,2,Mathematics,Mid-Term Exam,80,45.7,2025-09-10
+55,2,Mathematics,Final Exam,100,66.4,2025-12-05
+56,2,Science,Class Test,20,13.2,2025-02-15
+57,2,Science,Unit Test 1,50,35.3,2025-03-20
+58,2,Science,Unit Test 2,50,33.8,2025-07-25
+59,2,Science,Mid-Term Exam,80,59.9,2025-09-10
+60,2,Science,Final Exam,100,55.9,2025-12-05
+61,2,English,Class Test,20,12.5,2025-02-15
+62,2,English,Unit Test 1,50,37.4,2025-03-20
+63,2,English,Unit Test 2,50,34.0,2025-07-25
+64,2,English,Mid-Term Exam,80,54.7,2025-09-10
+65,2,English,Final Exam,100,81.0,2025-12-05
+66,2,Hindi,Class Test,20,11.5,2025-02-15
+67,2,Hindi,Unit Test 1,50,33.7,2025-03-20
+68,2,Hindi,Unit Test 2,50,27.5,2025-07-25
+69,2,Hindi,Mid-Term Exam,80,48.2,2025-09-10
+70,2,Hindi,Final Exam,100,57.1,2025-12-05
+71,2,Social Science,Class Test,20,17.6,2025-02-15
+72,2,Social Science,Unit Test 1,50,31.9,2025-03-20
+73,2,Social Science,Unit Test 2,50,30.4,2025-07-25
+74,2,Social Science,Mid-Term Exam,80,68.0,2025-09-10
+75,2,Social Science,Final Exam,100,76.3,2025-12-05
+76,2,Computer Science,Class Test,20,15.1,2025-02-15
+77,2,Computer Science,Unit Test 1,50,32.2,2025-03-20
+78,2,Computer Science,Unit Test 2,50,31.2,2025-07-25
+79,2,Computer Science,Mid-Term Exam,80,67.1,2025-09-10
+80,2,Computer Science,Final Exam,100,64.3,2025-12-05
+81,2,General Knowledge,Class Test,20,9.3,2025-02-15
+82,2,General Knowledge,Unit Test 1,50,31.0,2025-03-20
+83,2,General Knowledge,Unit Test 2,50,33.7,2025-07-25
+84,2,General Knowledge,Mid-Term Exam,80,36.3,2025-09-10
+85,2,General Knowledge,Final Exam,100,64.3,2025-12-05
+86,2,Drawing,Class Test,20,10.1,2025-02-15
+87,2,Drawing,Unit Test 1,50,27.8,2025-03-20
+88,2,Drawing,Unit Test 2,50,38.3,2025-07-25
+89,2,Drawing,Mid-Term Exam,80,44.2,2025-09-10
+90,2,Drawing,Final Exam,100,67.7,2025-12-05
+91,2,Sanskrit,Class Test,20,12.2,2025-02-15
+92,2,Sanskrit,Unit Test 1,50,25.7,2025-03-20
+93,2,Sanskrit,Unit Test 2,50,32.6,2025-07-25
+94,2,Sanskrit,Mid-Term Exam,80,37.0,2025-09-10
+95,2,Sanskrit,Final Exam,100,45.3,2025-12-05
+96,2,Physical Education,Class Test,20,10.3,2025-02-15
+97,2,Physical Education,Unit Test 1,50,35.4,2025-03-20
+98,2,Physical Education,Unit Test 2,50,33.8,2025-07-25
+99,2,Physical Education,Mid-Term Exam,80,53.6,2025-09-10
+100,2,Physical Education,Final Exam,100,52.2,2025-12-05
+101,3,Mathematics,Class Test,20,11.6,2025-02-15
+102,3,Mathematics,Unit Test 1,50,40.0,2025-03-20
+103,3,Mathematics,Unit Test 2,50,43.2,2025-07-25
+104,3,Mathematics,Mid-Term Exam,80,61.2,2025-09-10
+105,3,Mathematics,Final Exam,100,87.3,2025-12-05
+106,3,Science,Class Test,20,12.3,2025-02-15
+107,3,Science,Unit Test 1,50,28.0,2025-03-20
+108,3,Science,Unit Test 2,50,37.9,2025-07-25
+109,3,Science,Mid-Term Exam,80,55.7,2025-09-10
+110,3,Science,Final Exam,100,62.7,2025-12-05
+111,3,English,Class Test,20,11.0,2025-02-15
+112,3,English,Unit Test 1,50,32.4,2025-03-20
+113,3,English,Unit Test 2,50,26.2,2025-07-25
+114,3,English,Mid-Term Exam,80,56.4,2025-09-10
+115,3,English,Final Exam,100,71.2,2025-12-05
+116,3,Hindi,Class Test,20,16.7,2025-02-15
+117,3,Hindi,Unit Test 1,50,32.5,2025-03-20
+118,3,Hindi,Unit Test 2,50,36.2,2025-07-25
+119,3,Hindi,Mid-Term Exam,80,62.2,2025-09-10
+120,3,Hindi,Final Exam,100,69.0,2025-12-05
+121,3,Social Science,Class Test,20,16.6,2025-02-15
+122,3,Social Science,Unit Test 1,50,31.6,2025-03-20
+123,3,Social Science,Unit Test 2,50,37.9,2025-07-25
+124,3,Social Science,Mid-Term Exam,80,58.3,2025-09-10
+125,3,Social Science,Final Exam,100,83.3,2025-12-05
+126,3,Computer Science,Class Test,20,11.2,2025-02-15
+127,3,Computer Science,Unit Test 1,50,34.1,2025-03-20
+128,3,Computer Science,Unit Test 2,50,25.3,2025-07-25
+129,3,Computer Science,Mid-Term Exam,80,45.1,2025-09-10
+130,3,Computer Science,Final Exam,100,65.2,2025-12-05
+131,3,General Knowledge,Class Test,20,10.4,2025-02-15
+132,3,General Knowledge,Unit Test 1,50,30.8,2025-03-20
+133,3,General Knowledge,Unit Test 2,50,26.5,2025-07-25
+134,3,General Knowledge,Mid-Term Exam,80,41.9,2025-09-10
+135,3,General Knowledge,Final Exam,100,55.7,2025-12-05
+136,3,Drawing,Class Test,20,12.1,2025-02-15
+137,3,Drawing,Unit Test 1,50,25.6,2025-03-20
+138,3,Drawing,Unit Test 2,50,29.3,2025-07-25
+139,3,Drawing,Mid-Term Exam,80,34.9,2025-09-10
+140,3,Drawing,Final Exam,100,68.7,2025-12-05
+141,3,Sanskrit,Class Test,20,14.1,2025-02-15
+142,3,Sanskrit,Unit Test 1,50,45.4,2025-03-20
+143,3,Sanskrit,Unit Test 2,50,38.3,2025-07-25
+144,3,Sanskrit,Mid-Term Exam,80,61.1,2025-09-10
+145,3,Sanskrit,Final Exam,100,89.4,2025-12-05
+146,3,Physical Education,Class Test,20,12.8,2025-02-15
+147,3,Physical Education,Unit Test 1,50,38.0,2025-03-20
+148,3,Physical Education,Unit Test 2,50,36.3,2025-07-25
+149,3,Physical Education,Mid-Term Exam,80,59.1,2025-09-10
+150,3,Physical Education,Final Exam,100,75.7,2025-12-05
+151,4,Mathematics,Class Test,20,12.0,2025-02-15
+152,4,Mathematics,Unit Test 1,50,28.5,2025-03-20
+153,4,Mathematics,Unit Test 2,50,34.6,2025-07-25
+154,4,Mathematics,Mid-Term Exam,80,52.1,2025-09-10
+155,4,Mathematics,Final Exam,100,60.5,2025-12-05
+156,4,Science,Class Test,20,13.8,2025-02-15
+157,4,Science,Unit Test 1,50,40.7,2025-03-20
+158,4,Science,Unit Test 2,50,36.9,2025-07-25
+159,4,Science,Mid-Term Exam,80,67.3,2025-09-10
+160,4,Science,Final Exam,100,71.8,2025-12-05
+161,4,English,Class Test,20,14.5,2025-02-15
+162,4,English,Unit Test 1,50,35.1,2025-03-20
+163,4,English,Unit Test 2,50,36.4,2025-07-25
+164,4,English,Mid-Term Exam,80,37.4,2025-09-10
+165,4,English,Final Exam,100,59.3,2025-12-05
+166,4,Hindi,Class Test,20,10.6,2025-02-15
+167,4,Hindi,Unit Test 1,50,35.6,2025-03-20
+168,4,Hindi,Unit Test 2,50,35.1,2025-07-25
+169,4,Hindi,Mid-Term Exam,80,40.8,2025-09-10
+170,4,Hindi,Final Exam,100,70.8,2025-12-05
+171,4,Social Science,Class Test,20,15.8,2025-02-15
+172,4,Social Science,Unit Test 1,50,29.7,2025-03-20
+173,4,Social Science,Unit Test 2,50,43.9,2025-07-25
+174,4,Social Science,Mid-Term Exam,80,59.8,2025-09-10
+175,4,Social Science,Final Exam,100,93.8,2025-12-05
+176,4,Computer Science,Class Test,20,14.8,2025-02-15
+177,4,Computer Science,Unit Test 1,50,34.2,2025-03-20
+178,4,Computer Science,Unit Test 2,50,39.9,2025-07-25
+179,4,Computer Science,Mid-Term Exam,80,59.6,2025-09-10
+180,4,Computer Science,Final Exam,100,78.6,2025-12-05
+181,4,General Knowledge,Class Test,20,13.7,2025-02-15
+182,4,General Knowledge,Unit Test 1,50,34.5,2025-03-20
+183,4,General Knowledge,Unit Test 2,50,36.5,2025-07-25
+184,4,General Knowledge,Mid-Term Exam,80,43.9,2025-09-10
+185,4,General Knowledge,Final Exam,100,50.2,2025-12-05
+186,4,Drawing,Class Test,20,13.4,2025-02-15
+187,4,Drawing,Unit Test 1,50,31.8,2025-03-20
+188,4,Drawing,Unit Test 2,50,38.4,2025-07-25
+189,4,Drawing,Mid-Term Exam,80,56.5,2025-09-10
+190,4,Drawing,Final Exam,100,49.9,2025-12-05
+191,4,Sanskrit,Class Test,20,12.0,2025-02-15
+192,4,Sanskrit,Unit Test 1,50,26.1,2025-03-20
+193,4,Sanskrit,Unit Test 2,50,31.1,2025-07-25
+194,4,Sanskrit,Mid-Term Exam,80,52.5,2025-09-10
+195,4,Sanskrit,Final Exam,100,48.1,2025-12-05
+196,4,Physical Education,Class Test,20,14.0,2025-02-15
+197,4,Physical Education,Unit Test 1,50,30.2,2025-03-20
+198,4,Physical Education,Unit Test 2,50,28.5,2025-07-25
+199,4,Physical Education,Mid-Term Exam,80,56.8,2025-09-10
+200,4,Physical Education,Final Exam,100,45.1,2025-12-05
+201,5,Mathematics,Class Test,20,10.5,2025-02-15
+202,5,Mathematics,Unit Test 1,50,29.4,2025-03-20
+203,5,Mathematics,Unit Test 2,50,36.2,2025-07-25
+204,5,Mathematics,Mid-Term Exam,80,49.8,2025-09-10
+205,5,Mathematics,Final Exam,100,45.9,2025-12-05
+206,5,Science,Class Test,20,13.5,2025-02-15
+207,5,Science,Unit Test 1,50,31.6,2025-03-20
+208,5,Science,Unit Test 2,50,29.8,2025-07-25
+209,5,Science,Mid-Term Exam,80,57.3,2025-09-10
+210,5,Science,Final Exam,100,78.2,2025-12-05
+211,5,English,Class Test,20,13.9,2025-02-15
+212,5,English,Unit Test 1,50,32.7,2025-03-20
+213,5,English,Unit Test 2,50,30.4,2025-07-25
+214,5,English,Mid-Term Exam,80,35.7,2025-09-10
+215,5,English,Final Exam,100,44.5,2025-12-05
+216,5,Hindi,Class Test,20,14.0,2025-02-15
+217,5,Hindi,Unit Test 1,50,38.0,2025-03-20
+218,5,Hindi,Unit Test 2,50,41.3,2025-07-25
+219,5,Hindi,Mid-Term Exam,80,59.7,2025-09-10
+220,5,Hindi,Final Exam,100,76.6,2025-12-05
+221,5,Social Science,Class Test,20,12.3,2025-02-15
+222,5,Social Science,Unit Test 1,50,25.3,2025-03-20
+223,5,Social Science,Unit Test 2,50,26.4,2025-07-25
+224,5,Social Science,Mid-Term Exam,80,55.1,2025-09-10
+225,5,Social Science,Final Exam,100,63.9,2025-12-05
+226,5,Computer Science,Class Test,20,17.2,2025-02-15
+227,5,Computer Science,Unit Test 1,50,31.0,2025-03-20
+228,5,Computer Science,Unit Test 2,50,42.9,2025-07-25
+229,5,Computer Science,Mid-Term Exam,80,62.1,2025-09-10
+230,5,Computer Science,Final Exam,100,61.0,2025-12-05
+231,5,General Knowledge,Class Test,20,10.7,2025-02-15
+232,5,General Knowledge,Unit Test 1,50,41.7,2025-03-20
+233,5,General Knowledge,Unit Test 2,50,30.6,2025-07-25
+234,5,General Knowledge,Mid-Term Exam,80,56.3,2025-09-10
+235,5,General Knowledge,Final Exam,100,57.7,2025-12-05
+236,5,Drawing,Class Test,20,16.0,2025-02-15
+237,5,Drawing,Unit Test 1,50,27.9,2025-03-20
+238,5,Drawing,Unit Test 2,50,40.9,2025-07-25
+239,5,Drawing,Mid-Term Exam,80,62.8,2025-09-10
+240,5,Drawing,Final Exam,100,80.6,2025-12-05
+241,5,Sanskrit,Class Test,20,11.4,2025-02-15
+242,5,Sanskrit,Unit Test 1,50,36.1,2025-03-20
+243,5,Sanskrit,Unit Test 2,50,41.4,2025-07-25
+244,5,Sanskrit,Mid-Term Exam,80,64.3,2025-09-10
+245,5,Sanskrit,Final Exam,100,80.0,2025-12-05
+246,5,Physical Education,Class Test,20,12.5,2025-02-15
+247,5,Physical Education,Unit Test 1,50,39.5,2025-03-20
+248,5,Physical Education,Unit Test 2,50,31.8,2025-07-25
+249,5,Physical Education,Mid-Term Exam,80,47.8,2025-09-10
+250,5,Physical Education,Final Exam,100,62.1,2025-12-05
+251,6,Mathematics,Class Test,20,14.6,2025-02-15
+252,6,Mathematics,Unit Test 1,50,32.7,2025-03-20
+253,6,Mathematics,Unit Test 2,50,28.6,2025-07-25
+254,6,Mathematics,Mid-Term Exam,80,67.8,2025-09-10
+255,6,Mathematics,Final Exam,100,87.4,2025-12-05
+256,6,Science,Class Test,20,14.9,2025-02-15
+257,6,Science,Unit Test 1,50,38.1,2025-03-20
+258,6,Science,Unit Test 2,50,38.3,2025-07-25
+259,6,Science,Mid-Term Exam,80,49.3,2025-09-10
+260,6,Science,Final Exam,100,72.3,2025-12-05
+261,6,English,Class Test,20,14.6,2025-02-15
+262,6,English,Unit Test 1,50,35.7,2025-03-20
+263,6,English,Unit Test 2,50,28.1,2025-07-25
+264,6,English,Mid-Term Exam,80,43.0,2025-09-10
+265,6,English,Final Exam,100,48.2,2025-12-05
+266,6,Hindi,Class Test,20,12.6,2025-02-15
+267,6,Hindi,Unit Test 1,50,39.4,2025-03-20
+268,6,Hindi,Unit Test 2,50,31.3,2025-07-25
+269,6,Hindi,Mid-Term Exam,80,56.3,2025-09-10
+270,6,Hindi,Final Exam,100,62.3,2025-12-05
+271,6,Social Science,Class Test,20,10.2,2025-02-15
+272,6,Social Science,Unit Test 1,50,28.7,2025-03-20
+273,6,Social Science,Unit Test 2,50,37.1,2025-07-25
+274,6,Social Science,Mid-Term Exam,80,46.9,2025-09-10
+275,6,Social Science,Final Exam,100,78.6,2025-12-05
+276,6,Computer Science,Class Test,20,15.8,2025-02-15
+277,6,Computer Science,Unit Test 1,50,28.7,2025-03-20
+278,6,Computer Science,Unit Test 2,50,35.7,2025-07-25
+279,6,Computer Science,Mid-Term Exam,80,47.1,2025-09-10
+280,6,Computer Science,Final Exam,100,58.4,2025-12-05
+281,6,General Knowledge,Class Test,20,11.1,2025-02-15
+282,6,General Knowledge,Unit Test 1,50,27.5,2025-03-20
+283,6,General Knowledge,Unit Test 2,50,35.1,2025-07-25
+284,6,General Knowledge,Mid-Term Exam,80,42.1,2025-09-10
+285,6,General Knowledge,Final Exam,100,56.9,2025-12-05
+286,6,Drawing,Class Test,20,12.2,2025-02-15
+287,6,Drawing,Unit Test 1,50,35.9,2025-03-20
+288,6,Drawing,Unit Test 2,50,27.9,2025-07-25
+289,6,Drawing,Mid-Term Exam,80,64.1,2025-09-10
+290,6,Drawing,Final Exam,100,78.3,2025-12-05
+291,6,Sanskrit,Class Test,20,11.6,2025-02-15
+292,6,Sanskrit,Unit Test 1,50,32.7,2025-03-20
+293,6,Sanskrit,Unit Test 2,50,29.0,2025-07-25
+294,6,Sanskrit,Mid-Term Exam,80,48.2,2025-09-10
+295,6,Sanskrit,Final Exam,100,62.7,2025-12-05
+296,6,Physical Education,Class Test,20,12.8,2025-02-15
+297,6,Physical Education,Unit Test 1,50,41.0,2025-03-20
+298,6,Physical Education,Unit Test 2,50,43.5,2025-07-25
+299,6,Physical Education,Mid-Term Exam,80,58.4,2025-09-10
+300,6,Physical Education,Final Exam,100,63.6,2025-12-05
+301,7,Mathematics,Class Test,20,16.4,2025-02-15
+302,7,Mathematics,Unit Test 1,50,41.0,2025-03-20
+303,7,Mathematics,Unit Test 2,50,43.8,2025-07-25
+304,7,Mathematics,Mid-Term Exam,80,62.2,2025-09-10
+305,7,Mathematics,Final Exam,100,87.1,2025-12-05
+306,7,Science,Class Test,20,15.1,2025-02-15
+307,7,Science,Unit Test 1,50,40.5,2025-03-20
+308,7,Science,Unit Test 2,50,41.6,2025-07-25
+309,7,Science,Mid-Term Exam,80,64.3,2025-09-10
+310,7,Science,Final Exam,100,69.2,2025-12-05
+311,7,English,Class Test,20,14.5,2025-02-15
+312,7,English,Unit Test 1,50,34.7,2025-03-20
+313,7,English,Unit Test 2,50,41.8,2025-07-25
+314,7,English,Mid-Term Exam,80,54.2,2025-09-10
+315,7,English,Final Exam,100,71.0,2025-12-05
+316,7,Hindi,Class Test,20,15.7,2025-02-15
+317,7,Hindi,Unit Test 1,50,43.2,2025-03-20
+318,7,Hindi,Unit Test 2,50,39.9,2025-07-25
+319,7,Hindi,Mid-Term Exam,80,71.0,2025-09-10
+320,7,Hindi,Final Exam,100,75.3,2025-12-05
+321,7,Social Science,Class Test,20,17.4,2025-02-15
+322,7,Social Science,Unit Test 1,50,41.2,2025-03-20
+323,7,Social Science,Unit Test 2,50,48.0,2025-07-25
+324,7,Social Science,Mid-Term Exam,80,70.7,2025-09-10
+325,7,Social Science,Final Exam,100,95.7,2025-12-05
+326,7,Computer Science,Class Test,20,17.1,2025-02-15
+327,7,Computer Science,Unit Test 1,50,42.2,2025-03-20
+328,7,Computer Science,Unit Test 2,50,49.7,2025-07-25
+329,7,Computer Science,Mid-Term Exam,80,65.3,2025-09-10
+330,7,Computer Science,Final Exam,100,81.0,2025-12-05
+331,7,General Knowledge,Class Test,20,16.5,2025-02-15
+332,7,General Knowledge,Unit Test 1,50,48.4,2025-03-20
+333,7,General Knowledge,Unit Test 2,50,43.6,2025-07-25
+334,7,General Knowledge,Mid-Term Exam,80,69.0,2025-09-10
+335,7,General Knowledge,Final Exam,100,84.2,2025-12-05
+336,7,Drawing,Class Test,20,19.1,2025-02-15
+337,7,Drawing,Unit Test 1,50,50,2025-03-20
+338,7,Drawing,Unit Test 2,50,47.8,2025-07-25
+339,7,Drawing,Mid-Term Exam,80,73.4,2025-09-10
+340,7,Drawing,Final Exam,100,93.6,2025-12-05
+341,7,Sanskrit,Class Test,20,16.6,2025-02-15
+342,7,Sanskrit,Unit Test 1,50,36.4,2025-03-20
+343,7,Sanskrit,Unit Test 2,50,40.2,2025-07-25
+344,7,Sanskrit,Mid-Term Exam,80,59.2,2025-09-10
+345,7,Sanskrit,Final Exam,100,86.9,2025-12-05
+346,7,Physical Education,Class Test,20,15.8,2025-02-15
+347,7,Physical Education,Unit Test 1,50,42.4,2025-03-20
+348,7,Physical Education,Unit Test 2,50,42.2,2025-07-25
+349,7,Physical Education,Mid-Term Exam,80,60.6,2025-09-10
+350,7,Physical Education,Final Exam,100,72.6,2025-12-05
+351,8,Mathematics,Class Test,20,13.7,2025-02-15
+352,8,Mathematics,Unit Test 1,50,38.0,2025-03-20
+353,8,Mathematics,Unit Test 2,50,38.4,2025-07-25
+354,8,Mathematics,Mid-Term Exam,80,52.8,2025-09-10
+355,8,Mathematics,Final Exam,100,53.2,2025-12-05
+356,8,Science,Class Test,20,10.6,2025-02-15
+357,8,Science,Unit Test 1,50,30.1,2025-03-20
+358,8,Science,Unit Test 2,50,29.9,2025-07-25
+359,8,Science,Mid-Term Exam,80,51.8,2025-09-10
+360,8,Science,Final Exam,100,70.6,2025-12-05
+361,8,English,Class Test,20,9.8,2025-02-15
+362,8,English,Unit Test 1,50,29.0,2025-03-20
+363,8,English,Unit Test 2,50,25.4,2025-07-25
+364,8,English,Mid-Term Exam,80,50.3,2025-09-10
+365,8,English,Final Exam,100,58.2,2025-12-05
+366,8,Hindi,Class Test,20,11.0,2025-02-15
+367,8,Hindi,Unit Test 1,50,32.6,2025-03-20
+368,8,Hindi,Unit Test 2,50,27.0,2025-07-25
+369,8,Hindi,Mid-Term Exam,80,65.3,2025-09-10
+370,8,Hindi,Final Exam,100,55.9,2025-12-05
+371,8,Social Science,Class Test,20,14.8,2025-02-15
+372,8,Social Science,Unit Test 1,50,36.8,2025-03-20
+373,8,Social Science,Unit Test 2,50,35.8,2025-07-25
+374,8,Social Science,Mid-Term Exam,80,53.2,2025-09-10
+375,8,Social Science,Final Exam,100,81.9,2025-12-05
+376,8,Computer Science,Class Test,20,13.2,2025-02-15
+377,8,Computer Science,Unit Test 1,50,37.5,2025-03-20
+378,8,Computer Science,Unit Test 2,50,35.5,2025-07-25
+379,8,Computer Science,Mid-Term Exam,80,52.7,2025-09-10
+380,8,Computer Science,Final Exam,100,71.5,2025-12-05
+381,8,General Knowledge,Class Test,20,12.7,2025-02-15
+382,8,General Knowledge,Unit Test 1,50,36.1,2025-03-20
+383,8,General Knowledge,Unit Test 2,50,33.7,2025-07-25
+384,8,General Knowledge,Mid-Term Exam,80,67.2,2025-09-10
+385,8,General Knowledge,Final Exam,100,55.0,2025-12-05
+386,8,Drawing,Class Test,20,12.7,2025-02-15
+387,8,Drawing,Unit Test 1,50,43.0,2025-03-20
+388,8,Drawing,Unit Test 2,50,35.4,2025-07-25
+389,8,Drawing,Mid-Term Exam,80,65.8,2025-09-10
+390,8,Drawing,Final Exam,100,65.6,2025-12-05
+391,8,Sanskrit,Class Test,20,15.1,2025-02-15
+392,8,Sanskrit,Unit Test 1,50,38.2,2025-03-20
+393,8,Sanskrit,Unit Test 2,50,26.5,2025-07-25
+394,8,Sanskrit,Mid-Term Exam,80,61.2,2025-09-10
+395,8,Sanskrit,Final Exam,100,51.1,2025-12-05
+396,8,Physical Education,Class Test,20,11.0,2025-02-15
+397,8,Physical Education,Unit Test 1,50,34.4,2025-03-20
+398,8,Physical Education,Unit Test 2,50,34.9,2025-07-25
+399,8,Physical Education,Mid-Term Exam,80,57.7,2025-09-10
+400,8,Physical Education,Final Exam,100,70.7,2025-12-05
+401,9,Mathematics,Class Test,20,15.1,2025-02-15
+402,9,Mathematics,Unit Test 1,50,35.7,2025-03-20
+403,9,Mathematics,Unit Test 2,50,42.4,2025-07-25
+404,9,Mathematics,Mid-Term Exam,80,61.0,2025-09-10
+405,9,Mathematics,Final Exam,100,83.9,2025-12-05
+406,9,Science,Class Test,20,14.3,2025-02-15
+407,9,Science,Unit Test 1,50,34.9,2025-03-20
+408,9,Science,Unit Test 2,50,37.2,2025-07-25
+409,9,Science,Mid-Term Exam,80,56.7,2025-09-10
+410,9,Science,Final Exam,100,74.5,2025-12-05
+411,9,English,Class Test,20,19.6,2025-02-15
+412,9,English,Unit Test 1,50,47.9,2025-03-20
+413,9,English,Unit Test 2,50,45.9,2025-07-25
+414,9,English,Mid-Term Exam,80,80,2025-09-10
+415,9,English,Final Exam,100,86.1,2025-12-05
+416,9,Hindi,Class Test,20,20,2025-02-15
+417,9,Hindi,Unit Test 1,50,50,2025-03-20
+418,9,Hindi,Unit Test 2,50,49.2,2025-07-25
+419,9,Hindi,Mid-Term Exam,80,80,2025-09-10
+420,9,Hindi,Final Exam,100,100,2025-12-05
+421,9,Social Science,Class Test,20,16.0,2025-02-15
+422,9,Social Science,Unit Test 1,50,42.2,2025-03-20
+423,9,Social Science,Unit Test 2,50,45.7,2025-07-25
+424,9,Social Science,Mid-Term Exam,80,60.7,2025-09-10
+425,9,Social Science,Final Exam,100,78.4,2025-12-05
+426,9,Computer Science,Class Test,20,16.0,2025-02-15
+427,9,Computer Science,Unit Test 1,50,40.5,2025-03-20
+428,9,Computer Science,Unit Test 2,50,41.8,2025-07-25
+429,9,Computer Science,Mid-Term Exam,80,56.4,2025-09-10
+430,9,Computer Science,Final Exam,100,85.4,2025-12-05
+431,9,General Knowledge,Class Test,20,18.5,2025-02-15
+432,9,General Knowledge,Unit Test 1,50,41.1,2025-03-20
+433,9,General Knowledge,Unit Test 2,50,37.6,2025-07-25
+434,9,General Knowledge,Mid-Term Exam,80,65.1,2025-09-10
+435,9,General Knowledge,Final Exam,100,83.9,2025-12-05
+436,9,Drawing,Class Test,20,16.6,2025-02-15
+437,9,Drawing,Unit Test 1,50,39.5,2025-03-20
+438,9,Drawing,Unit Test 2,50,43.9,2025-07-25
+439,9,Drawing,Mid-Term Exam,80,64.3,2025-09-10
+440,9,Drawing,Final Exam,100,72.0,2025-12-05
+441,9,Sanskrit,Class Test,20,17.3,2025-02-15
+442,9,Sanskrit,Unit Test 1,50,47.4,2025-03-20
+443,9,Sanskrit,Unit Test 2,50,45.1,2025-07-25
+444,9,Sanskrit,Mid-Term Exam,80,67.3,2025-09-10
+445,9,Sanskrit,Final Exam,100,84.3,2025-12-05
+446,9,Physical Education,Class Test,20,18.7,2025-02-15
+447,9,Physical Education,Unit Test 1,50,50,2025-03-20
+448,9,Physical Education,Unit Test 2,50,50,2025-07-25
+449,9,Physical Education,Mid-Term Exam,80,73.9,2025-09-10
+450,9,Physical Education,Final Exam,100,100,2025-12-05
+451,10,Mathematics,Class Test,20,6.5,2025-02-15
+452,10,Mathematics,Unit Test 1,50,16.1,2025-03-20
+453,10,Mathematics,Unit Test 2,50,22.4,2025-07-25
+454,10,Mathematics,Mid-Term Exam,80,25.1,2025-09-10
+455,10,Mathematics,Final Exam,100,32.8,2025-12-05
+456,10,Science,Class Test,20,7.7,2025-02-15
+457,10,Science,Unit Test 1,50,30.0,2025-03-20
+458,10,Science,Unit Test 2,50,25.9,2025-07-25
+459,10,Science,Mid-Term Exam,80,40.0,2025-09-10
+460,10,Science,Final Exam,100,48.7,2025-12-05
+461,10,English,Class Test,20,5.5,2025-02-15
+462,10,English,Unit Test 1,50,16.3,2025-03-20
+463,10,English,Unit Test 2,50,17.9,2025-07-25
+464,10,English,Mid-Term Exam,80,26.5,2025-09-10
+465,10,English,Final Exam,100,38.2,2025-12-05
+466,10,Hindi,Class Test,20,10.3,2025-02-15
+467,10,Hindi,Unit Test 1,50,20.1,2025-03-20
+468,10,Hindi,Unit Test 2,50,17.6,2025-07-25
+469,10,Hindi,Mid-Term Exam,80,28.4,2025-09-10
+470,10,Hindi,Final Exam,100,37.3,2025-12-05
+471,10,Social Science,Class Test,20,10.3,2025-02-15
+472,10,Social Science,Unit Test 1,50,19.4,2025-03-20
+473,10,Social Science,Unit Test 2,50,23.2,2025-07-25
+474,10,Social Science,Mid-Term Exam,80,45.3,2025-09-10
+475,10,Social Science,Final Exam,100,61.0,2025-12-05
+476,10,Computer Science,Class Test,20,8.0,2025-02-15
+477,10,Computer Science,Unit Test 1,50,32.5,2025-03-20
+478,10,Computer Science,Unit Test 2,50,28.8,2025-07-25
+479,10,Computer Science,Mid-Term Exam,80,30.5,2025-09-10
+480,10,Computer Science,Final Exam,100,58.1,2025-12-05
+481,10,General Knowledge,Class Test,20,9.1,2025-02-15
+482,10,General Knowledge,Unit Test 1,50,15.4,2025-03-20
+483,10,General Knowledge,Unit Test 2,50,20.6,2025-07-25
+484,10,General Knowledge,Mid-Term Exam,80,42.0,2025-09-10
+485,10,General Knowledge,Final Exam,100,43.7,2025-12-05
+486,10,Drawing,Class Test,20,8.1,2025-02-15
+487,10,Drawing,Unit Test 1,50,25.2,2025-03-20
+488,10,Drawing,Unit Test 2,50,18.6,2025-07-25
+489,10,Drawing,Mid-Term Exam,80,47.6,2025-09-10
+490,10,Drawing,Final Exam,100,43.2,2025-12-05
+491,10,Sanskrit,Class Test,20,10.7,2025-02-15
+492,10,Sanskrit,Unit Test 1,50,14.6,2025-03-20
+493,10,Sanskrit,Unit Test 2,50,22.8,2025-07-25
+494,10,Sanskrit,Mid-Term Exam,80,30.3,2025-09-10
+495,10,Sanskrit,Final Exam,100,54.0,2025-12-05
+496,10,Physical Education,Class Test,20,9.3,2025-02-15
+497,10,Physical Education,Unit Test 1,50,16.2,2025-03-20
+498,10,Physical Education,Unit Test 2,50,22.2,2025-07-25
+499,10,Physical Education,Mid-Term Exam,80,32.5,2025-09-10
+500,10,Physical Education,Final Exam,100,31.9,2025-12-05
+501,11,Mathematics,Class Test,20,19.7,2025-02-15
+502,11,Mathematics,Unit Test 1,50,48.0,2025-03-20
+503,11,Mathematics,Unit Test 2,50,47.7,2025-07-25
+504,11,Mathematics,Mid-Term Exam,80,77.8,2025-09-10
+505,11,Mathematics,Final Exam,100,98.4,2025-12-05
+506,11,Science,Class Test,20,17.8,2025-02-15
+507,11,Science,Unit Test 1,50,47.1,2025-03-20
+508,11,Science,Unit Test 2,50,39.3,2025-07-25
+509,11,Science,Mid-Term Exam,80,67.8,2025-09-10
+510,11,Science,Final Exam,100,94.1,2025-12-05
+511,11,English,Class Test,20,20,2025-02-15
+512,11,English,Unit Test 1,50,45.8,2025-03-20
+513,11,English,Unit Test 2,50,43.8,2025-07-25
+514,11,English,Mid-Term Exam,80,73.7,2025-09-10
+515,11,English,Final Exam,100,89.2,2025-12-05
+516,11,Hindi,Class Test,20,17.8,2025-02-15
+517,11,Hindi,Unit Test 1,50,41.1,2025-03-20
+518,11,Hindi,Unit Test 2,50,37.0,2025-07-25
+519,11,Hindi,Mid-Term Exam,80,59.1,2025-09-10
+520,11,Hindi,Final Exam,100,86.2,2025-12-05
+521,11,Social Science,Class Test,20,18.0,2025-02-15
+522,11,Social Science,Unit Test 1,50,48.5,2025-03-20
+523,11,Social Science,Unit Test 2,50,49.1,2025-07-25
+524,11,Social Science,Mid-Term Exam,80,72.2,2025-09-10
+525,11,Social Science,Final Exam,100,83.0,2025-12-05
+526,11,Computer Science,Class Test,20,19.7,2025-02-15
+527,11,Computer Science,Unit Test 1,50,49.5,2025-03-20
+528,11,Computer Science,Unit Test 2,50,50,2025-07-25
+529,11,Computer Science,Mid-Term Exam,80,80.0,2025-09-10
+530,11,Computer Science,Final Exam,100,96.6,2025-12-05
+531,11,General Knowledge,Class Test,20,17.7,2025-02-15
+532,11,General Knowledge,Unit Test 1,50,50,2025-03-20
+533,11,General Knowledge,Unit Test 2,50,50,2025-07-25
+534,11,General Knowledge,Mid-Term Exam,80,80,2025-09-10
+535,11,General Knowledge,Final Exam,100,94.3,2025-12-05
+536,11,Drawing,Class Test,20,17.3,2025-02-15
+537,11,Drawing,Unit Test 1,50,50,2025-03-20
+538,11,Drawing,Unit Test 2,50,41.6,2025-07-25
+539,11,Drawing,Mid-Term Exam,80,77.7,2025-09-10
+540,11,Drawing,Final Exam,100,90.3,2025-12-05
+541,11,Sanskrit,Class Test,20,16.9,2025-02-15
+542,11,Sanskrit,Unit Test 1,50,42.4,2025-03-20
+543,11,Sanskrit,Unit Test 2,50,45.9,2025-07-25
+544,11,Sanskrit,Mid-Term Exam,80,66.9,2025-09-10
+545,11,Sanskrit,Final Exam,100,86.5,2025-12-05
+546,11,Physical Education,Class Test,20,19.4,2025-02-15
+547,11,Physical Education,Unit Test 1,50,49.4,2025-03-20
+548,11,Physical Education,Unit Test 2,50,46.1,2025-07-25
+549,11,Physical Education,Mid-Term Exam,80,80,2025-09-10
+550,11,Physical Education,Final Exam,100,100,2025-12-05
+551,12,Mathematics,Class Test,20,14.0,2025-02-15
+552,12,Mathematics,Unit Test 1,50,41.1,2025-03-20
+553,12,Mathematics,Unit Test 2,50,29.5,2025-07-25
+554,12,Mathematics,Mid-Term Exam,80,57.3,2025-09-10
+555,12,Mathematics,Final Exam,100,79.1,2025-12-05
+556,12,Science,Class Test,20,13.1,2025-02-15
+557,12,Science,Unit Test 1,50,31.9,2025-03-20
+558,12,Science,Unit Test 2,50,33.7,2025-07-25
+559,12,Science,Mid-Term Exam,80,51.9,2025-09-10
+560,12,Science,Final Exam,100,49.2,2025-12-05
+561,12,English,Class Test,20,13.5,2025-02-15
+562,12,English,Unit Test 1,50,25.6,2025-03-20
+563,12,English,Unit Test 2,50,24.3,2025-07-25
+564,12,English,Mid-Term Exam,80,45.3,2025-09-10
+565,12,English,Final Exam,100,59.5,2025-12-05
+566,12,Hindi,Class Test,20,17.0,2025-02-15
+567,12,Hindi,Unit Test 1,50,42.5,2025-03-20
+568,12,Hindi,Unit Test 2,50,36.1,2025-07-25
+569,12,Hindi,Mid-Term Exam,80,62.9,2025-09-10
+570,12,Hindi,Final Exam,100,85.4,2025-12-05
+571,12,Social Science,Class Test,20,9.4,2025-02-15
+572,12,Social Science,Unit Test 1,50,22.6,2025-03-20
+573,12,Social Science,Unit Test 2,50,26.4,2025-07-25
+574,12,Social Science,Mid-Term Exam,80,53.9,2025-09-10
+575,12,Social Science,Final Exam,100,53.3,2025-12-05
+576,12,Computer Science,Class Test,20,10.2,2025-02-15
+577,12,Computer Science,Unit Test 1,50,29.9,2025-03-20
+578,12,Computer Science,Unit Test 2,50,33.9,2025-07-25
+579,12,Computer Science,Mid-Term Exam,80,53.4,2025-09-10
+580,12,Computer Science,Final Exam,100,63.5,2025-12-05
+581,12,General Knowledge,Class Test,20,12.6,2025-02-15
+582,12,General Knowledge,Unit Test 1,50,30.1,2025-03-20
+583,12,General Knowledge,Unit Test 2,50,34.6,2025-07-25
+584,12,General Knowledge,Mid-Term Exam,80,58.8,2025-09-10
+585,12,General Knowledge,Final Exam,100,83.9,2025-12-05
+586,12,Drawing,Class Test,20,16.1,2025-02-15
+587,12,Drawing,Unit Test 1,50,29.0,2025-03-20
+588,12,Drawing,Unit Test 2,50,38.3,2025-07-25
+589,12,Drawing,Mid-Term Exam,80,59.5,2025-09-10
+590,12,Drawing,Final Exam,100,66.0,2025-12-05
+591,12,Sanskrit,Class Test,20,16.4,2025-02-15
+592,12,Sanskrit,Unit Test 1,50,27.9,2025-03-20
+593,12,Sanskrit,Unit Test 2,50,31.1,2025-07-25
+594,12,Sanskrit,Mid-Term Exam,80,58.7,2025-09-10
+595,12,Sanskrit,Final Exam,100,75.2,2025-12-05
+596,12,Physical Education,Class Test,20,13.6,2025-02-15
+597,12,Physical Education,Unit Test 1,50,29.8,2025-03-20
+598,12,Physical Education,Unit Test 2,50,26.0,2025-07-25
+599,12,Physical Education,Mid-Term Exam,80,61.1,2025-09-10
+600,12,Physical Education,Final Exam,100,54.8,2025-12-05
+601,13,Mathematics,Class Test,20,16.3,2025-02-15
+602,13,Mathematics,Unit Test 1,50,46.0,2025-03-20
+603,13,Mathematics,Unit Test 2,50,43.0,2025-07-25
+604,13,Mathematics,Mid-Term Exam,80,67.3,2025-09-10
+605,13,Mathematics,Final Exam,100,82.0,2025-12-05
+606,13,Science,Class Test,20,18.2,2025-02-15
+607,13,Science,Unit Test 1,50,50,2025-03-20
+608,13,Science,Unit Test 2,50,42.4,2025-07-25
+609,13,Science,Mid-Term Exam,80,68.1,2025-09-10
+610,13,Science,Final Exam,100,100,2025-12-05
+611,13,English,Class Test,20,17.0,2025-02-15
+612,13,English,Unit Test 1,50,44.5,2025-03-20
+613,13,English,Unit Test 2,50,50,2025-07-25
+614,13,English,Mid-Term Exam,80,68.8,2025-09-10
+615,13,English,Final Exam,100,85.4,2025-12-05
+616,13,Hindi,Class Test,20,17.6,2025-02-15
+617,13,Hindi,Unit Test 1,50,48.7,2025-03-20
+618,13,Hindi,Unit Test 2,50,49.1,2025-07-25
+619,13,Hindi,Mid-Term Exam,80,68.0,2025-09-10
+620,13,Hindi,Final Exam,100,95.6,2025-12-05
+621,13,Social Science,Class Test,20,20,2025-02-15
+622,13,Social Science,Unit Test 1,50,45.2,2025-03-20
+623,13,Social Science,Unit Test 2,50,45.7,2025-07-25
+624,13,Social Science,Mid-Term Exam,80,70.4,2025-09-10
+625,13,Social Science,Final Exam,100,100,2025-12-05
+626,13,Computer Science,Class Test,20,18.3,2025-02-15
+627,13,Computer Science,Unit Test 1,50,49.2,2025-03-20
+628,13,Computer Science,Unit Test 2,50,40.7,2025-07-25
+629,13,Computer Science,Mid-Term Exam,80,71.9,2025-09-10
+630,13,Computer Science,Final Exam,100,80.1,2025-12-05
+631,13,General Knowledge,Class Test,20,17.9,2025-02-15
+632,13,General Knowledge,Unit Test 1,50,42.7,2025-03-20
+633,13,General Knowledge,Unit Test 2,50,44.2,2025-07-25
+634,13,General Knowledge,Mid-Term Exam,80,73.8,2025-09-10
+635,13,General Knowledge,Final Exam,100,90.3,2025-12-05
+636,13,Drawing,Class Test,20,17.7,2025-02-15
+637,13,Drawing,Unit Test 1,50,45.5,2025-03-20
+638,13,Drawing,Unit Test 2,50,45.0,2025-07-25
+639,13,Drawing,Mid-Term Exam,80,59.4,2025-09-10
+640,13,Drawing,Final Exam,100,76.2,2025-12-05
+641,13,Sanskrit,Class Test,20,17.9,2025-02-15
+642,13,Sanskrit,Unit Test 1,50,42.1,2025-03-20
+643,13,Sanskrit,Unit Test 2,50,41.1,2025-07-25
+644,13,Sanskrit,Mid-Term Exam,80,58.7,2025-09-10
+645,13,Sanskrit,Final Exam,100,82.7,2025-12-05
+646,13,Physical Education,Class Test,20,18.2,2025-02-15
+647,13,Physical Education,Unit Test 1,50,44.4,2025-03-20
+648,13,Physical Education,Unit Test 2,50,46.1,2025-07-25
+649,13,Physical Education,Mid-Term Exam,80,76.3,2025-09-10
+650,13,Physical Education,Final Exam,100,92.3,2025-12-05
+651,14,Mathematics,Class Test,20,12.5,2025-02-15
+652,14,Mathematics,Unit Test 1,50,33.7,2025-03-20
+653,14,Mathematics,Unit Test 2,50,37.0,2025-07-25
+654,14,Mathematics,Mid-Term Exam,80,47.6,2025-09-10
+655,14,Mathematics,Final Exam,100,67.4,2025-12-05
+656,14,Science,Class Test,20,13.7,2025-02-15
+657,14,Science,Unit Test 1,50,26.5,2025-03-20
+658,14,Science,Unit Test 2,50,23.4,2025-07-25
+659,14,Science,Mid-Term Exam,80,53.6,2025-09-10
+660,14,Science,Final Exam,100,64.6,2025-12-05
+661,14,English,Class Test,20,11.7,2025-02-15
+662,14,English,Unit Test 1,50,24.7,2025-03-20
+663,14,English,Unit Test 2,50,26.5,2025-07-25
+664,14,English,Mid-Term Exam,80,48.7,2025-09-10
+665,14,English,Final Exam,100,57.0,2025-12-05
+666,14,Hindi,Class Test,20,11.0,2025-02-15
+667,14,Hindi,Unit Test 1,50,37.6,2025-03-20
+668,14,Hindi,Unit Test 2,50,35.8,2025-07-25
+669,14,Hindi,Mid-Term Exam,80,59.0,2025-09-10
+670,14,Hindi,Final Exam,100,62.2,2025-12-05
+671,14,Social Science,Class Test,20,12.9,2025-02-15
+672,14,Social Science,Unit Test 1,50,35.7,2025-03-20
+673,14,Social Science,Unit Test 2,50,30.7,2025-07-25
+674,14,Social Science,Mid-Term Exam,80,74.0,2025-09-10
+675,14,Social Science,Final Exam,100,59.1,2025-12-05
+676,14,Computer Science,Class Test,20,17.1,2025-02-15
+677,14,Computer Science,Unit Test 1,50,28.5,2025-03-20
+678,14,Computer Science,Unit Test 2,50,36.3,2025-07-25
+679,14,Computer Science,Mid-Term Exam,80,62.4,2025-09-10
+680,14,Computer Science,Final Exam,100,59.5,2025-12-05
+681,14,General Knowledge,Class Test,20,13.9,2025-02-15
+682,14,General Knowledge,Unit Test 1,50,25.2,2025-03-20
+683,14,General Knowledge,Unit Test 2,50,23.2,2025-07-25
+684,14,General Knowledge,Mid-Term Exam,80,51.7,2025-09-10
+685,14,General Knowledge,Final Exam,100,47.9,2025-12-05
+686,14,Drawing,Class Test,20,14.3,2025-02-15
+687,14,Drawing,Unit Test 1,50,36.2,2025-03-20
+688,14,Drawing,Unit Test 2,50,30.5,2025-07-25
+689,14,Drawing,Mid-Term Exam,80,48.9,2025-09-10
+690,14,Drawing,Final Exam,100,54.6,2025-12-05
+691,14,Sanskrit,Class Test,20,16.1,2025-02-15
+692,14,Sanskrit,Unit Test 1,50,32.2,2025-03-20
+693,14,Sanskrit,Unit Test 2,50,29.0,2025-07-25
+694,14,Sanskrit,Mid-Term Exam,80,68.1,2025-09-10
+695,14,Sanskrit,Final Exam,100,54.4,2025-12-05
+696,14,Physical Education,Class Test,20,10.8,2025-02-15
+697,14,Physical Education,Unit Test 1,50,28.5,2025-03-20
+698,14,Physical Education,Unit Test 2,50,36.3,2025-07-25
+699,14,Physical Education,Mid-Term Exam,80,46.7,2025-09-10
+700,14,Physical Education,Final Exam,100,61.2,2025-12-05
+701,15,Mathematics,Class Test,20,14.8,2025-02-15
+702,15,Mathematics,Unit Test 1,50,41.0,2025-03-20
+703,15,Mathematics,Unit Test 2,50,25.7,2025-07-25
+704,15,Mathematics,Mid-Term Exam,80,43.4,2025-09-10
+705,15,Mathematics,Final Exam,100,55.4,2025-12-05
+706,15,Science,Class Test,20,11.7,2025-02-15
+707,15,Science,Unit Test 1,50,29.5,2025-03-20
+708,15,Science,Unit Test 2,50,39.1,2025-07-25
+709,15,Science,Mid-Term Exam,80,53.0,2025-09-10
+710,15,Science,Final Exam,100,70.9,2025-12-05
+711,15,English,Class Test,20,13.5,2025-02-15
+712,15,English,Unit Test 1,50,38.4,2025-03-20
+713,15,English,Unit Test 2,50,29.2,2025-07-25
+714,15,English,Mid-Term Exam,80,53.9,2025-09-10
+715,15,English,Final Exam,100,88.8,2025-12-05
+716,15,Hindi,Class Test,20,15.1,2025-02-15
+717,15,Hindi,Unit Test 1,50,33.4,2025-03-20
+718,15,Hindi,Unit Test 2,50,29.6,2025-07-25
+719,15,Hindi,Mid-Term Exam,80,39.5,2025-09-10
+720,15,Hindi,Final Exam,100,61.6,2025-12-05
+721,15,Social Science,Class Test,20,12.3,2025-02-15
+722,15,Social Science,Unit Test 1,50,34.3,2025-03-20
+723,15,Social Science,Unit Test 2,50,34.2,2025-07-25
+724,15,Social Science,Mid-Term Exam,80,59.1,2025-09-10
+725,15,Social Science,Final Exam,100,51.1,2025-12-05
+726,15,Computer Science,Class Test,20,15.3,2025-02-15
+727,15,Computer Science,Unit Test 1,50,31.7,2025-03-20
+728,15,Computer Science,Unit Test 2,50,43.0,2025-07-25
+729,15,Computer Science,Mid-Term Exam,80,72.6,2025-09-10
+730,15,Computer Science,Final Exam,100,73.7,2025-12-05
+731,15,General Knowledge,Class Test,20,14.1,2025-02-15
+732,15,General Knowledge,Unit Test 1,50,29.5,2025-03-20
+733,15,General Knowledge,Unit Test 2,50,29.1,2025-07-25
+734,15,General Knowledge,Mid-Term Exam,80,54.6,2025-09-10
+735,15,General Knowledge,Final Exam,100,76.6,2025-12-05
+736,15,Drawing,Class Test,20,17.3,2025-02-15
+737,15,Drawing,Unit Test 1,50,43.0,2025-03-20
+738,15,Drawing,Unit Test 2,50,30.6,2025-07-25
+739,15,Drawing,Mid-Term Exam,80,64.7,2025-09-10
+740,15,Drawing,Final Exam,100,55.8,2025-12-05
+741,15,Sanskrit,Class Test,20,13.7,2025-02-15
+742,15,Sanskrit,Unit Test 1,50,25.2,2025-03-20
+743,15,Sanskrit,Unit Test 2,50,33.1,2025-07-25
+744,15,Sanskrit,Mid-Term Exam,80,44.4,2025-09-10
+745,15,Sanskrit,Final Exam,100,75.5,2025-12-05
+746,15,Physical Education,Class Test,20,15.4,2025-02-15
+747,15,Physical Education,Unit Test 1,50,30.1,2025-03-20
+748,15,Physical Education,Unit Test 2,50,38.4,2025-07-25
+749,15,Physical Education,Mid-Term Exam,80,49.2,2025-09-10
+750,15,Physical Education,Final Exam,100,81.6,2025-12-05
+751,16,Mathematics,Class Test,20,15.6,2025-02-15
+752,16,Mathematics,Unit Test 1,50,39.9,2025-03-20
+753,16,Mathematics,Unit Test 2,50,35.3,2025-07-25
+754,16,Mathematics,Mid-Term Exam,80,69.0,2025-09-10
+755,16,Mathematics,Final Exam,100,78.6,2025-12-05
+756,16,Science,Class Test,20,16.3,2025-02-15
+757,16,Science,Unit Test 1,50,40.1,2025-03-20
+758,16,Science,Unit Test 2,50,44.1,2025-07-25
+759,16,Science,Mid-Term Exam,80,64.2,2025-09-10
+760,16,Science,Final Exam,100,79.1,2025-12-05
+761,16,English,Class Test,20,19.7,2025-02-15
+762,16,English,Unit Test 1,50,50,2025-03-20
+763,16,English,Unit Test 2,50,50,2025-07-25
+764,16,English,Mid-Term Exam,80,73.9,2025-09-10
+765,16,English,Final Exam,100,100,2025-12-05
+766,16,Hindi,Class Test,20,14.3,2025-02-15
+767,16,Hindi,Unit Test 1,50,40.4,2025-03-20
+768,16,Hindi,Unit Test 2,50,38.9,2025-07-25
+769,16,Hindi,Mid-Term Exam,80,57.1,2025-09-10
+770,16,Hindi,Final Exam,100,78.7,2025-12-05
+771,16,Social Science,Class Test,20,17.9,2025-02-15
+772,16,Social Science,Unit Test 1,50,42.0,2025-03-20
+773,16,Social Science,Unit Test 2,50,39.1,2025-07-25
+774,16,Social Science,Mid-Term Exam,80,73.5,2025-09-10
+775,16,Social Science,Final Exam,100,81.1,2025-12-05
+776,16,Computer Science,Class Test,20,18.7,2025-02-15
+777,16,Computer Science,Unit Test 1,50,45.3,2025-03-20
+778,16,Computer Science,Unit Test 2,50,49.7,2025-07-25
+779,16,Computer Science,Mid-Term Exam,80,76.8,2025-09-10
+780,16,Computer Science,Final Exam,100,93.8,2025-12-05
+781,16,General Knowledge,Class Test,20,18.3,2025-02-15
+782,16,General Knowledge,Unit Test 1,50,48.5,2025-03-20
+783,16,General Knowledge,Unit Test 2,50,45.5,2025-07-25
+784,16,General Knowledge,Mid-Term Exam,80,73.2,2025-09-10
+785,16,General Knowledge,Final Exam,100,95.5,2025-12-05
+786,16,Drawing,Class Test,20,14.0,2025-02-15
+787,16,Drawing,Unit Test 1,50,38.8,2025-03-20
+788,16,Drawing,Unit Test 2,50,37.5,2025-07-25
+789,16,Drawing,Mid-Term Exam,80,58.5,2025-09-10
+790,16,Drawing,Final Exam,100,75.4,2025-12-05
+791,16,Sanskrit,Class Test,20,15.9,2025-02-15
+792,16,Sanskrit,Unit Test 1,50,37.0,2025-03-20
+793,16,Sanskrit,Unit Test 2,50,40.5,2025-07-25
+794,16,Sanskrit,Mid-Term Exam,80,64.5,2025-09-10
+795,16,Sanskrit,Final Exam,100,84.3,2025-12-05
+796,16,Physical Education,Class Test,20,20,2025-02-15
+797,16,Physical Education,Unit Test 1,50,45.4,2025-03-20
+798,16,Physical Education,Unit Test 2,50,50,2025-07-25
+799,16,Physical Education,Mid-Term Exam,80,80,2025-09-10
+800,16,Physical Education,Final Exam,100,92.2,2025-12-05
+801,17,Mathematics,Class Test,20,15.3,2025-02-15
+802,17,Mathematics,Unit Test 1,50,35.0,2025-03-20
+803,17,Mathematics,Unit Test 2,50,42.7,2025-07-25
+804,17,Mathematics,Mid-Term Exam,80,46.3,2025-09-10
+805,17,Mathematics,Final Exam,100,82.9,2025-12-05
+806,17,Science,Class Test,20,15.4,2025-02-15
+807,17,Science,Unit Test 1,50,42.7,2025-03-20
+808,17,Science,Unit Test 2,50,37.5,2025-07-25
+809,17,Science,Mid-Term Exam,80,47.5,2025-09-10
+810,17,Science,Final Exam,100,64.4,2025-12-05
+811,17,English,Class Test,20,13.1,2025-02-15
+812,17,English,Unit Test 1,50,37.0,2025-03-20
+813,17,English,Unit Test 2,50,31.4,2025-07-25
+814,17,English,Mid-Term Exam,80,38.8,2025-09-10
+815,17,English,Final Exam,100,71.6,2025-12-05
+816,17,Hindi,Class Test,20,13.3,2025-02-15
+817,17,Hindi,Unit Test 1,50,27.8,2025-03-20
+818,17,Hindi,Unit Test 2,50,25.8,2025-07-25
+819,17,Hindi,Mid-Term Exam,80,52.9,2025-09-10
+820,17,Hindi,Final Exam,100,54.3,2025-12-05
+821,17,Social Science,Class Test,20,12.7,2025-02-15
+822,17,Social Science,Unit Test 1,50,37.7,2025-03-20
+823,17,Social Science,Unit Test 2,50,31.6,2025-07-25
+824,17,Social Science,Mid-Term Exam,80,56.2,2025-09-10
+825,17,Social Science,Final Exam,100,57.5,2025-12-05
+826,17,Computer Science,Class Test,20,13.9,2025-02-15
+827,17,Computer Science,Unit Test 1,50,29.6,2025-03-20
+828,17,Computer Science,Unit Test 2,50,24.2,2025-07-25
+829,17,Computer Science,Mid-Term Exam,80,58.1,2025-09-10
+830,17,Computer Science,Final Exam,100,63.5,2025-12-05
+831,17,General Knowledge,Class Test,20,11.2,2025-02-15
+832,17,General Knowledge,Unit Test 1,50,29.0,2025-03-20
+833,17,General Knowledge,Unit Test 2,50,37.9,2025-07-25
+834,17,General Knowledge,Mid-Term Exam,80,56.2,2025-09-10
+835,17,General Knowledge,Final Exam,100,78.7,2025-12-05
+836,17,Drawing,Class Test,20,13.0,2025-02-15
+837,17,Drawing,Unit Test 1,50,36.9,2025-03-20
+838,17,Drawing,Unit Test 2,50,30.6,2025-07-25
+839,17,Drawing,Mid-Term Exam,80,67.0,2025-09-10
+840,17,Drawing,Final Exam,100,73.4,2025-12-05
+841,17,Sanskrit,Class Test,20,9.4,2025-02-15
+842,17,Sanskrit,Unit Test 1,50,27.7,2025-03-20
+843,17,Sanskrit,Unit Test 2,50,30.3,2025-07-25
+844,17,Sanskrit,Mid-Term Exam,80,46.5,2025-09-10
+845,17,Sanskrit,Final Exam,100,50.0,2025-12-05
+846,17,Physical Education,Class Test,20,14.3,2025-02-15
+847,17,Physical Education,Unit Test 1,50,43.5,2025-03-20
+848,17,Physical Education,Unit Test 2,50,37.4,2025-07-25
+849,17,Physical Education,Mid-Term Exam,80,72.0,2025-09-10
+850,17,Physical Education,Final Exam,100,65.7,2025-12-05
+851,18,Mathematics,Class Test,20,16.5,2025-02-15
+852,18,Mathematics,Unit Test 1,50,28.4,2025-03-20
+853,18,Mathematics,Unit Test 2,50,38.7,2025-07-25
+854,18,Mathematics,Mid-Term Exam,80,49.0,2025-09-10
+855,18,Mathematics,Final Exam,100,66.4,2025-12-05
+856,18,Science,Class Test,20,10.3,2025-02-15
+857,18,Science,Unit Test 1,50,37.6,2025-03-20
+858,18,Science,Unit Test 2,50,26.4,2025-07-25
+859,18,Science,Mid-Term Exam,80,47.5,2025-09-10
+860,18,Science,Final Exam,100,50.1,2025-12-05
+861,18,English,Class Test,20,14.8,2025-02-15
+862,18,English,Unit Test 1,50,28.9,2025-03-20
+863,18,English,Unit Test 2,50,33.3,2025-07-25
+864,18,English,Mid-Term Exam,80,59.8,2025-09-10
+865,18,English,Final Exam,100,56.4,2025-12-05
+866,18,Hindi,Class Test,20,12.5,2025-02-15
+867,18,Hindi,Unit Test 1,50,37.7,2025-03-20
+868,18,Hindi,Unit Test 2,50,29.2,2025-07-25
+869,18,Hindi,Mid-Term Exam,80,49.0,2025-09-10
+870,18,Hindi,Final Exam,100,64.1,2025-12-05
+871,18,Social Science,Class Test,20,9.1,2025-02-15
+872,18,Social Science,Unit Test 1,50,33.3,2025-03-20
+873,18,Social Science,Unit Test 2,50,24.0,2025-07-25
+874,18,Social Science,Mid-Term Exam,80,52.0,2025-09-10
+875,18,Social Science,Final Exam,100,47.1,2025-12-05
+876,18,Computer Science,Class Test,20,12.8,2025-02-15
+877,18,Computer Science,Unit Test 1,50,33.9,2025-03-20
+878,18,Computer Science,Unit Test 2,50,35.8,2025-07-25
+879,18,Computer Science,Mid-Term Exam,80,49.4,2025-09-10
+880,18,Computer Science,Final Exam,100,81.9,2025-12-05
+881,18,General Knowledge,Class Test,20,10.3,2025-02-15
+882,18,General Knowledge,Unit Test 1,50,35.2,2025-03-20
+883,18,General Knowledge,Unit Test 2,50,27.5,2025-07-25
+884,18,General Knowledge,Mid-Term Exam,80,49.1,2025-09-10
+885,18,General Knowledge,Final Exam,100,49.9,2025-12-05
+886,18,Drawing,Class Test,20,16.0,2025-02-15
+887,18,Drawing,Unit Test 1,50,26.6,2025-03-20
+888,18,Drawing,Unit Test 2,50,37.2,2025-07-25
+889,18,Drawing,Mid-Term Exam,80,41.3,2025-09-10
+890,18,Drawing,Final Exam,100,66.2,2025-12-05
+891,18,Sanskrit,Class Test,20,13.1,2025-02-15
+892,18,Sanskrit,Unit Test 1,50,36.8,2025-03-20
+893,18,Sanskrit,Unit Test 2,50,34.5,2025-07-25
+894,18,Sanskrit,Mid-Term Exam,80,48.0,2025-09-10
+895,18,Sanskrit,Final Exam,100,79.6,2025-12-05
+896,18,Physical Education,Class Test,20,16.0,2025-02-15
+897,18,Physical Education,Unit Test 1,50,40.7,2025-03-20
+898,18,Physical Education,Unit Test 2,50,39.4,2025-07-25
+899,18,Physical Education,Mid-Term Exam,80,61.2,2025-09-10
+900,18,Physical Education,Final Exam,100,69.9,2025-12-05
+901,19,Mathematics,Class Test,20,15.3,2025-02-15
+902,19,Mathematics,Unit Test 1,50,35.7,2025-03-20
+903,19,Mathematics,Unit Test 2,50,34.3,2025-07-25
+904,19,Mathematics,Mid-Term Exam,80,49.1,2025-09-10
+905,19,Mathematics,Final Exam,100,56.4,2025-12-05
+906,19,Science,Class Test,20,15.2,2025-02-15
+907,19,Science,Unit Test 1,50,37.8,2025-03-20
+908,19,Science,Unit Test 2,50,34.3,2025-07-25
+909,19,Science,Mid-Term Exam,80,39.7,2025-09-10
+910,19,Science,Final Exam,100,59.4,2025-12-05
+911,19,English,Class Test,20,11.0,2025-02-15
+912,19,English,Unit Test 1,50,32.5,2025-03-20
+913,19,English,Unit Test 2,50,22.5,2025-07-25
+914,19,English,Mid-Term Exam,80,41.3,2025-09-10
+915,19,English,Final Exam,100,49.8,2025-12-05
+916,19,Hindi,Class Test,20,10.2,2025-02-15
+917,19,Hindi,Unit Test 1,50,36.5,2025-03-20
+918,19,Hindi,Unit Test 2,50,29.6,2025-07-25
+919,19,Hindi,Mid-Term Exam,80,39.1,2025-09-10
+920,19,Hindi,Final Exam,100,57.7,2025-12-05
+921,19,Social Science,Class Test,20,12.1,2025-02-15
+922,19,Social Science,Unit Test 1,50,42.1,2025-03-20
+923,19,Social Science,Unit Test 2,50,45.0,2025-07-25
+924,19,Social Science,Mid-Term Exam,80,60.9,2025-09-10
+925,19,Social Science,Final Exam,100,80.2,2025-12-05
+926,19,Computer Science,Class Test,20,12.3,2025-02-15
+927,19,Computer Science,Unit Test 1,50,31.2,2025-03-20
+928,19,Computer Science,Unit Test 2,50,23.8,2025-07-25
+929,19,Computer Science,Mid-Term Exam,80,47.2,2025-09-10
+930,19,Computer Science,Final Exam,100,61.9,2025-12-05
+931,19,General Knowledge,Class Test,20,13.7,2025-02-15
+932,19,General Knowledge,Unit Test 1,50,34.3,2025-03-20
+933,19,General Knowledge,Unit Test 2,50,38.5,2025-07-25
+934,19,General Knowledge,Mid-Term Exam,80,53.2,2025-09-10
+935,19,General Knowledge,Final Exam,100,63.2,2025-12-05
+936,19,Drawing,Class Test,20,13.3,2025-02-15
+937,19,Drawing,Unit Test 1,50,31.5,2025-03-20
+938,19,Drawing,Unit Test 2,50,25.9,2025-07-25
+939,19,Drawing,Mid-Term Exam,80,40.2,2025-09-10
+940,19,Drawing,Final Exam,100,50.1,2025-12-05
+941,19,Sanskrit,Class Test,20,12.6,2025-02-15
+942,19,Sanskrit,Unit Test 1,50,24.2,2025-03-20
+943,19,Sanskrit,Unit Test 2,50,34.7,2025-07-25
+944,19,Sanskrit,Mid-Term Exam,80,47.3,2025-09-10
+945,19,Sanskrit,Final Exam,100,55.3,2025-12-05
+946,19,Physical Education,Class Test,20,10.7,2025-02-15
+947,19,Physical Education,Unit Test 1,50,40.7,2025-03-20
+948,19,Physical Education,Unit Test 2,50,27.0,2025-07-25
+949,19,Physical Education,Mid-Term Exam,80,43.5,2025-09-10
+950,19,Physical Education,Final Exam,100,59.0,2025-12-05
+951,20,Mathematics,Class Test,20,11.5,2025-02-15
+952,20,Mathematics,Unit Test 1,50,29.4,2025-03-20
+953,20,Mathematics,Unit Test 2,50,31.1,2025-07-25
+954,20,Mathematics,Mid-Term Exam,80,42.5,2025-09-10
+955,20,Mathematics,Final Exam,100,69.7,2025-12-05
+956,20,Science,Class Test,20,9.4,2025-02-15
+957,20,Science,Unit Test 1,50,31.9,2025-03-20
+958,20,Science,Unit Test 2,50,33.5,2025-07-25
+959,20,Science,Mid-Term Exam,80,53.0,2025-09-10
+960,20,Science,Final Exam,100,61.6,2025-12-05
+961,20,English,Class Test,20,11.3,2025-02-15
+962,20,English,Unit Test 1,50,38.5,2025-03-20
+963,20,English,Unit Test 2,50,36.9,2025-07-25
+964,20,English,Mid-Term Exam,80,66.0,2025-09-10
+965,20,English,Final Exam,100,64.9,2025-12-05
+966,20,Hindi,Class Test,20,17.0,2025-02-15
+967,20,Hindi,Unit Test 1,50,27.5,2025-03-20
+968,20,Hindi,Unit Test 2,50,26.3,2025-07-25
+969,20,Hindi,Mid-Term Exam,80,42.0,2025-09-10
+970,20,Hindi,Final Exam,100,59.0,2025-12-05
+971,20,Social Science,Class Test,20,11.6,2025-02-15
+972,20,Social Science,Unit Test 1,50,27.7,2025-03-20
+973,20,Social Science,Unit Test 2,50,31.9,2025-07-25
+974,20,Social Science,Mid-Term Exam,80,62.8,2025-09-10
+975,20,Social Science,Final Exam,100,78.4,2025-12-05
+976,20,Computer Science,Class Test,20,16.6,2025-02-15
+977,20,Computer Science,Unit Test 1,50,31.0,2025-03-20
+978,20,Computer Science,Unit Test 2,50,29.2,2025-07-25
+979,20,Computer Science,Mid-Term Exam,80,52.1,2025-09-10
+980,20,Computer Science,Final Exam,100,72.3,2025-12-05
+981,20,General Knowledge,Class Test,20,10.6,2025-02-15
+982,20,General Knowledge,Unit Test 1,50,35.0,2025-03-20
+983,20,General Knowledge,Unit Test 2,50,38.0,2025-07-25
+984,20,General Knowledge,Mid-Term Exam,80,58.4,2025-09-10
+985,20,General Knowledge,Final Exam,100,54.8,2025-12-05
+986,20,Drawing,Class Test,20,11.8,2025-02-15
+987,20,Drawing,Unit Test 1,50,36.0,2025-03-20
+988,20,Drawing,Unit Test 2,50,33.7,2025-07-25
+989,20,Drawing,Mid-Term Exam,80,44.4,2025-09-10
+990,20,Drawing,Final Exam,100,49.3,2025-12-05
+991,20,Sanskrit,Class Test,20,14.4,2025-02-15
+992,20,Sanskrit,Unit Test 1,50,35.2,2025-03-20
+993,20,Sanskrit,Unit Test 2,50,35.7,2025-07-25
+994,20,Sanskrit,Mid-Term Exam,80,54.8,2025-09-10
+995,20,Sanskrit,Final Exam,100,75.9,2025-12-05
+996,20,Physical Education,Class Test,20,18.1,2025-02-15
+997,20,Physical Education,Unit Test 1,50,30.3,2025-03-20
+998,20,Physical Education,Unit Test 2,50,31.6,2025-07-25
+999,20,Physical Education,Mid-Term Exam,80,73.6,2025-09-10
+1000,20,Physical Education,Final Exam,100,70.8,2025-12-05
+1001,21,Mathematics,Class Test,20,12.3,2025-02-15
+1002,21,Mathematics,Unit Test 1,50,28.0,2025-03-20
+1003,21,Mathematics,Unit Test 2,50,17.1,2025-07-25
+1004,21,Mathematics,Mid-Term Exam,80,44.8,2025-09-10
+1005,21,Mathematics,Final Exam,100,54.2,2025-12-05
+1006,21,Science,Class Test,20,5.6,2025-02-15
+1007,21,Science,Unit Test 1,50,22.8,2025-03-20
+1008,21,Science,Unit Test 2,50,17.7,2025-07-25
+1009,21,Science,Mid-Term Exam,80,39.8,2025-09-10
+1010,21,Science,Final Exam,100,34.1,2025-12-05
+1011,21,English,Class Test,20,7.0,2025-02-15
+1012,21,English,Unit Test 1,50,19.3,2025-03-20
+1013,21,English,Unit Test 2,50,26.7,2025-07-25
+1014,21,English,Mid-Term Exam,80,34.9,2025-09-10
+1015,21,English,Final Exam,100,28.1,2025-12-05
+1016,21,Hindi,Class Test,20,8.8,2025-02-15
+1017,21,Hindi,Unit Test 1,50,26.9,2025-03-20
+1018,21,Hindi,Unit Test 2,50,21.7,2025-07-25
+1019,21,Hindi,Mid-Term Exam,80,28.2,2025-09-10
+1020,21,Hindi,Final Exam,100,52.0,2025-12-05
+1021,21,Social Science,Class Test,20,10.9,2025-02-15
+1022,21,Social Science,Unit Test 1,50,23.6,2025-03-20
+1023,21,Social Science,Unit Test 2,50,30.0,2025-07-25
+1024,21,Social Science,Mid-Term Exam,80,32.4,2025-09-10
+1025,21,Social Science,Final Exam,100,39.7,2025-12-05
+1026,21,Computer Science,Class Test,20,8.0,2025-02-15
+1027,21,Computer Science,Unit Test 1,50,23.8,2025-03-20
+1028,21,Computer Science,Unit Test 2,50,15.2,2025-07-25
+1029,21,Computer Science,Mid-Term Exam,80,34.5,2025-09-10
+1030,21,Computer Science,Final Exam,100,43.9,2025-12-05
+1031,21,General Knowledge,Class Test,20,7.0,2025-02-15
+1032,21,General Knowledge,Unit Test 1,50,24.4,2025-03-20
+1033,21,General Knowledge,Unit Test 2,50,31.0,2025-07-25
+1034,21,General Knowledge,Mid-Term Exam,80,51.2,2025-09-10
+1035,21,General Knowledge,Final Exam,100,64.8,2025-12-05
+1036,21,Drawing,Class Test,20,11.5,2025-02-15
+1037,21,Drawing,Unit Test 1,50,28.4,2025-03-20
+1038,21,Drawing,Unit Test 2,50,24.7,2025-07-25
+1039,21,Drawing,Mid-Term Exam,80,40.8,2025-09-10
+1040,21,Drawing,Final Exam,100,59.7,2025-12-05
+1041,21,Sanskrit,Class Test,20,9.8,2025-02-15
+1042,21,Sanskrit,Unit Test 1,50,21.8,2025-03-20
+1043,21,Sanskrit,Unit Test 2,50,13.0,2025-07-25
+1044,21,Sanskrit,Mid-Term Exam,80,25.6,2025-09-10
+1045,21,Sanskrit,Final Exam,100,44.7,2025-12-05
+1046,21,Physical Education,Class Test,20,12.6,2025-02-15
+1047,21,Physical Education,Unit Test 1,50,22.4,2025-03-20
+1048,21,Physical Education,Unit Test 2,50,21.4,2025-07-25
+1049,21,Physical Education,Mid-Term Exam,80,41.4,2025-09-10
+1050,21,Physical Education,Final Exam,100,32.5,2025-12-05
+1051,22,Mathematics,Class Test,20,11.8,2025-02-15
+1052,22,Mathematics,Unit Test 1,50,31.3,2025-03-20
+1053,22,Mathematics,Unit Test 2,50,28.7,2025-07-25
+1054,22,Mathematics,Mid-Term Exam,80,58.0,2025-09-10
+1055,22,Mathematics,Final Exam,100,78.3,2025-12-05
+1056,22,Science,Class Test,20,11.2,2025-02-15
+1057,22,Science,Unit Test 1,50,28.2,2025-03-20
+1058,22,Science,Unit Test 2,50,39.8,2025-07-25
+1059,22,Science,Mid-Term Exam,80,63.6,2025-09-10
+1060,22,Science,Final Exam,100,78.1,2025-12-05
+1061,22,English,Class Test,20,11.4,2025-02-15
+1062,22,English,Unit Test 1,50,37.1,2025-03-20
+1063,22,English,Unit Test 2,50,26.9,2025-07-25
+1064,22,English,Mid-Term Exam,80,53.4,2025-09-10
+1065,22,English,Final Exam,100,71.3,2025-12-05
+1066,22,Hindi,Class Test,20,13.3,2025-02-15
+1067,22,Hindi,Unit Test 1,50,34.0,2025-03-20
+1068,22,Hindi,Unit Test 2,50,38.6,2025-07-25
+1069,22,Hindi,Mid-Term Exam,80,65.5,2025-09-10
+1070,22,Hindi,Final Exam,100,70.0,2025-12-05
+1071,22,Social Science,Class Test,20,14.0,2025-02-15
+1072,22,Social Science,Unit Test 1,50,33.5,2025-03-20
+1073,22,Social Science,Unit Test 2,50,41.9,2025-07-25
+1074,22,Social Science,Mid-Term Exam,80,50.0,2025-09-10
+1075,22,Social Science,Final Exam,100,81.9,2025-12-05
+1076,22,Computer Science,Class Test,20,8.7,2025-02-15
+1077,22,Computer Science,Unit Test 1,50,28.5,2025-03-20
+1078,22,Computer Science,Unit Test 2,50,32.7,2025-07-25
+1079,22,Computer Science,Mid-Term Exam,80,48.8,2025-09-10
+1080,22,Computer Science,Final Exam,100,67.6,2025-12-05
+1081,22,General Knowledge,Class Test,20,11.9,2025-02-15
+1082,22,General Knowledge,Unit Test 1,50,24.0,2025-03-20
+1083,22,General Knowledge,Unit Test 2,50,31.5,2025-07-25
+1084,22,General Knowledge,Mid-Term Exam,80,55.2,2025-09-10
+1085,22,General Knowledge,Final Exam,100,57.0,2025-12-05
+1086,22,Drawing,Class Test,20,11.4,2025-02-15
+1087,22,Drawing,Unit Test 1,50,22.6,2025-03-20
+1088,22,Drawing,Unit Test 2,50,23.7,2025-07-25
+1089,22,Drawing,Mid-Term Exam,80,49.7,2025-09-10
+1090,22,Drawing,Final Exam,100,52.8,2025-12-05
+1091,22,Sanskrit,Class Test,20,17.1,2025-02-15
+1092,22,Sanskrit,Unit Test 1,50,31.2,2025-03-20
+1093,22,Sanskrit,Unit Test 2,50,39.8,2025-07-25
+1094,22,Sanskrit,Mid-Term Exam,80,62.3,2025-09-10
+1095,22,Sanskrit,Final Exam,100,85.1,2025-12-05
+1096,22,Physical Education,Class Test,20,14.3,2025-02-15
+1097,22,Physical Education,Unit Test 1,50,37.1,2025-03-20
+1098,22,Physical Education,Unit Test 2,50,42.6,2025-07-25
+1099,22,Physical Education,Mid-Term Exam,80,59.3,2025-09-10
+1100,22,Physical Education,Final Exam,100,87.5,2025-12-05
+1101,23,Mathematics,Class Test,20,12.2,2025-02-15
+1102,23,Mathematics,Unit Test 1,50,34.3,2025-03-20
+1103,23,Mathematics,Unit Test 2,50,32.7,2025-07-25
+1104,23,Mathematics,Mid-Term Exam,80,67.7,2025-09-10
+1105,23,Mathematics,Final Exam,100,67.1,2025-12-05
+1106,23,Science,Class Test,20,15.4,2025-02-15
+1107,23,Science,Unit Test 1,50,28.7,2025-03-20
+1108,23,Science,Unit Test 2,50,30.3,2025-07-25
+1109,23,Science,Mid-Term Exam,80,51.7,2025-09-10
+1110,23,Science,Final Exam,100,64.1,2025-12-05
+1111,23,English,Class Test,20,14.9,2025-02-15
+1112,23,English,Unit Test 1,50,36.9,2025-03-20
+1113,23,English,Unit Test 2,50,39.5,2025-07-25
+1114,23,English,Mid-Term Exam,80,53.0,2025-09-10
+1115,23,English,Final Exam,100,66.6,2025-12-05
+1116,23,Hindi,Class Test,20,11.2,2025-02-15
+1117,23,Hindi,Unit Test 1,50,45.5,2025-03-20
+1118,23,Hindi,Unit Test 2,50,38.7,2025-07-25
+1119,23,Hindi,Mid-Term Exam,80,49.7,2025-09-10
+1120,23,Hindi,Final Exam,100,83.8,2025-12-05
+1121,23,Social Science,Class Test,20,12.1,2025-02-15
+1122,23,Social Science,Unit Test 1,50,29.5,2025-03-20
+1123,23,Social Science,Unit Test 2,50,29.9,2025-07-25
+1124,23,Social Science,Mid-Term Exam,80,61.3,2025-09-10
+1125,23,Social Science,Final Exam,100,90.8,2025-12-05
+1126,23,Computer Science,Class Test,20,16.0,2025-02-15
+1127,23,Computer Science,Unit Test 1,50,36.6,2025-03-20
+1128,23,Computer Science,Unit Test 2,50,39.1,2025-07-25
+1129,23,Computer Science,Mid-Term Exam,80,50.7,2025-09-10
+1130,23,Computer Science,Final Exam,100,55.7,2025-12-05
+1131,23,General Knowledge,Class Test,20,12.4,2025-02-15
+1132,23,General Knowledge,Unit Test 1,50,32.4,2025-03-20
+1133,23,General Knowledge,Unit Test 2,50,28.2,2025-07-25
+1134,23,General Knowledge,Mid-Term Exam,80,52.4,2025-09-10
+1135,23,General Knowledge,Final Exam,100,68.9,2025-12-05
+1136,23,Drawing,Class Test,20,10.7,2025-02-15
+1137,23,Drawing,Unit Test 1,50,30.9,2025-03-20
+1138,23,Drawing,Unit Test 2,50,24.5,2025-07-25
+1139,23,Drawing,Mid-Term Exam,80,40.7,2025-09-10
+1140,23,Drawing,Final Exam,100,49.1,2025-12-05
+1141,23,Sanskrit,Class Test,20,13.9,2025-02-15
+1142,23,Sanskrit,Unit Test 1,50,34.7,2025-03-20
+1143,23,Sanskrit,Unit Test 2,50,33.6,2025-07-25
+1144,23,Sanskrit,Mid-Term Exam,80,64.2,2025-09-10
+1145,23,Sanskrit,Final Exam,100,60.3,2025-12-05
+1146,23,Physical Education,Class Test,20,16.3,2025-02-15
+1147,23,Physical Education,Unit Test 1,50,37.7,2025-03-20
+1148,23,Physical Education,Unit Test 2,50,26.8,2025-07-25
+1149,23,Physical Education,Mid-Term Exam,80,63.0,2025-09-10
+1150,23,Physical Education,Final Exam,100,72.4,2025-12-05
+1151,24,Mathematics,Class Test,20,18.4,2025-02-15
+1152,24,Mathematics,Unit Test 1,50,50,2025-03-20
+1153,24,Mathematics,Unit Test 2,50,48.4,2025-07-25
+1154,24,Mathematics,Mid-Term Exam,80,80,2025-09-10
+1155,24,Mathematics,Final Exam,100,95.3,2025-12-05
+1156,24,Science,Class Test,20,18.2,2025-02-15
+1157,24,Science,Unit Test 1,50,44.1,2025-03-20
+1158,24,Science,Unit Test 2,50,42.4,2025-07-25
+1159,24,Science,Mid-Term Exam,80,70.6,2025-09-10
+1160,24,Science,Final Exam,100,83.5,2025-12-05
+1161,24,English,Class Test,20,20,2025-02-15
+1162,24,English,Unit Test 1,50,50,2025-03-20
+1163,24,English,Unit Test 2,50,49.9,2025-07-25
+1164,24,English,Mid-Term Exam,80,71.7,2025-09-10
+1165,24,English,Final Exam,100,98.7,2025-12-05
+1166,24,Hindi,Class Test,20,18.0,2025-02-15
+1167,24,Hindi,Unit Test 1,50,48.7,2025-03-20
+1168,24,Hindi,Unit Test 2,50,48.4,2025-07-25
+1169,24,Hindi,Mid-Term Exam,80,65.2,2025-09-10
+1170,24,Hindi,Final Exam,100,88.2,2025-12-05
+1171,24,Social Science,Class Test,20,15.7,2025-02-15
+1172,24,Social Science,Unit Test 1,50,41.6,2025-03-20
+1173,24,Social Science,Unit Test 2,50,36.7,2025-07-25
+1174,24,Social Science,Mid-Term Exam,80,65.2,2025-09-10
+1175,24,Social Science,Final Exam,100,77.2,2025-12-05
+1176,24,Computer Science,Class Test,20,20,2025-02-15
+1177,24,Computer Science,Unit Test 1,50,44.0,2025-03-20
+1178,24,Computer Science,Unit Test 2,50,44.3,2025-07-25
+1179,24,Computer Science,Mid-Term Exam,80,74.1,2025-09-10
+1180,24,Computer Science,Final Exam,100,86.5,2025-12-05
+1181,24,General Knowledge,Class Test,20,14.7,2025-02-15
+1182,24,General Knowledge,Unit Test 1,50,40.0,2025-03-20
+1183,24,General Knowledge,Unit Test 2,50,44.9,2025-07-25
+1184,24,General Knowledge,Mid-Term Exam,80,58.8,2025-09-10
+1185,24,General Knowledge,Final Exam,100,87.1,2025-12-05
+1186,24,Drawing,Class Test,20,17.0,2025-02-15
+1187,24,Drawing,Unit Test 1,50,46.3,2025-03-20
+1188,24,Drawing,Unit Test 2,50,50,2025-07-25
+1189,24,Drawing,Mid-Term Exam,80,79.6,2025-09-10
+1190,24,Drawing,Final Exam,100,91.7,2025-12-05
+1191,24,Sanskrit,Class Test,20,16.2,2025-02-15
+1192,24,Sanskrit,Unit Test 1,50,40.1,2025-03-20
+1193,24,Sanskrit,Unit Test 2,50,40.5,2025-07-25
+1194,24,Sanskrit,Mid-Term Exam,80,70.3,2025-09-10
+1195,24,Sanskrit,Final Exam,100,80.1,2025-12-05
+1196,24,Physical Education,Class Test,20,16.6,2025-02-15
+1197,24,Physical Education,Unit Test 1,50,50,2025-03-20
+1198,24,Physical Education,Unit Test 2,50,43.1,2025-07-25
+1199,24,Physical Education,Mid-Term Exam,80,76.3,2025-09-10
+1200,24,Physical Education,Final Exam,100,83.1,2025-12-05
+1201,25,Mathematics,Class Test,20,13.6,2025-02-15
+1202,25,Mathematics,Unit Test 1,50,42.4,2025-03-20
+1203,25,Mathematics,Unit Test 2,50,30.5,2025-07-25
+1204,25,Mathematics,Mid-Term Exam,80,53.3,2025-09-10
+1205,25,Mathematics,Final Exam,100,84.3,2025-12-05
+1206,25,Science,Class Test,20,13.4,2025-02-15
+1207,25,Science,Unit Test 1,50,37.8,2025-03-20
+1208,25,Science,Unit Test 2,50,34.4,2025-07-25
+1209,25,Science,Mid-Term Exam,80,45.4,2025-09-10
+1210,25,Science,Final Exam,100,56.1,2025-12-05
+1211,25,English,Class Test,20,13.5,2025-02-15
+1212,25,English,Unit Test 1,50,35.5,2025-03-20
+1213,25,English,Unit Test 2,50,36.9,2025-07-25
+1214,25,English,Mid-Term Exam,80,41.2,2025-09-10
+1215,25,English,Final Exam,100,70.2,2025-12-05
+1216,25,Hindi,Class Test,20,10.8,2025-02-15
+1217,25,Hindi,Unit Test 1,50,42.7,2025-03-20
+1218,25,Hindi,Unit Test 2,50,30.8,2025-07-25
+1219,25,Hindi,Mid-Term Exam,80,62.9,2025-09-10
+1220,25,Hindi,Final Exam,100,76.7,2025-12-05
+1221,25,Social Science,Class Test,20,14.8,2025-02-15
+1222,25,Social Science,Unit Test 1,50,30.6,2025-03-20
+1223,25,Social Science,Unit Test 2,50,25.8,2025-07-25
+1224,25,Social Science,Mid-Term Exam,80,42.8,2025-09-10
+1225,25,Social Science,Final Exam,100,55.8,2025-12-05
+1226,25,Computer Science,Class Test,20,17.3,2025-02-15
+1227,25,Computer Science,Unit Test 1,50,40.8,2025-03-20
+1228,25,Computer Science,Unit Test 2,50,39.9,2025-07-25
+1229,25,Computer Science,Mid-Term Exam,80,65.8,2025-09-10
+1230,25,Computer Science,Final Exam,100,86.2,2025-12-05
+1231,25,General Knowledge,Class Test,20,13.4,2025-02-15
+1232,25,General Knowledge,Unit Test 1,50,31.5,2025-03-20
+1233,25,General Knowledge,Unit Test 2,50,29.1,2025-07-25
+1234,25,General Knowledge,Mid-Term Exam,80,39.2,2025-09-10
+1235,25,General Knowledge,Final Exam,100,57.6,2025-12-05
+1236,25,Drawing,Class Test,20,8.8,2025-02-15
+1237,25,Drawing,Unit Test 1,50,26.1,2025-03-20
+1238,25,Drawing,Unit Test 2,50,31.5,2025-07-25
+1239,25,Drawing,Mid-Term Exam,80,48.1,2025-09-10
+1240,25,Drawing,Final Exam,100,45.0,2025-12-05
+1241,25,Sanskrit,Class Test,20,10.3,2025-02-15
+1242,25,Sanskrit,Unit Test 1,50,34.8,2025-03-20
+1243,25,Sanskrit,Unit Test 2,50,23.4,2025-07-25
+1244,25,Sanskrit,Mid-Term Exam,80,41.6,2025-09-10
+1245,25,Sanskrit,Final Exam,100,56.3,2025-12-05
+1246,25,Physical Education,Class Test,20,13.4,2025-02-15
+1247,25,Physical Education,Unit Test 1,50,27.5,2025-03-20
+1248,25,Physical Education,Unit Test 2,50,24.2,2025-07-25
+1249,25,Physical Education,Mid-Term Exam,80,37.9,2025-09-10
+1250,25,Physical Education,Final Exam,100,62.8,2025-12-05
+1251,26,Mathematics,Class Test,20,17.2,2025-02-15
+1252,26,Mathematics,Unit Test 1,50,44.4,2025-03-20
+1253,26,Mathematics,Unit Test 2,50,42.1,2025-07-25
+1254,26,Mathematics,Mid-Term Exam,80,67.6,2025-09-10
+1255,26,Mathematics,Final Exam,100,91.4,2025-12-05
+1256,26,Science,Class Test,20,17.7,2025-02-15
+1257,26,Science,Unit Test 1,50,36.4,2025-03-20
+1258,26,Science,Unit Test 2,50,42.7,2025-07-25
+1259,26,Science,Mid-Term Exam,80,60.4,2025-09-10
+1260,26,Science,Final Exam,100,72.4,2025-12-05
+1261,26,English,Class Test,20,15.9,2025-02-15
+1262,26,English,Unit Test 1,50,38.5,2025-03-20
+1263,26,English,Unit Test 2,50,45.5,2025-07-25
+1264,26,English,Mid-Term Exam,80,73.7,2025-09-10
+1265,26,English,Final Exam,100,90.6,2025-12-05
+1266,26,Hindi,Class Test,20,20,2025-02-15
+1267,26,Hindi,Unit Test 1,50,45.2,2025-03-20
+1268,26,Hindi,Unit Test 2,50,49.8,2025-07-25
+1269,26,Hindi,Mid-Term Exam,80,70.3,2025-09-10
+1270,26,Hindi,Final Exam,100,99.6,2025-12-05
+1271,26,Social Science,Class Test,20,20,2025-02-15
+1272,26,Social Science,Unit Test 1,50,48.4,2025-03-20
+1273,26,Social Science,Unit Test 2,50,50,2025-07-25
+1274,26,Social Science,Mid-Term Exam,80,77.8,2025-09-10
+1275,26,Social Science,Final Exam,100,99.8,2025-12-05
+1276,26,Computer Science,Class Test,20,15.1,2025-02-15
+1277,26,Computer Science,Unit Test 1,50,38.0,2025-03-20
+1278,26,Computer Science,Unit Test 2,50,40.5,2025-07-25
+1279,26,Computer Science,Mid-Term Exam,80,60.9,2025-09-10
+1280,26,Computer Science,Final Exam,100,75.5,2025-12-05
+1281,26,General Knowledge,Class Test,20,15.3,2025-02-15
+1282,26,General Knowledge,Unit Test 1,50,47.6,2025-03-20
+1283,26,General Knowledge,Unit Test 2,50,47.5,2025-07-25
+1284,26,General Knowledge,Mid-Term Exam,80,61.5,2025-09-10
+1285,26,General Knowledge,Final Exam,100,83.2,2025-12-05
+1286,26,Drawing,Class Test,20,16.7,2025-02-15
+1287,26,Drawing,Unit Test 1,50,42.4,2025-03-20
+1288,26,Drawing,Unit Test 2,50,42.9,2025-07-25
+1289,26,Drawing,Mid-Term Exam,80,60.3,2025-09-10
+1290,26,Drawing,Final Exam,100,79.1,2025-12-05
+1291,26,Sanskrit,Class Test,20,16.8,2025-02-15
+1292,26,Sanskrit,Unit Test 1,50,42.1,2025-03-20
+1293,26,Sanskrit,Unit Test 2,50,46.8,2025-07-25
+1294,26,Sanskrit,Mid-Term Exam,80,67.5,2025-09-10
+1295,26,Sanskrit,Final Exam,100,80.2,2025-12-05
+1296,26,Physical Education,Class Test,20,17.0,2025-02-15
+1297,26,Physical Education,Unit Test 1,50,39.3,2025-03-20
+1298,26,Physical Education,Unit Test 2,50,39.1,2025-07-25
+1299,26,Physical Education,Mid-Term Exam,80,67.6,2025-09-10
+1300,26,Physical Education,Final Exam,100,94.2,2025-12-05
+1301,27,Mathematics,Class Test,20,17.6,2025-02-15
+1302,27,Mathematics,Unit Test 1,50,45.3,2025-03-20
+1303,27,Mathematics,Unit Test 2,50,50,2025-07-25
+1304,27,Mathematics,Mid-Term Exam,80,69.3,2025-09-10
+1305,27,Mathematics,Final Exam,100,100,2025-12-05
+1306,27,Science,Class Test,20,17.9,2025-02-15
+1307,27,Science,Unit Test 1,50,49.6,2025-03-20
+1308,27,Science,Unit Test 2,50,50,2025-07-25
+1309,27,Science,Mid-Term Exam,80,78.8,2025-09-10
+1310,27,Science,Final Exam,100,92.3,2025-12-05
+1311,27,English,Class Test,20,20,2025-02-15
+1312,27,English,Unit Test 1,50,41.9,2025-03-20
+1313,27,English,Unit Test 2,50,47.4,2025-07-25
+1314,27,English,Mid-Term Exam,80,74.4,2025-09-10
+1315,27,English,Final Exam,100,82.8,2025-12-05
+1316,27,Hindi,Class Test,20,17.0,2025-02-15
+1317,27,Hindi,Unit Test 1,50,40.7,2025-03-20
+1318,27,Hindi,Unit Test 2,50,50,2025-07-25
+1319,27,Hindi,Mid-Term Exam,80,65.7,2025-09-10
+1320,27,Hindi,Final Exam,100,92.5,2025-12-05
+1321,27,Social Science,Class Test,20,15.5,2025-02-15
+1322,27,Social Science,Unit Test 1,50,42.6,2025-03-20
+1323,27,Social Science,Unit Test 2,50,40.1,2025-07-25
+1324,27,Social Science,Mid-Term Exam,80,62.8,2025-09-10
+1325,27,Social Science,Final Exam,100,80.4,2025-12-05
+1326,27,Computer Science,Class Test,20,16.5,2025-02-15
+1327,27,Computer Science,Unit Test 1,50,43.9,2025-03-20
+1328,27,Computer Science,Unit Test 2,50,40.7,2025-07-25
+1329,27,Computer Science,Mid-Term Exam,80,66.9,2025-09-10
+1330,27,Computer Science,Final Exam,100,91.5,2025-12-05
+1331,27,General Knowledge,Class Test,20,18.3,2025-02-15
+1332,27,General Knowledge,Unit Test 1,50,45.3,2025-03-20
+1333,27,General Knowledge,Unit Test 2,50,50,2025-07-25
+1334,27,General Knowledge,Mid-Term Exam,80,68.2,2025-09-10
+1335,27,General Knowledge,Final Exam,100,88.1,2025-12-05
+1336,27,Drawing,Class Test,20,14.4,2025-02-15
+1337,27,Drawing,Unit Test 1,50,38.8,2025-03-20
+1338,27,Drawing,Unit Test 2,50,38.1,2025-07-25
+1339,27,Drawing,Mid-Term Exam,80,60.7,2025-09-10
+1340,27,Drawing,Final Exam,100,87.1,2025-12-05
+1341,27,Sanskrit,Class Test,20,15.1,2025-02-15
+1342,27,Sanskrit,Unit Test 1,50,43.0,2025-03-20
+1343,27,Sanskrit,Unit Test 2,50,42.0,2025-07-25
+1344,27,Sanskrit,Mid-Term Exam,80,56.3,2025-09-10
+1345,27,Sanskrit,Final Exam,100,77.8,2025-12-05
+1346,27,Physical Education,Class Test,20,16.6,2025-02-15
+1347,27,Physical Education,Unit Test 1,50,36.7,2025-03-20
+1348,27,Physical Education,Unit Test 2,50,42.7,2025-07-25
+1349,27,Physical Education,Mid-Term Exam,80,62.0,2025-09-10
+1350,27,Physical Education,Final Exam,100,72.1,2025-12-05
+1351,28,Mathematics,Class Test,20,11.3,2025-02-15
+1352,28,Mathematics,Unit Test 1,50,28.4,2025-03-20
+1353,28,Mathematics,Unit Test 2,50,32.5,2025-07-25
+1354,28,Mathematics,Mid-Term Exam,80,39.5,2025-09-10
+1355,28,Mathematics,Final Exam,100,69.4,2025-12-05
+1356,28,Science,Class Test,20,15.3,2025-02-15
+1357,28,Science,Unit Test 1,50,28.4,2025-03-20
+1358,28,Science,Unit Test 2,50,31.0,2025-07-25
+1359,28,Science,Mid-Term Exam,80,64.5,2025-09-10
+1360,28,Science,Final Exam,100,69.4,2025-12-05
+1361,28,English,Class Test,20,10.3,2025-02-15
+1362,28,English,Unit Test 1,50,31.4,2025-03-20
+1363,28,English,Unit Test 2,50,23.0,2025-07-25
+1364,28,English,Mid-Term Exam,80,47.4,2025-09-10
+1365,28,English,Final Exam,100,48.6,2025-12-05
+1366,28,Hindi,Class Test,20,14.7,2025-02-15
+1367,28,Hindi,Unit Test 1,50,40.7,2025-03-20
+1368,28,Hindi,Unit Test 2,50,40.0,2025-07-25
+1369,28,Hindi,Mid-Term Exam,80,55.4,2025-09-10
+1370,28,Hindi,Final Exam,100,59.6,2025-12-05
+1371,28,Social Science,Class Test,20,11.1,2025-02-15
+1372,28,Social Science,Unit Test 1,50,30.9,2025-03-20
+1373,28,Social Science,Unit Test 2,50,29.1,2025-07-25
+1374,28,Social Science,Mid-Term Exam,80,59.9,2025-09-10
+1375,28,Social Science,Final Exam,100,61.5,2025-12-05
+1376,28,Computer Science,Class Test,20,11.0,2025-02-15
+1377,28,Computer Science,Unit Test 1,50,28.7,2025-03-20
+1378,28,Computer Science,Unit Test 2,50,33.8,2025-07-25
+1379,28,Computer Science,Mid-Term Exam,80,61.6,2025-09-10
+1380,28,Computer Science,Final Exam,100,72.2,2025-12-05
+1381,28,General Knowledge,Class Test,20,11.8,2025-02-15
+1382,28,General Knowledge,Unit Test 1,50,29.6,2025-03-20
+1383,28,General Knowledge,Unit Test 2,50,37.6,2025-07-25
+1384,28,General Knowledge,Mid-Term Exam,80,67.3,2025-09-10
+1385,28,General Knowledge,Final Exam,100,72.5,2025-12-05
+1386,28,Drawing,Class Test,20,14.0,2025-02-15
+1387,28,Drawing,Unit Test 1,50,36.6,2025-03-20
+1388,28,Drawing,Unit Test 2,50,38.7,2025-07-25
+1389,28,Drawing,Mid-Term Exam,80,67.2,2025-09-10
+1390,28,Drawing,Final Exam,100,63.3,2025-12-05
+1391,28,Sanskrit,Class Test,20,16.2,2025-02-15
+1392,28,Sanskrit,Unit Test 1,50,29.4,2025-03-20
+1393,28,Sanskrit,Unit Test 2,50,28.4,2025-07-25
+1394,28,Sanskrit,Mid-Term Exam,80,52.4,2025-09-10
+1395,28,Sanskrit,Final Exam,100,73.6,2025-12-05
+1396,28,Physical Education,Class Test,20,14.4,2025-02-15
+1397,28,Physical Education,Unit Test 1,50,42.1,2025-03-20
+1398,28,Physical Education,Unit Test 2,50,40.3,2025-07-25
+1399,28,Physical Education,Mid-Term Exam,80,53.9,2025-09-10
+1400,28,Physical Education,Final Exam,100,82.7,2025-12-05
+1401,29,Mathematics,Class Test,20,15.2,2025-02-15
+1402,29,Mathematics,Unit Test 1,50,40.7,2025-03-20
+1403,29,Mathematics,Unit Test 2,50,29.7,2025-07-25
+1404,29,Mathematics,Mid-Term Exam,80,71.3,2025-09-10
+1405,29,Mathematics,Final Exam,100,80.5,2025-12-05
+1406,29,Science,Class Test,20,11.0,2025-02-15
+1407,29,Science,Unit Test 1,50,25.8,2025-03-20
+1408,29,Science,Unit Test 2,50,26.0,2025-07-25
+1409,29,Science,Mid-Term Exam,80,53.2,2025-09-10
+1410,29,Science,Final Exam,100,69.9,2025-12-05
+1411,29,English,Class Test,20,12.6,2025-02-15
+1412,29,English,Unit Test 1,50,44.8,2025-03-20
+1413,29,English,Unit Test 2,50,37.9,2025-07-25
+1414,29,English,Mid-Term Exam,80,70.3,2025-09-10
+1415,29,English,Final Exam,100,79.7,2025-12-05
+1416,29,Hindi,Class Test,20,12.5,2025-02-15
+1417,29,Hindi,Unit Test 1,50,33.6,2025-03-20
+1418,29,Hindi,Unit Test 2,50,36.8,2025-07-25
+1419,29,Hindi,Mid-Term Exam,80,47.5,2025-09-10
+1420,29,Hindi,Final Exam,100,65.0,2025-12-05
+1421,29,Social Science,Class Test,20,13.0,2025-02-15
+1422,29,Social Science,Unit Test 1,50,31.1,2025-03-20
+1423,29,Social Science,Unit Test 2,50,34.8,2025-07-25
+1424,29,Social Science,Mid-Term Exam,80,48.3,2025-09-10
+1425,29,Social Science,Final Exam,100,66.9,2025-12-05
+1426,29,Computer Science,Class Test,20,15.9,2025-02-15
+1427,29,Computer Science,Unit Test 1,50,34.1,2025-03-20
+1428,29,Computer Science,Unit Test 2,50,37.4,2025-07-25
+1429,29,Computer Science,Mid-Term Exam,80,43.9,2025-09-10
+1430,29,Computer Science,Final Exam,100,85.6,2025-12-05
+1431,29,General Knowledge,Class Test,20,9.9,2025-02-15
+1432,29,General Knowledge,Unit Test 1,50,29.4,2025-03-20
+1433,29,General Knowledge,Unit Test 2,50,38.4,2025-07-25
+1434,29,General Knowledge,Mid-Term Exam,80,41.8,2025-09-10
+1435,29,General Knowledge,Final Exam,100,78.3,2025-12-05
+1436,29,Drawing,Class Test,20,11.4,2025-02-15
+1437,29,Drawing,Unit Test 1,50,46.0,2025-03-20
+1438,29,Drawing,Unit Test 2,50,43.8,2025-07-25
+1439,29,Drawing,Mid-Term Exam,80,48.6,2025-09-10
+1440,29,Drawing,Final Exam,100,84.4,2025-12-05
+1441,29,Sanskrit,Class Test,20,9.0,2025-02-15
+1442,29,Sanskrit,Unit Test 1,50,24.0,2025-03-20
+1443,29,Sanskrit,Unit Test 2,50,21.7,2025-07-25
+1444,29,Sanskrit,Mid-Term Exam,80,53.2,2025-09-10
+1445,29,Sanskrit,Final Exam,100,68.7,2025-12-05
+1446,29,Physical Education,Class Test,20,10.9,2025-02-15
+1447,29,Physical Education,Unit Test 1,50,29.9,2025-03-20
+1448,29,Physical Education,Unit Test 2,50,26.3,2025-07-25
+1449,29,Physical Education,Mid-Term Exam,80,37.2,2025-09-10
+1450,29,Physical Education,Final Exam,100,50.7,2025-12-05
+1451,30,Mathematics,Class Test,20,9.5,2025-02-15
+1452,30,Mathematics,Unit Test 1,50,33.6,2025-03-20
+1453,30,Mathematics,Unit Test 2,50,28.2,2025-07-25
+1454,30,Mathematics,Mid-Term Exam,80,45.4,2025-09-10
+1455,30,Mathematics,Final Exam,100,69.6,2025-12-05
+1456,30,Science,Class Test,20,10.5,2025-02-15
+1457,30,Science,Unit Test 1,50,38.8,2025-03-20
+1458,30,Science,Unit Test 2,50,37.9,2025-07-25
+1459,30,Science,Mid-Term Exam,80,54.1,2025-09-10
+1460,30,Science,Final Exam,100,75.5,2025-12-05
+1461,30,English,Class Test,20,11.3,2025-02-15
+1462,30,English,Unit Test 1,50,30.1,2025-03-20
+1463,30,English,Unit Test 2,50,30.5,2025-07-25
+1464,30,English,Mid-Term Exam,80,50.3,2025-09-10
+1465,30,English,Final Exam,100,51.4,2025-12-05
+1466,30,Hindi,Class Test,20,12.2,2025-02-15
+1467,30,Hindi,Unit Test 1,50,42.9,2025-03-20
+1468,30,Hindi,Unit Test 2,50,41.4,2025-07-25
+1469,30,Hindi,Mid-Term Exam,80,49.1,2025-09-10
+1470,30,Hindi,Final Exam,100,66.8,2025-12-05
+1471,30,Social Science,Class Test,20,9.8,2025-02-15
+1472,30,Social Science,Unit Test 1,50,23.8,2025-03-20
+1473,30,Social Science,Unit Test 2,50,32.5,2025-07-25
+1474,30,Social Science,Mid-Term Exam,80,47.1,2025-09-10
+1475,30,Social Science,Final Exam,100,58.7,2025-12-05
+1476,30,Computer Science,Class Test,20,12.6,2025-02-15
+1477,30,Computer Science,Unit Test 1,50,32.8,2025-03-20
+1478,30,Computer Science,Unit Test 2,50,39.9,2025-07-25
+1479,30,Computer Science,Mid-Term Exam,80,60.4,2025-09-10
+1480,30,Computer Science,Final Exam,100,73.3,2025-12-05
+1481,30,General Knowledge,Class Test,20,11.5,2025-02-15
+1482,30,General Knowledge,Unit Test 1,50,36.5,2025-03-20
+1483,30,General Knowledge,Unit Test 2,50,39.5,2025-07-25
+1484,30,General Knowledge,Mid-Term Exam,80,62.3,2025-09-10
+1485,30,General Knowledge,Final Exam,100,52.9,2025-12-05
+1486,30,Drawing,Class Test,20,17.6,2025-02-15
+1487,30,Drawing,Unit Test 1,50,44.4,2025-03-20
+1488,30,Drawing,Unit Test 2,50,41.6,2025-07-25
+1489,30,Drawing,Mid-Term Exam,80,59.3,2025-09-10
+1490,30,Drawing,Final Exam,100,73.4,2025-12-05
+1491,30,Sanskrit,Class Test,20,11.8,2025-02-15
+1492,30,Sanskrit,Unit Test 1,50,27.8,2025-03-20
+1493,30,Sanskrit,Unit Test 2,50,35.6,2025-07-25
+1494,30,Sanskrit,Mid-Term Exam,80,55.8,2025-09-10
+1495,30,Sanskrit,Final Exam,100,57.4,2025-12-05
+1496,30,Physical Education,Class Test,20,14.4,2025-02-15
+1497,30,Physical Education,Unit Test 1,50,33.6,2025-03-20
+1498,30,Physical Education,Unit Test 2,50,34.3,2025-07-25
+1499,30,Physical Education,Mid-Term Exam,80,53.9,2025-09-10
+1500,30,Physical Education,Final Exam,100,68.9,2025-12-05
+1501,31,Mathematics,Class Test,20,11.2,2025-02-15
+1502,31,Mathematics,Unit Test 1,50,29.2,2025-03-20
+1503,31,Mathematics,Unit Test 2,50,24.6,2025-07-25
+1504,31,Mathematics,Mid-Term Exam,80,43.4,2025-09-10
+1505,31,Mathematics,Final Exam,100,52.4,2025-12-05
+1506,31,Science,Class Test,20,14.0,2025-02-15
+1507,31,Science,Unit Test 1,50,27.9,2025-03-20
+1508,31,Science,Unit Test 2,50,29.4,2025-07-25
+1509,31,Science,Mid-Term Exam,80,60.5,2025-09-10
+1510,31,Science,Final Exam,100,64.0,2025-12-05
+1511,31,English,Class Test,20,12.7,2025-02-15
+1512,31,English,Unit Test 1,50,31.1,2025-03-20
+1513,31,English,Unit Test 2,50,26.0,2025-07-25
+1514,31,English,Mid-Term Exam,80,60.9,2025-09-10
+1515,31,English,Final Exam,100,63.3,2025-12-05
+1516,31,Hindi,Class Test,20,14.9,2025-02-15
+1517,31,Hindi,Unit Test 1,50,41.8,2025-03-20
+1518,31,Hindi,Unit Test 2,50,32.7,2025-07-25
+1519,31,Hindi,Mid-Term Exam,80,50.0,2025-09-10
+1520,31,Hindi,Final Exam,100,62.0,2025-12-05
+1521,31,Social Science,Class Test,20,14.6,2025-02-15
+1522,31,Social Science,Unit Test 1,50,32.2,2025-03-20
+1523,31,Social Science,Unit Test 2,50,27.5,2025-07-25
+1524,31,Social Science,Mid-Term Exam,80,44.5,2025-09-10
+1525,31,Social Science,Final Exam,100,58.9,2025-12-05
+1526,31,Computer Science,Class Test,20,13.0,2025-02-15
+1527,31,Computer Science,Unit Test 1,50,42.5,2025-03-20
+1528,31,Computer Science,Unit Test 2,50,36.7,2025-07-25
+1529,31,Computer Science,Mid-Term Exam,80,60.9,2025-09-10
+1530,31,Computer Science,Final Exam,100,63.6,2025-12-05
+1531,31,General Knowledge,Class Test,20,16.8,2025-02-15
+1532,31,General Knowledge,Unit Test 1,50,32.2,2025-03-20
+1533,31,General Knowledge,Unit Test 2,50,35.3,2025-07-25
+1534,31,General Knowledge,Mid-Term Exam,80,71.9,2025-09-10
+1535,31,General Knowledge,Final Exam,100,56.3,2025-12-05
+1536,31,Drawing,Class Test,20,11.2,2025-02-15
+1537,31,Drawing,Unit Test 1,50,27.8,2025-03-20
+1538,31,Drawing,Unit Test 2,50,43.2,2025-07-25
+1539,31,Drawing,Mid-Term Exam,80,50.0,2025-09-10
+1540,31,Drawing,Final Exam,100,75.5,2025-12-05
+1541,31,Sanskrit,Class Test,20,9.6,2025-02-15
+1542,31,Sanskrit,Unit Test 1,50,29.7,2025-03-20
+1543,31,Sanskrit,Unit Test 2,50,29.9,2025-07-25
+1544,31,Sanskrit,Mid-Term Exam,80,46.5,2025-09-10
+1545,31,Sanskrit,Final Exam,100,46.1,2025-12-05
+1546,31,Physical Education,Class Test,20,14.5,2025-02-15
+1547,31,Physical Education,Unit Test 1,50,35.6,2025-03-20
+1548,31,Physical Education,Unit Test 2,50,33.0,2025-07-25
+1549,31,Physical Education,Mid-Term Exam,80,57.4,2025-09-10
+1550,31,Physical Education,Final Exam,100,64.0,2025-12-05
+1551,32,Mathematics,Class Test,20,19.4,2025-02-15
+1552,32,Mathematics,Unit Test 1,50,50,2025-03-20
+1553,32,Mathematics,Unit Test 2,50,48.1,2025-07-25
+1554,32,Mathematics,Mid-Term Exam,80,80,2025-09-10
+1555,32,Mathematics,Final Exam,100,94.9,2025-12-05
+1556,32,Science,Class Test,20,20,2025-02-15
+1557,32,Science,Unit Test 1,50,50,2025-03-20
+1558,32,Science,Unit Test 2,50,48.3,2025-07-25
+1559,32,Science,Mid-Term Exam,80,80,2025-09-10
+1560,32,Science,Final Exam,100,87.5,2025-12-05
+1561,32,English,Class Test,20,16.9,2025-02-15
+1562,32,English,Unit Test 1,50,44.3,2025-03-20
+1563,32,English,Unit Test 2,50,40.3,2025-07-25
+1564,32,English,Mid-Term Exam,80,60.1,2025-09-10
+1565,32,English,Final Exam,100,72.5,2025-12-05
+1566,32,Hindi,Class Test,20,15.8,2025-02-15
+1567,32,Hindi,Unit Test 1,50,43.4,2025-03-20
+1568,32,Hindi,Unit Test 2,50,37.5,2025-07-25
+1569,32,Hindi,Mid-Term Exam,80,56.6,2025-09-10
+1570,32,Hindi,Final Exam,100,78.3,2025-12-05
+1571,32,Social Science,Class Test,20,19.6,2025-02-15
+1572,32,Social Science,Unit Test 1,50,50,2025-03-20
+1573,32,Social Science,Unit Test 2,50,40.7,2025-07-25
+1574,32,Social Science,Mid-Term Exam,80,74.3,2025-09-10
+1575,32,Social Science,Final Exam,100,100,2025-12-05
+1576,32,Computer Science,Class Test,20,17.1,2025-02-15
+1577,32,Computer Science,Unit Test 1,50,41.9,2025-03-20
+1578,32,Computer Science,Unit Test 2,50,48.2,2025-07-25
+1579,32,Computer Science,Mid-Term Exam,80,67.8,2025-09-10
+1580,32,Computer Science,Final Exam,100,88.7,2025-12-05
+1581,32,General Knowledge,Class Test,20,17.5,2025-02-15
+1582,32,General Knowledge,Unit Test 1,50,48.2,2025-03-20
+1583,32,General Knowledge,Unit Test 2,50,46.8,2025-07-25
+1584,32,General Knowledge,Mid-Term Exam,80,69.5,2025-09-10
+1585,32,General Knowledge,Final Exam,100,90.6,2025-12-05
+1586,32,Drawing,Class Test,20,15.4,2025-02-15
+1587,32,Drawing,Unit Test 1,50,40.6,2025-03-20
+1588,32,Drawing,Unit Test 2,50,44.0,2025-07-25
+1589,32,Drawing,Mid-Term Exam,80,62.2,2025-09-10
+1590,32,Drawing,Final Exam,100,82.6,2025-12-05
+1591,32,Sanskrit,Class Test,20,19.2,2025-02-15
+1592,32,Sanskrit,Unit Test 1,50,44.7,2025-03-20
+1593,32,Sanskrit,Unit Test 2,50,44.0,2025-07-25
+1594,32,Sanskrit,Mid-Term Exam,80,66.1,2025-09-10
+1595,32,Sanskrit,Final Exam,100,82.0,2025-12-05
+1596,32,Physical Education,Class Test,20,19.9,2025-02-15
+1597,32,Physical Education,Unit Test 1,50,50,2025-03-20
+1598,32,Physical Education,Unit Test 2,50,46.6,2025-07-25
+1599,32,Physical Education,Mid-Term Exam,80,74.9,2025-09-10
+1600,32,Physical Education,Final Exam,100,92.5,2025-12-05
+1601,33,Mathematics,Class Test,20,12.4,2025-02-15
+1602,33,Mathematics,Unit Test 1,50,32.1,2025-03-20
+1603,33,Mathematics,Unit Test 2,50,25.2,2025-07-25
+1604,33,Mathematics,Mid-Term Exam,80,38.1,2025-09-10
+1605,33,Mathematics,Final Exam,100,64.0,2025-12-05
+1606,33,Science,Class Test,20,11.6,2025-02-15
+1607,33,Science,Unit Test 1,50,28.7,2025-03-20
+1608,33,Science,Unit Test 2,50,32.6,2025-07-25
+1609,33,Science,Mid-Term Exam,80,63.2,2025-09-10
+1610,33,Science,Final Exam,100,51.8,2025-12-05
+1611,33,English,Class Test,20,12.5,2025-02-15
+1612,33,English,Unit Test 1,50,37.6,2025-03-20
+1613,33,English,Unit Test 2,50,37.6,2025-07-25
+1614,33,English,Mid-Term Exam,80,48.5,2025-09-10
+1615,33,English,Final Exam,100,79.6,2025-12-05
+1616,33,Hindi,Class Test,20,12.3,2025-02-15
+1617,33,Hindi,Unit Test 1,50,36.7,2025-03-20
+1618,33,Hindi,Unit Test 2,50,25.0,2025-07-25
+1619,33,Hindi,Mid-Term Exam,80,40.5,2025-09-10
+1620,33,Hindi,Final Exam,100,50.7,2025-12-05
+1621,33,Social Science,Class Test,20,15.0,2025-02-15
+1622,33,Social Science,Unit Test 1,50,35.9,2025-03-20
+1623,33,Social Science,Unit Test 2,50,34.0,2025-07-25
+1624,33,Social Science,Mid-Term Exam,80,61.1,2025-09-10
+1625,33,Social Science,Final Exam,100,49.3,2025-12-05
+1626,33,Computer Science,Class Test,20,13.4,2025-02-15
+1627,33,Computer Science,Unit Test 1,50,24.7,2025-03-20
+1628,33,Computer Science,Unit Test 2,50,31.0,2025-07-25
+1629,33,Computer Science,Mid-Term Exam,80,36.6,2025-09-10
+1630,33,Computer Science,Final Exam,100,61.6,2025-12-05
+1631,33,General Knowledge,Class Test,20,13.2,2025-02-15
+1632,33,General Knowledge,Unit Test 1,50,25.4,2025-03-20
+1633,33,General Knowledge,Unit Test 2,50,37.2,2025-07-25
+1634,33,General Knowledge,Mid-Term Exam,80,62.0,2025-09-10
+1635,33,General Knowledge,Final Exam,100,78.5,2025-12-05
+1636,33,Drawing,Class Test,20,14.6,2025-02-15
+1637,33,Drawing,Unit Test 1,50,40.3,2025-03-20
+1638,33,Drawing,Unit Test 2,50,38.1,2025-07-25
+1639,33,Drawing,Mid-Term Exam,80,50.8,2025-09-10
+1640,33,Drawing,Final Exam,100,70.4,2025-12-05
+1641,33,Sanskrit,Class Test,20,16.7,2025-02-15
+1642,33,Sanskrit,Unit Test 1,50,36.9,2025-03-20
+1643,33,Sanskrit,Unit Test 2,50,27.7,2025-07-25
+1644,33,Sanskrit,Mid-Term Exam,80,70.1,2025-09-10
+1645,33,Sanskrit,Final Exam,100,68.8,2025-12-05
+1646,33,Physical Education,Class Test,20,15.0,2025-02-15
+1647,33,Physical Education,Unit Test 1,50,36.9,2025-03-20
+1648,33,Physical Education,Unit Test 2,50,41.2,2025-07-25
+1649,33,Physical Education,Mid-Term Exam,80,45.5,2025-09-10
+1650,33,Physical Education,Final Exam,100,64.7,2025-12-05
+1651,34,Mathematics,Class Test,20,12.3,2025-02-15
+1652,34,Mathematics,Unit Test 1,50,30.4,2025-03-20
+1653,34,Mathematics,Unit Test 2,50,41.3,2025-07-25
+1654,34,Mathematics,Mid-Term Exam,80,64.9,2025-09-10
+1655,34,Mathematics,Final Exam,100,69.2,2025-12-05
+1656,34,Science,Class Test,20,11.8,2025-02-15
+1657,34,Science,Unit Test 1,50,34.8,2025-03-20
+1658,34,Science,Unit Test 2,50,27.3,2025-07-25
+1659,34,Science,Mid-Term Exam,80,54.5,2025-09-10
+1660,34,Science,Final Exam,100,74.4,2025-12-05
+1661,34,English,Class Test,20,10.6,2025-02-15
+1662,34,English,Unit Test 1,50,34.1,2025-03-20
+1663,34,English,Unit Test 2,50,28.0,2025-07-25
+1664,34,English,Mid-Term Exam,80,66.1,2025-09-10
+1665,34,English,Final Exam,100,76.3,2025-12-05
+1666,34,Hindi,Class Test,20,10.1,2025-02-15
+1667,34,Hindi,Unit Test 1,50,26.7,2025-03-20
+1668,34,Hindi,Unit Test 2,50,32.5,2025-07-25
+1669,34,Hindi,Mid-Term Exam,80,40.7,2025-09-10
+1670,34,Hindi,Final Exam,100,57.5,2025-12-05
+1671,34,Social Science,Class Test,20,10.9,2025-02-15
+1672,34,Social Science,Unit Test 1,50,35.0,2025-03-20
+1673,34,Social Science,Unit Test 2,50,26.5,2025-07-25
+1674,34,Social Science,Mid-Term Exam,80,56.4,2025-09-10
+1675,34,Social Science,Final Exam,100,60.4,2025-12-05
+1676,34,Computer Science,Class Test,20,14.2,2025-02-15
+1677,34,Computer Science,Unit Test 1,50,42.3,2025-03-20
+1678,34,Computer Science,Unit Test 2,50,36.2,2025-07-25
+1679,34,Computer Science,Mid-Term Exam,80,67.1,2025-09-10
+1680,34,Computer Science,Final Exam,100,84.4,2025-12-05
+1681,34,General Knowledge,Class Test,20,10.9,2025-02-15
+1682,34,General Knowledge,Unit Test 1,50,34.2,2025-03-20
+1683,34,General Knowledge,Unit Test 2,50,36.1,2025-07-25
+1684,34,General Knowledge,Mid-Term Exam,80,51.0,2025-09-10
+1685,34,General Knowledge,Final Exam,100,48.8,2025-12-05
+1686,34,Drawing,Class Test,20,14.8,2025-02-15
+1687,34,Drawing,Unit Test 1,50,33.1,2025-03-20
+1688,34,Drawing,Unit Test 2,50,38.2,2025-07-25
+1689,34,Drawing,Mid-Term Exam,80,63.5,2025-09-10
+1690,34,Drawing,Final Exam,100,63.1,2025-12-05
+1691,34,Sanskrit,Class Test,20,15.2,2025-02-15
+1692,34,Sanskrit,Unit Test 1,50,36.3,2025-03-20
+1693,34,Sanskrit,Unit Test 2,50,35.0,2025-07-25
+1694,34,Sanskrit,Mid-Term Exam,80,57.5,2025-09-10
+1695,34,Sanskrit,Final Exam,100,82.2,2025-12-05
+1696,34,Physical Education,Class Test,20,15.2,2025-02-15
+1697,34,Physical Education,Unit Test 1,50,25.0,2025-03-20
+1698,34,Physical Education,Unit Test 2,50,35.1,2025-07-25
+1699,34,Physical Education,Mid-Term Exam,80,56.5,2025-09-10
+1700,34,Physical Education,Final Exam,100,69.4,2025-12-05
+1701,35,Mathematics,Class Test,20,12.4,2025-02-15
+1702,35,Mathematics,Unit Test 1,50,28.4,2025-03-20
+1703,35,Mathematics,Unit Test 2,50,32.5,2025-07-25
+1704,35,Mathematics,Mid-Term Exam,80,38.1,2025-09-10
+1705,35,Mathematics,Final Exam,100,58.0,2025-12-05
+1706,35,Science,Class Test,20,14.3,2025-02-15
+1707,35,Science,Unit Test 1,50,27.8,2025-03-20
+1708,35,Science,Unit Test 2,50,32.0,2025-07-25
+1709,35,Science,Mid-Term Exam,80,48.0,2025-09-10
+1710,35,Science,Final Exam,100,65.6,2025-12-05
+1711,35,English,Class Test,20,17.9,2025-02-15
+1712,35,English,Unit Test 1,50,28.2,2025-03-20
+1713,35,English,Unit Test 2,50,29.4,2025-07-25
+1714,35,English,Mid-Term Exam,80,58.9,2025-09-10
+1715,35,English,Final Exam,100,69.5,2025-12-05
+1716,35,Hindi,Class Test,20,9.4,2025-02-15
+1717,35,Hindi,Unit Test 1,50,28.5,2025-03-20
+1718,35,Hindi,Unit Test 2,50,22.0,2025-07-25
+1719,35,Hindi,Mid-Term Exam,80,44.1,2025-09-10
+1720,35,Hindi,Final Exam,100,44.4,2025-12-05
+1721,35,Social Science,Class Test,20,12.5,2025-02-15
+1722,35,Social Science,Unit Test 1,50,23.1,2025-03-20
+1723,35,Social Science,Unit Test 2,50,23.3,2025-07-25
+1724,35,Social Science,Mid-Term Exam,80,53.1,2025-09-10
+1725,35,Social Science,Final Exam,100,72.4,2025-12-05
+1726,35,Computer Science,Class Test,20,14.1,2025-02-15
+1727,35,Computer Science,Unit Test 1,50,42.6,2025-03-20
+1728,35,Computer Science,Unit Test 2,50,34.1,2025-07-25
+1729,35,Computer Science,Mid-Term Exam,80,62.1,2025-09-10
+1730,35,Computer Science,Final Exam,100,56.6,2025-12-05
+1731,35,General Knowledge,Class Test,20,15.5,2025-02-15
+1732,35,General Knowledge,Unit Test 1,50,30.6,2025-03-20
+1733,35,General Knowledge,Unit Test 2,50,30.8,2025-07-25
+1734,35,General Knowledge,Mid-Term Exam,80,59.3,2025-09-10
+1735,35,General Knowledge,Final Exam,100,75.5,2025-12-05
+1736,35,Drawing,Class Test,20,13.8,2025-02-15
+1737,35,Drawing,Unit Test 1,50,29.0,2025-03-20
+1738,35,Drawing,Unit Test 2,50,34.9,2025-07-25
+1739,35,Drawing,Mid-Term Exam,80,51.4,2025-09-10
+1740,35,Drawing,Final Exam,100,57.7,2025-12-05
+1741,35,Sanskrit,Class Test,20,17.7,2025-02-15
+1742,35,Sanskrit,Unit Test 1,50,33.1,2025-03-20
+1743,35,Sanskrit,Unit Test 2,50,37.9,2025-07-25
+1744,35,Sanskrit,Mid-Term Exam,80,67.7,2025-09-10
+1745,35,Sanskrit,Final Exam,100,60.4,2025-12-05
+1746,35,Physical Education,Class Test,20,12.1,2025-02-15
+1747,35,Physical Education,Unit Test 1,50,30.4,2025-03-20
+1748,35,Physical Education,Unit Test 2,50,23.9,2025-07-25
+1749,35,Physical Education,Mid-Term Exam,80,58.0,2025-09-10
+1750,35,Physical Education,Final Exam,100,71.1,2025-12-05
+1751,36,Mathematics,Class Test,20,14.8,2025-02-15
+1752,36,Mathematics,Unit Test 1,50,33.6,2025-03-20
+1753,36,Mathematics,Unit Test 2,50,39.6,2025-07-25
+1754,36,Mathematics,Mid-Term Exam,80,49.2,2025-09-10
+1755,36,Mathematics,Final Exam,100,60.3,2025-12-05
+1756,36,Science,Class Test,20,16.2,2025-02-15
+1757,36,Science,Unit Test 1,50,32.6,2025-03-20
+1758,36,Science,Unit Test 2,50,32.3,2025-07-25
+1759,36,Science,Mid-Term Exam,80,68.1,2025-09-10
+1760,36,Science,Final Exam,100,58.8,2025-12-05
+1761,36,English,Class Test,20,12.5,2025-02-15
+1762,36,English,Unit Test 1,50,37.8,2025-03-20
+1763,36,English,Unit Test 2,50,28.4,2025-07-25
+1764,36,English,Mid-Term Exam,80,42.6,2025-09-10
+1765,36,English,Final Exam,100,61.8,2025-12-05
+1766,36,Hindi,Class Test,20,12.7,2025-02-15
+1767,36,Hindi,Unit Test 1,50,33.7,2025-03-20
+1768,36,Hindi,Unit Test 2,50,43.5,2025-07-25
+1769,36,Hindi,Mid-Term Exam,80,44.5,2025-09-10
+1770,36,Hindi,Final Exam,100,70.8,2025-12-05
+1771,36,Social Science,Class Test,20,15.8,2025-02-15
+1772,36,Social Science,Unit Test 1,50,42.6,2025-03-20
+1773,36,Social Science,Unit Test 2,50,35.6,2025-07-25
+1774,36,Social Science,Mid-Term Exam,80,50.2,2025-09-10
+1775,36,Social Science,Final Exam,100,61.8,2025-12-05
+1776,36,Computer Science,Class Test,20,12.1,2025-02-15
+1777,36,Computer Science,Unit Test 1,50,36.0,2025-03-20
+1778,36,Computer Science,Unit Test 2,50,32.1,2025-07-25
+1779,36,Computer Science,Mid-Term Exam,80,48.0,2025-09-10
+1780,36,Computer Science,Final Exam,100,56.0,2025-12-05
+1781,36,General Knowledge,Class Test,20,15.7,2025-02-15
+1782,36,General Knowledge,Unit Test 1,50,41.6,2025-03-20
+1783,36,General Knowledge,Unit Test 2,50,39.8,2025-07-25
+1784,36,General Knowledge,Mid-Term Exam,80,56.2,2025-09-10
+1785,36,General Knowledge,Final Exam,100,81.2,2025-12-05
+1786,36,Drawing,Class Test,20,12.1,2025-02-15
+1787,36,Drawing,Unit Test 1,50,34.5,2025-03-20
+1788,36,Drawing,Unit Test 2,50,28.3,2025-07-25
+1789,36,Drawing,Mid-Term Exam,80,47.8,2025-09-10
+1790,36,Drawing,Final Exam,100,82.3,2025-12-05
+1791,36,Sanskrit,Class Test,20,12.0,2025-02-15
+1792,36,Sanskrit,Unit Test 1,50,35.7,2025-03-20
+1793,36,Sanskrit,Unit Test 2,50,26.0,2025-07-25
+1794,36,Sanskrit,Mid-Term Exam,80,42.5,2025-09-10
+1795,36,Sanskrit,Final Exam,100,54.5,2025-12-05
+1796,36,Physical Education,Class Test,20,10.6,2025-02-15
+1797,36,Physical Education,Unit Test 1,50,23.7,2025-03-20
+1798,36,Physical Education,Unit Test 2,50,30.5,2025-07-25
+1799,36,Physical Education,Mid-Term Exam,80,48.1,2025-09-10
+1800,36,Physical Education,Final Exam,100,48.2,2025-12-05
+1801,37,Mathematics,Class Test,20,12.6,2025-02-15
+1802,37,Mathematics,Unit Test 1,50,28.2,2025-03-20
+1803,37,Mathematics,Unit Test 2,50,33.8,2025-07-25
+1804,37,Mathematics,Mid-Term Exam,80,42.1,2025-09-10
+1805,37,Mathematics,Final Exam,100,52.7,2025-12-05
+1806,37,Science,Class Test,20,9.9,2025-02-15
+1807,37,Science,Unit Test 1,50,24.9,2025-03-20
+1808,37,Science,Unit Test 2,50,29.6,2025-07-25
+1809,37,Science,Mid-Term Exam,80,51.4,2025-09-10
+1810,37,Science,Final Exam,100,72.7,2025-12-05
+1811,37,English,Class Test,20,12.3,2025-02-15
+1812,37,English,Unit Test 1,50,25.8,2025-03-20
+1813,37,English,Unit Test 2,50,34.6,2025-07-25
+1814,37,English,Mid-Term Exam,80,63.1,2025-09-10
+1815,37,English,Final Exam,100,66.9,2025-12-05
+1816,37,Hindi,Class Test,20,11.0,2025-02-15
+1817,37,Hindi,Unit Test 1,50,29.9,2025-03-20
+1818,37,Hindi,Unit Test 2,50,23.1,2025-07-25
+1819,37,Hindi,Mid-Term Exam,80,41.6,2025-09-10
+1820,37,Hindi,Final Exam,100,68.0,2025-12-05
+1821,37,Social Science,Class Test,20,12.3,2025-02-15
+1822,37,Social Science,Unit Test 1,50,31.0,2025-03-20
+1823,37,Social Science,Unit Test 2,50,32.6,2025-07-25
+1824,37,Social Science,Mid-Term Exam,80,54.3,2025-09-10
+1825,37,Social Science,Final Exam,100,70.3,2025-12-05
+1826,37,Computer Science,Class Test,20,13.8,2025-02-15
+1827,37,Computer Science,Unit Test 1,50,29.9,2025-03-20
+1828,37,Computer Science,Unit Test 2,50,35.7,2025-07-25
+1829,37,Computer Science,Mid-Term Exam,80,67.4,2025-09-10
+1830,37,Computer Science,Final Exam,100,58.2,2025-12-05
+1831,37,General Knowledge,Class Test,20,11.0,2025-02-15
+1832,37,General Knowledge,Unit Test 1,50,36.0,2025-03-20
+1833,37,General Knowledge,Unit Test 2,50,31.4,2025-07-25
+1834,37,General Knowledge,Mid-Term Exam,80,45.7,2025-09-10
+1835,37,General Knowledge,Final Exam,100,78.1,2025-12-05
+1836,37,Drawing,Class Test,20,13.3,2025-02-15
+1837,37,Drawing,Unit Test 1,50,25.6,2025-03-20
+1838,37,Drawing,Unit Test 2,50,25.8,2025-07-25
+1839,37,Drawing,Mid-Term Exam,80,52.0,2025-09-10
+1840,37,Drawing,Final Exam,100,66.9,2025-12-05
+1841,37,Sanskrit,Class Test,20,14.0,2025-02-15
+1842,37,Sanskrit,Unit Test 1,50,30.2,2025-03-20
+1843,37,Sanskrit,Unit Test 2,50,27.4,2025-07-25
+1844,37,Sanskrit,Mid-Term Exam,80,46.2,2025-09-10
+1845,37,Sanskrit,Final Exam,100,59.3,2025-12-05
+1846,37,Physical Education,Class Test,20,14.7,2025-02-15
+1847,37,Physical Education,Unit Test 1,50,28.3,2025-03-20
+1848,37,Physical Education,Unit Test 2,50,28.9,2025-07-25
+1849,37,Physical Education,Mid-Term Exam,80,63.6,2025-09-10
+1850,37,Physical Education,Final Exam,100,50.7,2025-12-05
+1851,38,Mathematics,Class Test,20,19.6,2025-02-15
+1852,38,Mathematics,Unit Test 1,50,44.1,2025-03-20
+1853,38,Mathematics,Unit Test 2,50,47.1,2025-07-25
+1854,38,Mathematics,Mid-Term Exam,80,69.3,2025-09-10
+1855,38,Mathematics,Final Exam,100,93.6,2025-12-05
+1856,38,Science,Class Test,20,19.7,2025-02-15
+1857,38,Science,Unit Test 1,50,49.6,2025-03-20
+1858,38,Science,Unit Test 2,50,50,2025-07-25
+1859,38,Science,Mid-Term Exam,80,73.2,2025-09-10
+1860,38,Science,Final Exam,100,99.7,2025-12-05
+1861,38,English,Class Test,20,16.4,2025-02-15
+1862,38,English,Unit Test 1,50,42.3,2025-03-20
+1863,38,English,Unit Test 2,50,37.7,2025-07-25
+1864,38,English,Mid-Term Exam,80,61.9,2025-09-10
+1865,38,English,Final Exam,100,73.9,2025-12-05
+1866,38,Hindi,Class Test,20,18.2,2025-02-15
+1867,38,Hindi,Unit Test 1,50,40.9,2025-03-20
+1868,38,Hindi,Unit Test 2,50,44.2,2025-07-25
+1869,38,Hindi,Mid-Term Exam,80,71.8,2025-09-10
+1870,38,Hindi,Final Exam,100,74.9,2025-12-05
+1871,38,Social Science,Class Test,20,13.8,2025-02-15
+1872,38,Social Science,Unit Test 1,50,35.9,2025-03-20
+1873,38,Social Science,Unit Test 2,50,34.4,2025-07-25
+1874,38,Social Science,Mid-Term Exam,80,56.6,2025-09-10
+1875,38,Social Science,Final Exam,100,79.6,2025-12-05
+1876,38,Computer Science,Class Test,20,17.1,2025-02-15
+1877,38,Computer Science,Unit Test 1,50,36.7,2025-03-20
+1878,38,Computer Science,Unit Test 2,50,38.3,2025-07-25
+1879,38,Computer Science,Mid-Term Exam,80,62.4,2025-09-10
+1880,38,Computer Science,Final Exam,100,76.6,2025-12-05
+1881,38,General Knowledge,Class Test,20,14.9,2025-02-15
+1882,38,General Knowledge,Unit Test 1,50,40.4,2025-03-20
+1883,38,General Knowledge,Unit Test 2,50,35.0,2025-07-25
+1884,38,General Knowledge,Mid-Term Exam,80,67.0,2025-09-10
+1885,38,General Knowledge,Final Exam,100,77.8,2025-12-05
+1886,38,Drawing,Class Test,20,16.0,2025-02-15
+1887,38,Drawing,Unit Test 1,50,38.7,2025-03-20
+1888,38,Drawing,Unit Test 2,50,36.4,2025-07-25
+1889,38,Drawing,Mid-Term Exam,80,54.7,2025-09-10
+1890,38,Drawing,Final Exam,100,79.8,2025-12-05
+1891,38,Sanskrit,Class Test,20,16.1,2025-02-15
+1892,38,Sanskrit,Unit Test 1,50,47.5,2025-03-20
+1893,38,Sanskrit,Unit Test 2,50,44.1,2025-07-25
+1894,38,Sanskrit,Mid-Term Exam,80,74.5,2025-09-10
+1895,38,Sanskrit,Final Exam,100,92.6,2025-12-05
+1896,38,Physical Education,Class Test,20,18.5,2025-02-15
+1897,38,Physical Education,Unit Test 1,50,49.0,2025-03-20
+1898,38,Physical Education,Unit Test 2,50,47.9,2025-07-25
+1899,38,Physical Education,Mid-Term Exam,80,73.4,2025-09-10
+1900,38,Physical Education,Final Exam,100,90.2,2025-12-05
+1901,39,Mathematics,Class Test,20,15.8,2025-02-15
+1902,39,Mathematics,Unit Test 1,50,38.2,2025-03-20
+1903,39,Mathematics,Unit Test 2,50,43.1,2025-07-25
+1904,39,Mathematics,Mid-Term Exam,80,46.6,2025-09-10
+1905,39,Mathematics,Final Exam,100,63.7,2025-12-05
+1906,39,Science,Class Test,20,14.1,2025-02-15
+1907,39,Science,Unit Test 1,50,26.2,2025-03-20
+1908,39,Science,Unit Test 2,50,27.9,2025-07-25
+1909,39,Science,Mid-Term Exam,80,43.2,2025-09-10
+1910,39,Science,Final Exam,100,66.6,2025-12-05
+1911,39,English,Class Test,20,13.3,2025-02-15
+1912,39,English,Unit Test 1,50,38.2,2025-03-20
+1913,39,English,Unit Test 2,50,36.8,2025-07-25
+1914,39,English,Mid-Term Exam,80,49.4,2025-09-10
+1915,39,English,Final Exam,100,90.4,2025-12-05
+1916,39,Hindi,Class Test,20,12.1,2025-02-15
+1917,39,Hindi,Unit Test 1,50,26.8,2025-03-20
+1918,39,Hindi,Unit Test 2,50,28.1,2025-07-25
+1919,39,Hindi,Mid-Term Exam,80,66.4,2025-09-10
+1920,39,Hindi,Final Exam,100,57.3,2025-12-05
+1921,39,Social Science,Class Test,20,12.6,2025-02-15
+1922,39,Social Science,Unit Test 1,50,26.3,2025-03-20
+1923,39,Social Science,Unit Test 2,50,28.6,2025-07-25
+1924,39,Social Science,Mid-Term Exam,80,38.7,2025-09-10
+1925,39,Social Science,Final Exam,100,55.6,2025-12-05
+1926,39,Computer Science,Class Test,20,18.3,2025-02-15
+1927,39,Computer Science,Unit Test 1,50,32.4,2025-03-20
+1928,39,Computer Science,Unit Test 2,50,45.8,2025-07-25
+1929,39,Computer Science,Mid-Term Exam,80,68.7,2025-09-10
+1930,39,Computer Science,Final Exam,100,92.1,2025-12-05
+1931,39,General Knowledge,Class Test,20,14.7,2025-02-15
+1932,39,General Knowledge,Unit Test 1,50,28.7,2025-03-20
+1933,39,General Knowledge,Unit Test 2,50,40.7,2025-07-25
+1934,39,General Knowledge,Mid-Term Exam,80,61.5,2025-09-10
+1935,39,General Knowledge,Final Exam,100,55.2,2025-12-05
+1936,39,Drawing,Class Test,20,13.3,2025-02-15
+1937,39,Drawing,Unit Test 1,50,30.4,2025-03-20
+1938,39,Drawing,Unit Test 2,50,35.7,2025-07-25
+1939,39,Drawing,Mid-Term Exam,80,69.8,2025-09-10
+1940,39,Drawing,Final Exam,100,58.1,2025-12-05
+1941,39,Sanskrit,Class Test,20,10.7,2025-02-15
+1942,39,Sanskrit,Unit Test 1,50,26.6,2025-03-20
+1943,39,Sanskrit,Unit Test 2,50,36.2,2025-07-25
+1944,39,Sanskrit,Mid-Term Exam,80,55.9,2025-09-10
+1945,39,Sanskrit,Final Exam,100,60.9,2025-12-05
+1946,39,Physical Education,Class Test,20,14.4,2025-02-15
+1947,39,Physical Education,Unit Test 1,50,31.8,2025-03-20
+1948,39,Physical Education,Unit Test 2,50,28.2,2025-07-25
+1949,39,Physical Education,Mid-Term Exam,80,56.7,2025-09-10
+1950,39,Physical Education,Final Exam,100,61.0,2025-12-05
+1951,40,Mathematics,Class Test,20,14.3,2025-02-15
+1952,40,Mathematics,Unit Test 1,50,42.9,2025-03-20
+1953,40,Mathematics,Unit Test 2,50,33.6,2025-07-25
+1954,40,Mathematics,Mid-Term Exam,80,64.1,2025-09-10
+1955,40,Mathematics,Final Exam,100,64.8,2025-12-05
+1956,40,Science,Class Test,20,14.1,2025-02-15
+1957,40,Science,Unit Test 1,50,30.7,2025-03-20
+1958,40,Science,Unit Test 2,50,34.8,2025-07-25
+1959,40,Science,Mid-Term Exam,80,66.6,2025-09-10
+1960,40,Science,Final Exam,100,75.6,2025-12-05
+1961,40,English,Class Test,20,14.3,2025-02-15
+1962,40,English,Unit Test 1,50,34.6,2025-03-20
+1963,40,English,Unit Test 2,50,33.6,2025-07-25
+1964,40,English,Mid-Term Exam,80,43.2,2025-09-10
+1965,40,English,Final Exam,100,55.9,2025-12-05
+1966,40,Hindi,Class Test,20,12.6,2025-02-15
+1967,40,Hindi,Unit Test 1,50,32.9,2025-03-20
+1968,40,Hindi,Unit Test 2,50,33.0,2025-07-25
+1969,40,Hindi,Mid-Term Exam,80,42.2,2025-09-10
+1970,40,Hindi,Final Exam,100,71.2,2025-12-05
+1971,40,Social Science,Class Test,20,11.4,2025-02-15
+1972,40,Social Science,Unit Test 1,50,40.9,2025-03-20
+1973,40,Social Science,Unit Test 2,50,40.4,2025-07-25
+1974,40,Social Science,Mid-Term Exam,80,47.6,2025-09-10
+1975,40,Social Science,Final Exam,100,59.7,2025-12-05
+1976,40,Computer Science,Class Test,20,11.8,2025-02-15
+1977,40,Computer Science,Unit Test 1,50,35.8,2025-03-20
+1978,40,Computer Science,Unit Test 2,50,31.9,2025-07-25
+1979,40,Computer Science,Mid-Term Exam,80,68.6,2025-09-10
+1980,40,Computer Science,Final Exam,100,74.8,2025-12-05
+1981,40,General Knowledge,Class Test,20,9.6,2025-02-15
+1982,40,General Knowledge,Unit Test 1,50,33.1,2025-03-20
+1983,40,General Knowledge,Unit Test 2,50,33.7,2025-07-25
+1984,40,General Knowledge,Mid-Term Exam,80,48.6,2025-09-10
+1985,40,General Knowledge,Final Exam,100,52.9,2025-12-05
+1986,40,Drawing,Class Test,20,10.9,2025-02-15
+1987,40,Drawing,Unit Test 1,50,31.4,2025-03-20
+1988,40,Drawing,Unit Test 2,50,40.7,2025-07-25
+1989,40,Drawing,Mid-Term Exam,80,58.9,2025-09-10
+1990,40,Drawing,Final Exam,100,67.6,2025-12-05
+1991,40,Sanskrit,Class Test,20,13.3,2025-02-15
+1992,40,Sanskrit,Unit Test 1,50,25.0,2025-03-20
+1993,40,Sanskrit,Unit Test 2,50,40.0,2025-07-25
+1994,40,Sanskrit,Mid-Term Exam,80,51.4,2025-09-10
+1995,40,Sanskrit,Final Exam,100,64.6,2025-12-05
+1996,40,Physical Education,Class Test,20,13.6,2025-02-15
+1997,40,Physical Education,Unit Test 1,50,34.9,2025-03-20
+1998,40,Physical Education,Unit Test 2,50,31.1,2025-07-25
+1999,40,Physical Education,Mid-Term Exam,80,48.5,2025-09-10
+2000,40,Physical Education,Final Exam,100,92.7,2025-12-05
+2001,41,Mathematics,Class Test,20,20,2025-02-15
+2002,41,Mathematics,Unit Test 1,50,41.0,2025-03-20
+2003,41,Mathematics,Unit Test 2,50,50,2025-07-25
+2004,41,Mathematics,Mid-Term Exam,80,75.6,2025-09-10
+2005,41,Mathematics,Final Exam,100,95.2,2025-12-05
+2006,41,Science,Class Test,20,18.4,2025-02-15
+2007,41,Science,Unit Test 1,50,49.2,2025-03-20
+2008,41,Science,Unit Test 2,50,43.9,2025-07-25
+2009,41,Science,Mid-Term Exam,80,77.1,2025-09-10
+2010,41,Science,Final Exam,100,97.6,2025-12-05
+2011,41,English,Class Test,20,15.1,2025-02-15
+2012,41,English,Unit Test 1,50,42.1,2025-03-20
+2013,41,English,Unit Test 2,50,42.0,2025-07-25
+2014,41,English,Mid-Term Exam,80,59.6,2025-09-10
+2015,41,English,Final Exam,100,84.3,2025-12-05
+2016,41,Hindi,Class Test,20,17.7,2025-02-15
+2017,41,Hindi,Unit Test 1,50,45.0,2025-03-20
+2018,41,Hindi,Unit Test 2,50,48.0,2025-07-25
+2019,41,Hindi,Mid-Term Exam,80,69.2,2025-09-10
+2020,41,Hindi,Final Exam,100,100,2025-12-05
+2021,41,Social Science,Class Test,20,14.5,2025-02-15
+2022,41,Social Science,Unit Test 1,50,37.8,2025-03-20
+2023,41,Social Science,Unit Test 2,50,35.8,2025-07-25
+2024,41,Social Science,Mid-Term Exam,80,57.3,2025-09-10
+2025,41,Social Science,Final Exam,100,71.7,2025-12-05
+2026,41,Computer Science,Class Test,20,17.8,2025-02-15
+2027,41,Computer Science,Unit Test 1,50,45.3,2025-03-20
+2028,41,Computer Science,Unit Test 2,50,44.9,2025-07-25
+2029,41,Computer Science,Mid-Term Exam,80,74.0,2025-09-10
+2030,41,Computer Science,Final Exam,100,89.6,2025-12-05
+2031,41,General Knowledge,Class Test,20,15.1,2025-02-15
+2032,41,General Knowledge,Unit Test 1,50,40.1,2025-03-20
+2033,41,General Knowledge,Unit Test 2,50,38.2,2025-07-25
+2034,41,General Knowledge,Mid-Term Exam,80,65.4,2025-09-10
+2035,41,General Knowledge,Final Exam,100,77.7,2025-12-05
+2036,41,Drawing,Class Test,20,16.6,2025-02-15
+2037,41,Drawing,Unit Test 1,50,42.2,2025-03-20
+2038,41,Drawing,Unit Test 2,50,39.0,2025-07-25
+2039,41,Drawing,Mid-Term Exam,80,59.8,2025-09-10
+2040,41,Drawing,Final Exam,100,90.5,2025-12-05
+2041,41,Sanskrit,Class Test,20,17.1,2025-02-15
+2042,41,Sanskrit,Unit Test 1,50,41.8,2025-03-20
+2043,41,Sanskrit,Unit Test 2,50,41.2,2025-07-25
+2044,41,Sanskrit,Mid-Term Exam,80,64.3,2025-09-10
+2045,41,Sanskrit,Final Exam,100,75.6,2025-12-05
+2046,41,Physical Education,Class Test,20,18.4,2025-02-15
+2047,41,Physical Education,Unit Test 1,50,46.1,2025-03-20
+2048,41,Physical Education,Unit Test 2,50,50,2025-07-25
+2049,41,Physical Education,Mid-Term Exam,80,78.0,2025-09-10
+2050,41,Physical Education,Final Exam,100,88.4,2025-12-05
+2051,42,Mathematics,Class Test,20,14.5,2025-02-15
+2052,42,Mathematics,Unit Test 1,50,24.9,2025-03-20
+2053,42,Mathematics,Unit Test 2,50,35.8,2025-07-25
+2054,42,Mathematics,Mid-Term Exam,80,45.5,2025-09-10
+2055,42,Mathematics,Final Exam,100,76.0,2025-12-05
+2056,42,Science,Class Test,20,12.3,2025-02-15
+2057,42,Science,Unit Test 1,50,27.5,2025-03-20
+2058,42,Science,Unit Test 2,50,32.3,2025-07-25
+2059,42,Science,Mid-Term Exam,80,47.7,2025-09-10
+2060,42,Science,Final Exam,100,53.9,2025-12-05
+2061,42,English,Class Test,20,16.5,2025-02-15
+2062,42,English,Unit Test 1,50,33.1,2025-03-20
+2063,42,English,Unit Test 2,50,33.0,2025-07-25
+2064,42,English,Mid-Term Exam,80,57.7,2025-09-10
+2065,42,English,Final Exam,100,77.9,2025-12-05
+2066,42,Hindi,Class Test,20,10.7,2025-02-15
+2067,42,Hindi,Unit Test 1,50,32.7,2025-03-20
+2068,42,Hindi,Unit Test 2,50,32.8,2025-07-25
+2069,42,Hindi,Mid-Term Exam,80,42.6,2025-09-10
+2070,42,Hindi,Final Exam,100,56.0,2025-12-05
+2071,42,Social Science,Class Test,20,13.9,2025-02-15
+2072,42,Social Science,Unit Test 1,50,37.2,2025-03-20
+2073,42,Social Science,Unit Test 2,50,30.8,2025-07-25
+2074,42,Social Science,Mid-Term Exam,80,52.9,2025-09-10
+2075,42,Social Science,Final Exam,100,56.7,2025-12-05
+2076,42,Computer Science,Class Test,20,14.4,2025-02-15
+2077,42,Computer Science,Unit Test 1,50,31.0,2025-03-20
+2078,42,Computer Science,Unit Test 2,50,36.2,2025-07-25
+2079,42,Computer Science,Mid-Term Exam,80,64.9,2025-09-10
+2080,42,Computer Science,Final Exam,100,54.3,2025-12-05
+2081,42,General Knowledge,Class Test,20,14.9,2025-02-15
+2082,42,General Knowledge,Unit Test 1,50,26.1,2025-03-20
+2083,42,General Knowledge,Unit Test 2,50,41.1,2025-07-25
+2084,42,General Knowledge,Mid-Term Exam,80,53.1,2025-09-10
+2085,42,General Knowledge,Final Exam,100,60.6,2025-12-05
+2086,42,Drawing,Class Test,20,11.6,2025-02-15
+2087,42,Drawing,Unit Test 1,50,30.0,2025-03-20
+2088,42,Drawing,Unit Test 2,50,32.2,2025-07-25
+2089,42,Drawing,Mid-Term Exam,80,51.3,2025-09-10
+2090,42,Drawing,Final Exam,100,66.0,2025-12-05
+2091,42,Sanskrit,Class Test,20,11.3,2025-02-15
+2092,42,Sanskrit,Unit Test 1,50,24.6,2025-03-20
+2093,42,Sanskrit,Unit Test 2,50,30.8,2025-07-25
+2094,42,Sanskrit,Mid-Term Exam,80,41.5,2025-09-10
+2095,42,Sanskrit,Final Exam,100,50.0,2025-12-05
+2096,42,Physical Education,Class Test,20,17.3,2025-02-15
+2097,42,Physical Education,Unit Test 1,50,30.7,2025-03-20
+2098,42,Physical Education,Unit Test 2,50,42.4,2025-07-25
+2099,42,Physical Education,Mid-Term Exam,80,50.0,2025-09-10
+2100,42,Physical Education,Final Exam,100,89.7,2025-12-05
+2101,43,Mathematics,Class Test,20,13.2,2025-02-15
+2102,43,Mathematics,Unit Test 1,50,38.4,2025-03-20
+2103,43,Mathematics,Unit Test 2,50,27.4,2025-07-25
+2104,43,Mathematics,Mid-Term Exam,80,42.7,2025-09-10
+2105,43,Mathematics,Final Exam,100,49.0,2025-12-05
+2106,43,Science,Class Test,20,11.8,2025-02-15
+2107,43,Science,Unit Test 1,50,38.1,2025-03-20
+2108,43,Science,Unit Test 2,50,28.4,2025-07-25
+2109,43,Science,Mid-Term Exam,80,50.0,2025-09-10
+2110,43,Science,Final Exam,100,52.0,2025-12-05
+2111,43,English,Class Test,20,11.5,2025-02-15
+2112,43,English,Unit Test 1,50,27.9,2025-03-20
+2113,43,English,Unit Test 2,50,24.4,2025-07-25
+2114,43,English,Mid-Term Exam,80,57.1,2025-09-10
+2115,43,English,Final Exam,100,67.4,2025-12-05
+2116,43,Hindi,Class Test,20,14.4,2025-02-15
+2117,43,Hindi,Unit Test 1,50,46.2,2025-03-20
+2118,43,Hindi,Unit Test 2,50,40.0,2025-07-25
+2119,43,Hindi,Mid-Term Exam,80,61.5,2025-09-10
+2120,43,Hindi,Final Exam,100,80.2,2025-12-05
+2121,43,Social Science,Class Test,20,11.9,2025-02-15
+2122,43,Social Science,Unit Test 1,50,34.6,2025-03-20
+2123,43,Social Science,Unit Test 2,50,36.5,2025-07-25
+2124,43,Social Science,Mid-Term Exam,80,47.8,2025-09-10
+2125,43,Social Science,Final Exam,100,79.6,2025-12-05
+2126,43,Computer Science,Class Test,20,13.0,2025-02-15
+2127,43,Computer Science,Unit Test 1,50,45.0,2025-03-20
+2128,43,Computer Science,Unit Test 2,50,45.2,2025-07-25
+2129,43,Computer Science,Mid-Term Exam,80,57.8,2025-09-10
+2130,43,Computer Science,Final Exam,100,89.8,2025-12-05
+2131,43,General Knowledge,Class Test,20,12.7,2025-02-15
+2132,43,General Knowledge,Unit Test 1,50,38.0,2025-03-20
+2133,43,General Knowledge,Unit Test 2,50,30.2,2025-07-25
+2134,43,General Knowledge,Mid-Term Exam,80,41.8,2025-09-10
+2135,43,General Knowledge,Final Exam,100,54.1,2025-12-05
+2136,43,Drawing,Class Test,20,13.4,2025-02-15
+2137,43,Drawing,Unit Test 1,50,30.7,2025-03-20
+2138,43,Drawing,Unit Test 2,50,26.8,2025-07-25
+2139,43,Drawing,Mid-Term Exam,80,47.7,2025-09-10
+2140,43,Drawing,Final Exam,100,60.6,2025-12-05
+2141,43,Sanskrit,Class Test,20,12.0,2025-02-15
+2142,43,Sanskrit,Unit Test 1,50,28.7,2025-03-20
+2143,43,Sanskrit,Unit Test 2,50,35.1,2025-07-25
+2144,43,Sanskrit,Mid-Term Exam,80,63.4,2025-09-10
+2145,43,Sanskrit,Final Exam,100,65.5,2025-12-05
+2146,43,Physical Education,Class Test,20,12.6,2025-02-15
+2147,43,Physical Education,Unit Test 1,50,32.1,2025-03-20
+2148,43,Physical Education,Unit Test 2,50,41.4,2025-07-25
+2149,43,Physical Education,Mid-Term Exam,80,52.0,2025-09-10
+2150,43,Physical Education,Final Exam,100,73.2,2025-12-05
+2151,44,Mathematics,Class Test,20,14.9,2025-02-15
+2152,44,Mathematics,Unit Test 1,50,40.2,2025-03-20
+2153,44,Mathematics,Unit Test 2,50,40.8,2025-07-25
+2154,44,Mathematics,Mid-Term Exam,80,60.6,2025-09-10
+2155,44,Mathematics,Final Exam,100,91.2,2025-12-05
+2156,44,Science,Class Test,20,16.2,2025-02-15
+2157,44,Science,Unit Test 1,50,43.2,2025-03-20
+2158,44,Science,Unit Test 2,50,45.0,2025-07-25
+2159,44,Science,Mid-Term Exam,80,67.2,2025-09-10
+2160,44,Science,Final Exam,100,86.0,2025-12-05
+2161,44,English,Class Test,20,18.2,2025-02-15
+2162,44,English,Unit Test 1,50,42.2,2025-03-20
+2163,44,English,Unit Test 2,50,50,2025-07-25
+2164,44,English,Mid-Term Exam,80,73.4,2025-09-10
+2165,44,English,Final Exam,100,89.4,2025-12-05
+2166,44,Hindi,Class Test,20,18.7,2025-02-15
+2167,44,Hindi,Unit Test 1,50,46.7,2025-03-20
+2168,44,Hindi,Unit Test 2,50,43.7,2025-07-25
+2169,44,Hindi,Mid-Term Exam,80,75.9,2025-09-10
+2170,44,Hindi,Final Exam,100,83.0,2025-12-05
+2171,44,Social Science,Class Test,20,20,2025-02-15
+2172,44,Social Science,Unit Test 1,50,50,2025-03-20
+2173,44,Social Science,Unit Test 2,50,49.5,2025-07-25
+2174,44,Social Science,Mid-Term Exam,80,76.5,2025-09-10
+2175,44,Social Science,Final Exam,100,100,2025-12-05
+2176,44,Computer Science,Class Test,20,15.9,2025-02-15
+2177,44,Computer Science,Unit Test 1,50,35.9,2025-03-20
+2178,44,Computer Science,Unit Test 2,50,38.8,2025-07-25
+2179,44,Computer Science,Mid-Term Exam,80,66.1,2025-09-10
+2180,44,Computer Science,Final Exam,100,88.3,2025-12-05
+2181,44,General Knowledge,Class Test,20,16.0,2025-02-15
+2182,44,General Knowledge,Unit Test 1,50,40.6,2025-03-20
+2183,44,General Knowledge,Unit Test 2,50,48.3,2025-07-25
+2184,44,General Knowledge,Mid-Term Exam,80,68.7,2025-09-10
+2185,44,General Knowledge,Final Exam,100,77.8,2025-12-05
+2186,44,Drawing,Class Test,20,16.0,2025-02-15
+2187,44,Drawing,Unit Test 1,50,47.1,2025-03-20
+2188,44,Drawing,Unit Test 2,50,47.2,2025-07-25
+2189,44,Drawing,Mid-Term Exam,80,63.0,2025-09-10
+2190,44,Drawing,Final Exam,100,79.5,2025-12-05
+2191,44,Sanskrit,Class Test,20,19.4,2025-02-15
+2192,44,Sanskrit,Unit Test 1,50,45.9,2025-03-20
+2193,44,Sanskrit,Unit Test 2,50,46.9,2025-07-25
+2194,44,Sanskrit,Mid-Term Exam,80,77.1,2025-09-10
+2195,44,Sanskrit,Final Exam,100,93.4,2025-12-05
+2196,44,Physical Education,Class Test,20,18.9,2025-02-15
+2197,44,Physical Education,Unit Test 1,50,43.4,2025-03-20
+2198,44,Physical Education,Unit Test 2,50,48.0,2025-07-25
+2199,44,Physical Education,Mid-Term Exam,80,75.2,2025-09-10
+2200,44,Physical Education,Final Exam,100,100,2025-12-05
+2201,45,Mathematics,Class Test,20,15.0,2025-02-15
+2202,45,Mathematics,Unit Test 1,50,36.0,2025-03-20
+2203,45,Mathematics,Unit Test 2,50,41.8,2025-07-25
+2204,45,Mathematics,Mid-Term Exam,80,63.5,2025-09-10
+2205,45,Mathematics,Final Exam,100,75.2,2025-12-05
+2206,45,Science,Class Test,20,16.8,2025-02-15
+2207,45,Science,Unit Test 1,50,50,2025-03-20
+2208,45,Science,Unit Test 2,50,48.4,2025-07-25
+2209,45,Science,Mid-Term Exam,80,70.2,2025-09-10
+2210,45,Science,Final Exam,100,97.7,2025-12-05
+2211,45,English,Class Test,20,20,2025-02-15
+2212,45,English,Unit Test 1,50,50,2025-03-20
+2213,45,English,Unit Test 2,50,48.6,2025-07-25
+2214,45,English,Mid-Term Exam,80,80,2025-09-10
+2215,45,English,Final Exam,100,100,2025-12-05
+2216,45,Hindi,Class Test,20,18.4,2025-02-15
+2217,45,Hindi,Unit Test 1,50,39.1,2025-03-20
+2218,45,Hindi,Unit Test 2,50,40.2,2025-07-25
+2219,45,Hindi,Mid-Term Exam,80,68.2,2025-09-10
+2220,45,Hindi,Final Exam,100,91.6,2025-12-05
+2221,45,Social Science,Class Test,20,20,2025-02-15
+2222,45,Social Science,Unit Test 1,50,42.9,2025-03-20
+2223,45,Social Science,Unit Test 2,50,47.3,2025-07-25
+2224,45,Social Science,Mid-Term Exam,80,77.9,2025-09-10
+2225,45,Social Science,Final Exam,100,89.1,2025-12-05
+2226,45,Computer Science,Class Test,20,19.8,2025-02-15
+2227,45,Computer Science,Unit Test 1,50,50,2025-03-20
+2228,45,Computer Science,Unit Test 2,50,50,2025-07-25
+2229,45,Computer Science,Mid-Term Exam,80,73.9,2025-09-10
+2230,45,Computer Science,Final Exam,100,98.4,2025-12-05
+2231,45,General Knowledge,Class Test,20,13.9,2025-02-15
+2232,45,General Knowledge,Unit Test 1,50,36.2,2025-03-20
+2233,45,General Knowledge,Unit Test 2,50,36.6,2025-07-25
+2234,45,General Knowledge,Mid-Term Exam,80,57.4,2025-09-10
+2235,45,General Knowledge,Final Exam,100,75.2,2025-12-05
+2236,45,Drawing,Class Test,20,18.8,2025-02-15
+2237,45,Drawing,Unit Test 1,50,48.0,2025-03-20
+2238,45,Drawing,Unit Test 2,50,45.6,2025-07-25
+2239,45,Drawing,Mid-Term Exam,80,72.8,2025-09-10
+2240,45,Drawing,Final Exam,100,90.6,2025-12-05
+2241,45,Sanskrit,Class Test,20,18.9,2025-02-15
+2242,45,Sanskrit,Unit Test 1,50,50,2025-03-20
+2243,45,Sanskrit,Unit Test 2,50,50,2025-07-25
+2244,45,Sanskrit,Mid-Term Exam,80,79.2,2025-09-10
+2245,45,Sanskrit,Final Exam,100,100,2025-12-05
+2246,45,Physical Education,Class Test,20,14.1,2025-02-15
+2247,45,Physical Education,Unit Test 1,50,38.6,2025-03-20
+2248,45,Physical Education,Unit Test 2,50,39.0,2025-07-25
+2249,45,Physical Education,Mid-Term Exam,80,54.5,2025-09-10
+2250,45,Physical Education,Final Exam,100,76.7,2025-12-05
+2251,46,Mathematics,Class Test,20,12.3,2025-02-15
+2252,46,Mathematics,Unit Test 1,50,27.4,2025-03-20
+2253,46,Mathematics,Unit Test 2,50,32.2,2025-07-25
+2254,46,Mathematics,Mid-Term Exam,80,55.8,2025-09-10
+2255,46,Mathematics,Final Exam,100,52.4,2025-12-05
+2256,46,Science,Class Test,20,12.0,2025-02-15
+2257,46,Science,Unit Test 1,50,33.7,2025-03-20
+2258,46,Science,Unit Test 2,50,27.8,2025-07-25
+2259,46,Science,Mid-Term Exam,80,34.7,2025-09-10
+2260,46,Science,Final Exam,100,64.1,2025-12-05
+2261,46,English,Class Test,20,17.3,2025-02-15
+2262,46,English,Unit Test 1,50,36.3,2025-03-20
+2263,46,English,Unit Test 2,50,36.6,2025-07-25
+2264,46,English,Mid-Term Exam,80,52.8,2025-09-10
+2265,46,English,Final Exam,100,78.5,2025-12-05
+2266,46,Hindi,Class Test,20,12.4,2025-02-15
+2267,46,Hindi,Unit Test 1,50,39.2,2025-03-20
+2268,46,Hindi,Unit Test 2,50,32.4,2025-07-25
+2269,46,Hindi,Mid-Term Exam,80,45.5,2025-09-10
+2270,46,Hindi,Final Exam,100,71.1,2025-12-05
+2271,46,Social Science,Class Test,20,14.1,2025-02-15
+2272,46,Social Science,Unit Test 1,50,28.5,2025-03-20
+2273,46,Social Science,Unit Test 2,50,33.4,2025-07-25
+2274,46,Social Science,Mid-Term Exam,80,56.6,2025-09-10
+2275,46,Social Science,Final Exam,100,60.7,2025-12-05
+2276,46,Computer Science,Class Test,20,11.4,2025-02-15
+2277,46,Computer Science,Unit Test 1,50,32.0,2025-03-20
+2278,46,Computer Science,Unit Test 2,50,32.1,2025-07-25
+2279,46,Computer Science,Mid-Term Exam,80,59.0,2025-09-10
+2280,46,Computer Science,Final Exam,100,67.5,2025-12-05
+2281,46,General Knowledge,Class Test,20,13.0,2025-02-15
+2282,46,General Knowledge,Unit Test 1,50,28.0,2025-03-20
+2283,46,General Knowledge,Unit Test 2,50,31.2,2025-07-25
+2284,46,General Knowledge,Mid-Term Exam,80,37.1,2025-09-10
+2285,46,General Knowledge,Final Exam,100,47.9,2025-12-05
+2286,46,Drawing,Class Test,20,12.8,2025-02-15
+2287,46,Drawing,Unit Test 1,50,28.2,2025-03-20
+2288,46,Drawing,Unit Test 2,50,39.4,2025-07-25
+2289,46,Drawing,Mid-Term Exam,80,40.8,2025-09-10
+2290,46,Drawing,Final Exam,100,56.9,2025-12-05
+2291,46,Sanskrit,Class Test,20,14.2,2025-02-15
+2292,46,Sanskrit,Unit Test 1,50,40.7,2025-03-20
+2293,46,Sanskrit,Unit Test 2,50,38.7,2025-07-25
+2294,46,Sanskrit,Mid-Term Exam,80,43.7,2025-09-10
+2295,46,Sanskrit,Final Exam,100,60.6,2025-12-05
+2296,46,Physical Education,Class Test,20,16.6,2025-02-15
+2297,46,Physical Education,Unit Test 1,50,38.9,2025-03-20
+2298,46,Physical Education,Unit Test 2,50,34.8,2025-07-25
+2299,46,Physical Education,Mid-Term Exam,80,41.7,2025-09-10
+2300,46,Physical Education,Final Exam,100,59.2,2025-12-05
+2301,47,Mathematics,Class Test,20,11.1,2025-02-15
+2302,47,Mathematics,Unit Test 1,50,28.6,2025-03-20
+2303,47,Mathematics,Unit Test 2,50,30.7,2025-07-25
+2304,47,Mathematics,Mid-Term Exam,80,57.8,2025-09-10
+2305,47,Mathematics,Final Exam,100,73.9,2025-12-05
+2306,47,Science,Class Test,20,12.1,2025-02-15
+2307,47,Science,Unit Test 1,50,29.0,2025-03-20
+2308,47,Science,Unit Test 2,50,38.1,2025-07-25
+2309,47,Science,Mid-Term Exam,80,58.8,2025-09-10
+2310,47,Science,Final Exam,100,59.3,2025-12-05
+2311,47,English,Class Test,20,12.7,2025-02-15
+2312,47,English,Unit Test 1,50,33.2,2025-03-20
+2313,47,English,Unit Test 2,50,28.8,2025-07-25
+2314,47,English,Mid-Term Exam,80,66.7,2025-09-10
+2315,47,English,Final Exam,100,76.8,2025-12-05
+2316,47,Hindi,Class Test,20,12.6,2025-02-15
+2317,47,Hindi,Unit Test 1,50,37.0,2025-03-20
+2318,47,Hindi,Unit Test 2,50,35.1,2025-07-25
+2319,47,Hindi,Mid-Term Exam,80,51.2,2025-09-10
+2320,47,Hindi,Final Exam,100,81.6,2025-12-05
+2321,47,Social Science,Class Test,20,16.0,2025-02-15
+2322,47,Social Science,Unit Test 1,50,39.1,2025-03-20
+2323,47,Social Science,Unit Test 2,50,33.5,2025-07-25
+2324,47,Social Science,Mid-Term Exam,80,48.9,2025-09-10
+2325,47,Social Science,Final Exam,100,54.5,2025-12-05
+2326,47,Computer Science,Class Test,20,13.9,2025-02-15
+2327,47,Computer Science,Unit Test 1,50,39.4,2025-03-20
+2328,47,Computer Science,Unit Test 2,50,28.1,2025-07-25
+2329,47,Computer Science,Mid-Term Exam,80,41.9,2025-09-10
+2330,47,Computer Science,Final Exam,100,60.0,2025-12-05
+2331,47,General Knowledge,Class Test,20,14.1,2025-02-15
+2332,47,General Knowledge,Unit Test 1,50,27.0,2025-03-20
+2333,47,General Knowledge,Unit Test 2,50,30.2,2025-07-25
+2334,47,General Knowledge,Mid-Term Exam,80,54.5,2025-09-10
+2335,47,General Knowledge,Final Exam,100,67.7,2025-12-05
+2336,47,Drawing,Class Test,20,18.4,2025-02-15
+2337,47,Drawing,Unit Test 1,50,42.1,2025-03-20
+2338,47,Drawing,Unit Test 2,50,43.8,2025-07-25
+2339,47,Drawing,Mid-Term Exam,80,72.8,2025-09-10
+2340,47,Drawing,Final Exam,100,69.5,2025-12-05
+2341,47,Sanskrit,Class Test,20,16.0,2025-02-15
+2342,47,Sanskrit,Unit Test 1,50,34.2,2025-03-20
+2343,47,Sanskrit,Unit Test 2,50,36.5,2025-07-25
+2344,47,Sanskrit,Mid-Term Exam,80,61.0,2025-09-10
+2345,47,Sanskrit,Final Exam,100,64.9,2025-12-05
+2346,47,Physical Education,Class Test,20,13.5,2025-02-15
+2347,47,Physical Education,Unit Test 1,50,32.6,2025-03-20
+2348,47,Physical Education,Unit Test 2,50,25.5,2025-07-25
+2349,47,Physical Education,Mid-Term Exam,80,48.5,2025-09-10
+2350,47,Physical Education,Final Exam,100,77.4,2025-12-05
+2351,48,Mathematics,Class Test,20,12.3,2025-02-15
+2352,48,Mathematics,Unit Test 1,50,42.8,2025-03-20
+2353,48,Mathematics,Unit Test 2,50,31.8,2025-07-25
+2354,48,Mathematics,Mid-Term Exam,80,60.9,2025-09-10
+2355,48,Mathematics,Final Exam,100,67.1,2025-12-05
+2356,48,Science,Class Test,20,11.7,2025-02-15
+2357,48,Science,Unit Test 1,50,27.8,2025-03-20
+2358,48,Science,Unit Test 2,50,34.4,2025-07-25
+2359,48,Science,Mid-Term Exam,80,34.4,2025-09-10
+2360,48,Science,Final Exam,100,60.1,2025-12-05
+2361,48,English,Class Test,20,15.5,2025-02-15
+2362,48,English,Unit Test 1,50,45.8,2025-03-20
+2363,48,English,Unit Test 2,50,44.7,2025-07-25
+2364,48,English,Mid-Term Exam,80,66.4,2025-09-10
+2365,48,English,Final Exam,100,83.6,2025-12-05
+2366,48,Hindi,Class Test,20,13.9,2025-02-15
+2367,48,Hindi,Unit Test 1,50,27.5,2025-03-20
+2368,48,Hindi,Unit Test 2,50,38.3,2025-07-25
+2369,48,Hindi,Mid-Term Exam,80,62.9,2025-09-10
+2370,48,Hindi,Final Exam,100,54.6,2025-12-05
+2371,48,Social Science,Class Test,20,12.9,2025-02-15
+2372,48,Social Science,Unit Test 1,50,34.7,2025-03-20
+2373,48,Social Science,Unit Test 2,50,39.5,2025-07-25
+2374,48,Social Science,Mid-Term Exam,80,56.9,2025-09-10
+2375,48,Social Science,Final Exam,100,55.6,2025-12-05
+2376,48,Computer Science,Class Test,20,15.1,2025-02-15
+2377,48,Computer Science,Unit Test 1,50,29.5,2025-03-20
+2378,48,Computer Science,Unit Test 2,50,27.0,2025-07-25
+2379,48,Computer Science,Mid-Term Exam,80,58.8,2025-09-10
+2380,48,Computer Science,Final Exam,100,57.8,2025-12-05
+2381,48,General Knowledge,Class Test,20,14.9,2025-02-15
+2382,48,General Knowledge,Unit Test 1,50,34.3,2025-03-20
+2383,48,General Knowledge,Unit Test 2,50,39.4,2025-07-25
+2384,48,General Knowledge,Mid-Term Exam,80,65.5,2025-09-10
+2385,48,General Knowledge,Final Exam,100,64.5,2025-12-05
+2386,48,Drawing,Class Test,20,13.5,2025-02-15
+2387,48,Drawing,Unit Test 1,50,33.5,2025-03-20
+2388,48,Drawing,Unit Test 2,50,29.1,2025-07-25
+2389,48,Drawing,Mid-Term Exam,80,50.0,2025-09-10
+2390,48,Drawing,Final Exam,100,65.7,2025-12-05
+2391,48,Sanskrit,Class Test,20,18.1,2025-02-15
+2392,48,Sanskrit,Unit Test 1,50,40.5,2025-03-20
+2393,48,Sanskrit,Unit Test 2,50,35.6,2025-07-25
+2394,48,Sanskrit,Mid-Term Exam,80,60.7,2025-09-10
+2395,48,Sanskrit,Final Exam,100,73.8,2025-12-05
+2396,48,Physical Education,Class Test,20,11.1,2025-02-15
+2397,48,Physical Education,Unit Test 1,50,29.6,2025-03-20
+2398,48,Physical Education,Unit Test 2,50,34.5,2025-07-25
+2399,48,Physical Education,Mid-Term Exam,80,49.7,2025-09-10
+2400,48,Physical Education,Final Exam,100,75.4,2025-12-05
+2401,49,Mathematics,Class Test,20,19.3,2025-02-15
+2402,49,Mathematics,Unit Test 1,50,39.4,2025-03-20
+2403,49,Mathematics,Unit Test 2,50,44.4,2025-07-25
+2404,49,Mathematics,Mid-Term Exam,80,67.9,2025-09-10
+2405,49,Mathematics,Final Exam,100,82.5,2025-12-05
+2406,49,Science,Class Test,20,15.5,2025-02-15
+2407,49,Science,Unit Test 1,50,40.4,2025-03-20
+2408,49,Science,Unit Test 2,50,37.5,2025-07-25
+2409,49,Science,Mid-Term Exam,80,64.9,2025-09-10
+2410,49,Science,Final Exam,100,78.0,2025-12-05
+2411,49,English,Class Test,20,19.8,2025-02-15
+2412,49,English,Unit Test 1,50,48.8,2025-03-20
+2413,49,English,Unit Test 2,50,47.4,2025-07-25
+2414,49,English,Mid-Term Exam,80,70.4,2025-09-10
+2415,49,English,Final Exam,100,99.4,2025-12-05
+2416,49,Hindi,Class Test,20,15.6,2025-02-15
+2417,49,Hindi,Unit Test 1,50,36.1,2025-03-20
+2418,49,Hindi,Unit Test 2,50,41.2,2025-07-25
+2419,49,Hindi,Mid-Term Exam,80,64.3,2025-09-10
+2420,49,Hindi,Final Exam,100,81.7,2025-12-05
+2421,49,Social Science,Class Test,20,17.5,2025-02-15
+2422,49,Social Science,Unit Test 1,50,42.6,2025-03-20
+2423,49,Social Science,Unit Test 2,50,42.7,2025-07-25
+2424,49,Social Science,Mid-Term Exam,80,65.2,2025-09-10
+2425,49,Social Science,Final Exam,100,95.2,2025-12-05
+2426,49,Computer Science,Class Test,20,17.9,2025-02-15
+2427,49,Computer Science,Unit Test 1,50,45.7,2025-03-20
+2428,49,Computer Science,Unit Test 2,50,49.4,2025-07-25
+2429,49,Computer Science,Mid-Term Exam,80,66.8,2025-09-10
+2430,49,Computer Science,Final Exam,100,96.5,2025-12-05
+2431,49,General Knowledge,Class Test,20,18.5,2025-02-15
+2432,49,General Knowledge,Unit Test 1,50,48.6,2025-03-20
+2433,49,General Knowledge,Unit Test 2,50,43.3,2025-07-25
+2434,49,General Knowledge,Mid-Term Exam,80,80,2025-09-10
+2435,49,General Knowledge,Final Exam,100,93.4,2025-12-05
+2436,49,Drawing,Class Test,20,15.8,2025-02-15
+2437,49,Drawing,Unit Test 1,50,40.5,2025-03-20
+2438,49,Drawing,Unit Test 2,50,42.2,2025-07-25
+2439,49,Drawing,Mid-Term Exam,80,58.6,2025-09-10
+2440,49,Drawing,Final Exam,100,81.7,2025-12-05
+2441,49,Sanskrit,Class Test,20,17.0,2025-02-15
+2442,49,Sanskrit,Unit Test 1,50,42.4,2025-03-20
+2443,49,Sanskrit,Unit Test 2,50,36.7,2025-07-25
+2444,49,Sanskrit,Mid-Term Exam,80,64.6,2025-09-10
+2445,49,Sanskrit,Final Exam,100,76.0,2025-12-05
+2446,49,Physical Education,Class Test,20,18.4,2025-02-15
+2447,49,Physical Education,Unit Test 1,50,46.8,2025-03-20
+2448,49,Physical Education,Unit Test 2,50,46.9,2025-07-25
+2449,49,Physical Education,Mid-Term Exam,80,80,2025-09-10
+2450,49,Physical Education,Final Exam,100,96.6,2025-12-05
+2451,50,Mathematics,Class Test,20,14.0,2025-02-15
+2452,50,Mathematics,Unit Test 1,50,32.9,2025-03-20
+2453,50,Mathematics,Unit Test 2,50,40.6,2025-07-25
+2454,50,Mathematics,Mid-Term Exam,80,45.0,2025-09-10
+2455,50,Mathematics,Final Exam,100,73.4,2025-12-05
+2456,50,Science,Class Test,20,9.8,2025-02-15
+2457,50,Science,Unit Test 1,50,23.5,2025-03-20
+2458,50,Science,Unit Test 2,50,29.8,2025-07-25
+2459,50,Science,Mid-Term Exam,80,39.4,2025-09-10
+2460,50,Science,Final Exam,100,55.4,2025-12-05
+2461,50,English,Class Test,20,14.9,2025-02-15
+2462,50,English,Unit Test 1,50,30.2,2025-03-20
+2463,50,English,Unit Test 2,50,30.5,2025-07-25
+2464,50,English,Mid-Term Exam,80,51.7,2025-09-10
+2465,50,English,Final Exam,100,53.4,2025-12-05
+2466,50,Hindi,Class Test,20,14.8,2025-02-15
+2467,50,Hindi,Unit Test 1,50,29.5,2025-03-20
+2468,50,Hindi,Unit Test 2,50,30.7,2025-07-25
+2469,50,Hindi,Mid-Term Exam,80,46.7,2025-09-10
+2470,50,Hindi,Final Exam,100,62.5,2025-12-05
+2471,50,Social Science,Class Test,20,10.8,2025-02-15
+2472,50,Social Science,Unit Test 1,50,30.8,2025-03-20
+2473,50,Social Science,Unit Test 2,50,40.3,2025-07-25
+2474,50,Social Science,Mid-Term Exam,80,48.5,2025-09-10
+2475,50,Social Science,Final Exam,100,79.7,2025-12-05
+2476,50,Computer Science,Class Test,20,12.9,2025-02-15
+2477,50,Computer Science,Unit Test 1,50,32.2,2025-03-20
+2478,50,Computer Science,Unit Test 2,50,32.0,2025-07-25
+2479,50,Computer Science,Mid-Term Exam,80,42.8,2025-09-10
+2480,50,Computer Science,Final Exam,100,58.5,2025-12-05
+2481,50,General Knowledge,Class Test,20,16.0,2025-02-15
+2482,50,General Knowledge,Unit Test 1,50,39.2,2025-03-20
+2483,50,General Knowledge,Unit Test 2,50,41.3,2025-07-25
+2484,50,General Knowledge,Mid-Term Exam,80,48.1,2025-09-10
+2485,50,General Knowledge,Final Exam,100,74.8,2025-12-05
+2486,50,Drawing,Class Test,20,15.1,2025-02-15
+2487,50,Drawing,Unit Test 1,50,40.8,2025-03-20
+2488,50,Drawing,Unit Test 2,50,31.7,2025-07-25
+2489,50,Drawing,Mid-Term Exam,80,45.4,2025-09-10
+2490,50,Drawing,Final Exam,100,67.2,2025-12-05
+2491,50,Sanskrit,Class Test,20,12.5,2025-02-15
+2492,50,Sanskrit,Unit Test 1,50,34.7,2025-03-20
+2493,50,Sanskrit,Unit Test 2,50,37.7,2025-07-25
+2494,50,Sanskrit,Mid-Term Exam,80,52.2,2025-09-10
+2495,50,Sanskrit,Final Exam,100,55.2,2025-12-05
+2496,50,Physical Education,Class Test,20,16.8,2025-02-15
+2497,50,Physical Education,Unit Test 1,50,37.3,2025-03-20
+2498,50,Physical Education,Unit Test 2,50,42.6,2025-07-25
+2499,50,Physical Education,Mid-Term Exam,80,68.5,2025-09-10
+2500,50,Physical Education,Final Exam,100,56.2,2025-12-05
